@@ -1,0 +1,10 @@
+analyze
+coherent
+consequence
+derive
+evaluate
+hypothesis
+inevitable
+perspective
+significant
+substantial
