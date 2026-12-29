@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "courses": [
+    {
+      "id": "daily_essentials",
+      "title": "Daily Essentials",
+      "subtitle": "High-impact everyday words for clear, natural English",
+      "level": "B1–B2",
+      "illustration": "sunrise_city",
+      "accentHex": "#6C63FF",
+      "wordCount": 10,
+      "file": "courses/daily_essentials.json"
+    },
+    {
+      "id": "emotions_and_nuances",
+      "title": "Emotions & Nuances",
+      "subtitle": "Express feelings with precision instead of basic adjectives",
+      "level": "B2–C1",
+      "illustration": "prism_waves",
+      "accentHex": "#F97316",
+      "wordCount": 10,
+      "file": "courses/emotions_and_nuances.json"
+    }
+  ]
+}

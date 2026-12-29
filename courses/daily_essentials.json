@@ -1,0 +1,231 @@
+{
+  "id": "daily_essentials",
+  "title": "Daily Essentials",
+  "subtitle": "High-impact everyday words for clear, natural English",
+  "level": "B1–B2",
+  "illustration": "sunrise_city",
+  "accentHex": "#6C63FF",
+  "words": [
+    {
+      "word": "postpone",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To delay an event or plan until a later time.",
+      "clozeSentence": "The weather was so bad that we had to ___ the picnic until Sunday.",
+      "clozeDistractors": ["deliver", "celebrate", "measure"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'postpone'",
+        "correct": ["a meeting", "a decision"],
+        "wrong": ["a mistake", "a homework"]
+      },
+      "wordFormation": {
+        "root": "POSTPONE",
+        "sentence": "The sudden ___ of the concert disappointed thousands of fans.",
+        "answer": "postponement"
+      },
+      "oddOneOut": {
+        "words": ["postpone", "delay", "defer", "rush"],
+        "odd": "rush",
+        "reason": "'Rush' means to hurry, while the others mean to move to a later time."
+      }
+    },
+    {
+      "word": "reliable",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Someone or something you can trust to work well every time.",
+      "clozeSentence": "The local train is very ___ and almost never arrives late.",
+      "clozeDistractors": ["fragile", "narrow", "careless"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'reliable'",
+        "correct": ["source", "information"],
+        "wrong": ["weather", "accident"]
+      },
+      "wordFormation": {
+        "root": "RELY",
+        "sentence": "Customers praised the ___ of the new battery.",
+        "answer": "reliability"
+      },
+      "oddOneOut": {
+        "words": ["reliable", "dependable", "trustworthy", "reckless"],
+        "odd": "reckless",
+        "reason": "'Reckless' means acting without care, unlike the others."
+      }
+    },
+    {
+      "word": "punctual",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Arriving or doing something at the exact planned time.",
+      "clozeSentence": "She is always ___ for her morning meetings, even in heavy traffic.",
+      "clozeDistractors": ["gloomy", "stubborn", "empty"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'punctual'",
+        "correct": ["arrival", "payment"],
+        "wrong": ["volume", "flavor"]
+      },
+      "wordFormation": {
+        "root": "PUNCTUAL",
+        "sentence": "The company values ___ and expects everyone on time.",
+        "answer": "punctuality"
+      },
+      "oddOneOut": {
+        "words": ["punctual", "prompt", "timely", "tardy"],
+        "odd": "tardy",
+        "reason": "'Tardy' means late, while the others mean on time."
+      }
+    },
+    {
+      "word": "decision",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A choice you make after thinking carefully about options.",
+      "clozeSentence": "Moving to another city was the hardest ___ of his career.",
+      "clozeDistractors": ["surface", "receipt", "blanket"],
+      "collocations": {
+        "prompt": "Which verbs naturally go with 'decision'?",
+        "correct": ["make", "reach"],
+        "wrong": ["do", "cook"]
+      },
+      "wordFormation": {
+        "root": "DECIDE",
+        "sentence": "A good leader must be ___ during a crisis.",
+        "answer": "decisive"
+      },
+      "oddOneOut": {
+        "words": ["decision", "choice", "verdict", "hesitation"],
+        "odd": "hesitation",
+        "reason": "'Hesitation' means pausing in doubt rather than choosing."
+      }
+    },
+    {
+      "word": "convenient",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Easy to use, close by, or fitting well into your schedule.",
+      "clozeSentence": "Living near the subway station is extremely ___ for my daily commute.",
+      "clozeDistractors": ["bitter", "ancient", "noisy"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'convenient'",
+        "correct": ["location", "time"],
+        "wrong": ["mistake", "thunder"]
+      },
+      "wordFormation": {
+        "root": "CONVENIENT",
+        "sentence": "Online banking offers great ___ for busy people.",
+        "answer": "convenience"
+      },
+      "oddOneOut": {
+        "words": ["convenient", "handy", "practical", "awkward"],
+        "odd": "awkward",
+        "reason": "'Awkward' means difficult or uncomfortable, unlike the others."
+      }
+    },
+    {
+      "word": "confident",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling sure about your own ability to succeed.",
+      "clozeSentence": "After practicing all week, she felt ___ walking into the interview.",
+      "clozeDistractors": ["confused", "drowsy", "shallow"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'confident'",
+        "correct": ["smile", "manner"],
+        "wrong": ["weather", "traffic"]
+      },
+      "wordFormation": {
+        "root": "CONFIDENT",
+        "sentence": "She handled the crisis with remarkable ___.",
+        "answer": "confidence"
+      },
+      "oddOneOut": {
+        "words": ["confident", "assured", "certain", "doubtful"],
+        "odd": "doubtful",
+        "reason": "'Doubtful' means unsure, while the others express certainty."
+      }
+    },
+    {
+      "word": "essential",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Completely necessary and impossible to do without.",
+      "clozeSentence": "Clean drinking water is ___ for every community on Earth.",
+      "clozeDistractors": ["optional", "playful", "casual"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'essential'",
+        "correct": ["role", "skill"],
+        "wrong": ["hobby", "joke"]
+      },
+      "wordFormation": {
+        "root": "ESSENTIAL",
+        "sentence": "The two plans are ___ the same, with only minor edits.",
+        "answer": "essentially"
+      },
+      "oddOneOut": {
+        "words": ["essential", "vital", "crucial", "trivial"],
+        "odd": "trivial",
+        "reason": "'Trivial' means unimportant, whereas the others mean very important."
+      },
+      "shades": ["helpful", "important", "essential", "vital"]
+    },
+    {
+      "word": "effort",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Physical or mental energy used to achieve a goal.",
+      "clozeSentence": "Learning a new language takes steady daily ___.",
+      "clozeDistractors": ["pillow", "shadow", "ticket"],
+      "collocations": {
+        "prompt": "Which verbs naturally go with 'effort'?",
+        "correct": ["make", "put in"],
+        "wrong": ["do", "borrow"]
+      },
+      "wordFormation": {
+        "root": "EFFORT",
+        "sentence": "The dancer made the difficult jump look completely ___.",
+        "answer": "effortless"
+      },
+      "oddOneOut": {
+        "words": ["effort", "attempt", "endeavor", "laziness"],
+        "odd": "laziness",
+        "reason": "'Laziness' is the opposite of putting in energy."
+      }
+    },
+    {
+      "word": "frequent",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Happening or appearing many times within a short period.",
+      "clozeSentence": "He is a ___ visitor to the neighborhood coffee shop.",
+      "clozeDistractors": ["silent", "rare", "frozen"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'frequent'",
+        "correct": ["breaks", "traveler"],
+        "wrong": ["birthday", "midnight"]
+      },
+      "wordFormation": {
+        "root": "FREQUENT",
+        "sentence": "They ___ meet at the library to study together.",
+        "answer": "frequently"
+      },
+      "oddOneOut": {
+        "words": ["frequent", "regular", "repeated", "occasional"],
+        "odd": "occasional",
+        "reason": "'Occasional' means happening only now and then."
+      }
+    },
+    {
+      "word": "gradual",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Happening slowly over a period of time rather than suddenly.",
+      "clozeSentence": "There has been a ___ improvement in her speaking fluency this year.",
+      "clozeDistractors": ["instant", "loud", "hollow"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'gradual'",
+        "correct": ["change", "recovery"],
+        "wrong": ["explosion", "flash"]
+      },
+      "wordFormation": {
+        "root": "GRADUAL",
+        "sentence": "The morning fog ___ cleared as the sun rose.",
+        "answer": "gradually"
+      },
+      "oddOneOut": {
+        "words": ["gradual", "steady", "progressive", "abrupt"],
+        "odd": "abrupt",
+        "reason": "'Abrupt' means sudden and unexpected."
+      }
+    }
+  ]
+}

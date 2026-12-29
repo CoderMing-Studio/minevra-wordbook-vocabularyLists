@@ -1,0 +1,234 @@
+{
+  "id": "emotions_and_nuances",
+  "title": "Emotions & Nuances",
+  "subtitle": "Express feelings with precision instead of basic adjectives",
+  "level": "B2–C1",
+  "illustration": "prism_waves",
+  "accentHex": "#F97316",
+  "words": [
+    {
+      "word": "furious",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Extremely angry, much stronger than just annoyed.",
+      "clozeSentence": "She was ___ when she discovered someone had deleted her project files.",
+      "clozeDistractors": ["delighted", "sleepy", "polite"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'furious'",
+        "correct": ["debate", "reaction"],
+        "wrong": ["nap", "whisper"]
+      },
+      "wordFormation": {
+        "root": "FURIOUS",
+        "sentence": "He typed ___ to finish the report before the deadline.",
+        "answer": "furiously"
+      },
+      "oddOneOut": {
+        "words": ["furious", "livid", "irritated", "delighted"],
+        "odd": "delighted",
+        "reason": "'Delighted' means very happy, while the others describe anger."
+      },
+      "shades": ["annoyed", "angry", "furious"]
+    },
+    {
+      "word": "gloomy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Dark, sad, or making you feel without hope.",
+      "clozeSentence": "The sky looked so ___ that we decided to stay indoors with hot tea.",
+      "clozeDistractors": ["thrilled", "punctual", "crisp"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'gloomy'",
+        "correct": ["mood", "forecast"],
+        "wrong": ["laughter", "sunrise"]
+      },
+      "wordFormation": {
+        "root": "GLOOMY",
+        "sentence": "He stared ___ out the rain-streaked window.",
+        "answer": "gloomily"
+      },
+      "oddOneOut": {
+        "words": ["gloomy", "bleak", "dreary", "cheerful"],
+        "odd": "cheerful",
+        "reason": "'Cheerful' means bright and happy, the opposite of gloomy."
+      }
+    },
+    {
+      "word": "thrilled",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Extremely happy and excited about something.",
+      "clozeSentence": "They were ___ to hear that their short film won first prize.",
+      "clozeDistractors": ["bored", "hesitant", "weary"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'thrilled'",
+        "correct": ["audience", "crowd"],
+        "wrong": ["furniture", "schedule"]
+      },
+      "wordFormation": {
+        "root": "THRILL",
+        "sentence": "The final minute of the match was absolutely ___.",
+        "answer": "thrilling"
+      },
+      "oddOneOut": {
+        "words": ["thrilled", "ecstatic", "overjoyed", "miserable"],
+        "odd": "miserable",
+        "reason": "'Miserable' means very unhappy, unlike the other three."
+      },
+      "shades": ["pleased", "happy", "thrilled", "ecstatic"]
+    },
+    {
+      "word": "anxious",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling worried or nervous about what might happen.",
+      "clozeSentence": "Students often feel ___ right before their final exam results appear.",
+      "clozeDistractors": ["calm", "generous", "proud"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'anxious'",
+        "correct": ["moment", "expression"],
+        "wrong": ["bridge", "receipt"]
+      },
+      "wordFormation": {
+        "root": "ANXIOUS",
+        "sentence": "Deep breathing can help reduce ___ before a speech.",
+        "answer": "anxiety"
+      },
+      "oddOneOut": {
+        "words": ["anxious", "uneasy", "nervous", "serene"],
+        "odd": "serene",
+        "reason": "'Serene' means peaceful and calm."
+      },
+      "shades": ["uneasy", "anxious", "panicked"]
+    },
+    {
+      "word": "relieved",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling happy because a worry or problem has ended.",
+      "clozeSentence": "I was so ___ when I finally found my lost passport in my backpack.",
+      "clozeDistractors": ["jealous", "strict", "fragile"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'relieved'",
+        "correct": ["sigh", "smile"],
+        "wrong": ["argument", "storm"]
+      },
+      "wordFormation": {
+        "root": "RELIEVE",
+        "sentence": "It was a huge ___ to hear that everyone arrived safely.",
+        "answer": "relief"
+      },
+      "oddOneOut": {
+        "words": ["relieved", "reassured", "comforted", "stressed"],
+        "odd": "stressed",
+        "reason": "'Stressed' means under pressure, while the others describe calm after worry."
+      }
+    },
+    {
+      "word": "exhausted",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Completely out of energy; much more tired than usual.",
+      "clozeSentence": "After hiking twelve miles uphill, the whole group was ___.",
+      "clozeDistractors": ["energetic", "curious", "neat"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'exhausted'",
+        "correct": ["runner", "traveler"],
+        "wrong": ["diamond", "statue"]
+      },
+      "wordFormation": {
+        "root": "EXHAUST",
+        "sentence": "She collapsed onto the sofa from sheer ___.",
+        "answer": "exhaustion"
+      },
+      "oddOneOut": {
+        "words": ["exhausted", "drained", "weary", "refreshed"],
+        "odd": "refreshed",
+        "reason": "'Refreshed' means full of new energy."
+      },
+      "shades": ["tired", "weary", "exhausted"]
+    },
+    {
+      "word": "grateful",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling or showing thanks for someone's kindness or help.",
+      "clozeSentence": "I am deeply ___ to my mentor for guiding me through my first job.",
+      "clozeDistractors": ["selfish", "noisy", "careless"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'grateful'",
+        "correct": ["heart", "letter"],
+        "wrong": ["traffic", "shadow"]
+      },
+      "wordFormation": {
+        "root": "GRATEFUL",
+        "sentence": "She expressed her ___ with a handwritten thank-you note.",
+        "answer": "gratitude"
+      },
+      "oddOneOut": {
+        "words": ["grateful", "thankful", "appreciative", "resentful"],
+        "odd": "resentful",
+        "reason": "'Resentful' means feeling bitter or angry about unfair treatment."
+      }
+    },
+    {
+      "word": "curious",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Wanting to know or learn more about something.",
+      "clozeSentence": "Children are naturally ___ and love asking how things work.",
+      "clozeDistractors": ["indifferent", "stubborn", "bitter"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'curious'",
+        "correct": ["mind", "glance"],
+        "wrong": ["ceiling", "ladder"]
+      },
+      "wordFormation": {
+        "root": "CURIOUS",
+        "sentence": "Her ___ about space led her to study astrophysics.",
+        "answer": "curiosity"
+      },
+      "oddOneOut": {
+        "words": ["curious", "inquisitive", "interested", "indifferent"],
+        "odd": "indifferent",
+        "reason": "'Indifferent' means having no interest at all."
+      }
+    },
+    {
+      "word": "embarrassed",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling shy, awkward, or ashamed because of a mistake.",
+      "clozeSentence": "He felt ___ when he accidentally called his teacher by the wrong name.",
+      "clozeDistractors": ["triumphant", "relaxed", "bold"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'embarrassed'",
+        "correct": ["silence", "laugh"],
+        "wrong": ["highway", "recipe"]
+      },
+      "wordFormation": {
+        "root": "EMBARRASS",
+        "sentence": "Forgetting the lyrics on stage caused her great ___.",
+        "answer": "embarrassment"
+      },
+      "oddOneOut": {
+        "words": ["embarrassed", "ashamed", "flustered", "proud"],
+        "odd": "proud",
+        "reason": "'Proud' means feeling pleased with yourself, unlike the others."
+      }
+    },
+    {
+      "word": "determined",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having a strong will to do something and refusing to give up.",
+      "clozeSentence": "Despite two setbacks, she remained ___ to finish the marathon.",
+      "clozeDistractors": ["hesitant", "fragile", "sleepy"],
+      "collocations": {
+        "prompt": "Choose the natural partners for 'determined'",
+        "correct": ["effort", "look"],
+        "wrong": ["accident", "nap"]
+      },
+      "wordFormation": {
+        "root": "DETERMINE",
+        "sentence": "His quiet ___ inspired the entire team.",
+        "answer": "determination"
+      },
+      "oddOneOut": {
+        "words": ["determined", "resolute", "persistent", "indecisive"],
+        "odd": "indecisive",
+        "reason": "'Indecisive' means unable to make up your mind."
+      }
+    }
+  ]
+}
