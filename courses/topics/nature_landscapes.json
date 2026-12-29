@@ -1,0 +1,231 @@
+{
+  "id": "nature_landscapes",
+  "title": "Landscapes & Geography",
+  "subtitle": "Mountains, rivers, coasts, and Earth's landforms",
+  "level": "A2–B1",
+  "illustration": "nature_weather",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "mountain",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A towering steep landmass rising high above surrounding land.",
+      "visualKey": "mountain",
+      "visualOnly": true,
+      "clozeSentence": "Snow crowned the jagged ___ peak all summer.",
+      "clozeDistractors": [
+        "valley",
+        "river"
+      ]
+    },
+    {
+      "word": "hill",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A gently rounded natural elevation smaller than a mountain.",
+      "visualKey": "hill",
+      "visualOnly": true,
+      "clozeSentence": "We rolled down the grassy green ___ as kids.",
+      "clozeDistractors": [
+        "ocean",
+        "forest"
+      ]
+    },
+    {
+      "word": "valley",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Low fertile land stretching between hills or mountains.",
+      "visualKey": "valley",
+      "visualOnly": true,
+      "clozeSentence": "A winding stream ran through the quiet green ___.",
+      "clozeDistractors": [
+        "forest",
+        "cliff"
+      ]
+    },
+    {
+      "word": "river",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A wide flowing natural waterway moving toward the sea.",
+      "visualKey": "river",
+      "visualOnly": true,
+      "clozeSentence": "Kayakers paddled smoothly down the clear ___.",
+      "clozeDistractors": [
+        "waterfall",
+        "mountain"
+      ]
+    },
+    {
+      "word": "lake",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large inland body of calm fresh water.",
+      "visualKey": "lake",
+      "visualOnly": true,
+      "clozeSentence": "Morning mist rose gently off the glassy ___.",
+      "clozeDistractors": [
+        "meadow",
+        "beach"
+      ]
+    },
+    {
+      "word": "ocean",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A vast body of deep salt water covering most of Earth.",
+      "visualKey": "ocean",
+      "visualOnly": true,
+      "clozeSentence": "Whales migrate across the open Pacific ___.",
+      "clozeDistractors": [
+        "peninsula",
+        "waterfall"
+      ]
+    },
+    {
+      "word": "beach",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sandy or pebbly shore curving alongside the sea.",
+      "visualKey": "beach",
+      "visualOnly": true,
+      "clozeSentence": "Warm waves lapped softly onto the golden ___.",
+      "clozeDistractors": [
+        "valley",
+        "coast"
+      ]
+    },
+    {
+      "word": "island",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A piece of land completely surrounded by water.",
+      "visualKey": "island",
+      "visualOnly": true,
+      "clozeSentence": "A small ferry connects the sleepy ___ to the mainland.",
+      "clozeDistractors": [
+        "ocean",
+        "river"
+      ]
+    },
+    {
+      "word": "forest",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A vast woodland filled densely with tall trees.",
+      "visualKey": "forest",
+      "visualOnly": true,
+      "clozeSentence": "Sunlight slanted through the silent pine ___.",
+      "clozeDistractors": [
+        "desert",
+        "cave"
+      ]
+    },
+    {
+      "word": "desert",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An arid region of sand dunes or rock receiving minimal rain.",
+      "visualKey": "desert",
+      "visualOnly": true,
+      "clozeSentence": "Golden dunes stretched across the dry ___.",
+      "clozeDistractors": [
+        "cave",
+        "meadow"
+      ]
+    },
+    {
+      "word": "volcano",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A mountain vent through which molten lava and ash can erupt.",
+      "visualKey": "volcano",
+      "visualOnly": true,
+      "clozeSentence": "Fertile dark soil surrounds the dormant ___.",
+      "clozeDistractors": [
+        "canyon",
+        "hill"
+      ]
+    },
+    {
+      "word": "waterfall",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A dramatic cascade where a river plunges straight over a cliff.",
+      "visualKey": "waterfall",
+      "visualOnly": true,
+      "clozeSentence": "Cool mist sprayed from the base of the towering ___.",
+      "clozeDistractors": [
+        "mountain",
+        "beach"
+      ]
+    },
+    {
+      "word": "cave",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A hollow natural chamber carved inside rock or a hillside.",
+      "visualKey": "cave",
+      "visualOnly": true,
+      "clozeSentence": "Explorers lit headlamps before entering the limestone ___.",
+      "clozeDistractors": [
+        "river",
+        "waterfall"
+      ]
+    },
+    {
+      "word": "cliff",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A high vertical rock wall overlooking the sea or valley.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Seabirds nested safely along the steep white ___.",
+      "clozeDistractors": [
+        "beach",
+        "peninsula"
+      ]
+    },
+    {
+      "word": "meadow",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An open sunlit field carpeted with wildflowers and grass.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Butterflies danced across the blooming alpine ___.",
+      "clozeDistractors": [
+        "desert",
+        "lake"
+      ]
+    },
+    {
+      "word": "canyon",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A deep steep-sided gorge carved by a river over millennia.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sunset painted the red rock ___ walls bright orange.",
+      "clozeDistractors": [
+        "cave",
+        "desert"
+      ]
+    },
+    {
+      "word": "coast",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The scenic borderland where land meets the ocean.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A winding highway hugs the rugged Pacific ___.",
+      "clozeDistractors": [
+        "canyon",
+        "meadow"
+      ],
+      "wordFormation": {
+        "root": "COAST",
+        "sentence": "Charming ___ villages dot the shoreline.",
+        "answer": "coastal"
+      }
+    },
+    {
+      "word": "peninsula",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A finger of land bordered by water on three sides.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Italy forms a boot-shaped Mediterranean ___.",
+      "clozeDistractors": [
+        "hill",
+        "valley"
+      ]
+    }
+  ]
+}

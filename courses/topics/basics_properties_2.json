@@ -1,0 +1,290 @@
+{
+  "id": "basics_properties_2",
+  "title": "Surfaces & Physical Properties 2",
+  "subtitle": "Describe texture, strength, clarity, and physical traits",
+  "level": "B2–C1",
+  "illustration": "colors_shapes",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "smooth",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Completely even and free of bumps or roughness.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ocean waves tumbled sharp rocks into ___ pebbles.",
+      "clozeDistractors": [
+        "glossy",
+        "matte"
+      ],
+      "oddOneOut": {
+        "words": [
+          "smooth",
+          "silky",
+          "polished",
+          "coarse"
+        ],
+        "odd": "coarse",
+        "reason": "'Coarse' means rough and grainy."
+      }
+    },
+    {
+      "word": "rough",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Uneven, scratchy, or textured to the touch.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Thick ___ bark shields old pine trees from frost.",
+      "clozeDistractors": [
+        "translucent",
+        "durable"
+      ]
+    },
+    {
+      "word": "glossy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Brightly shiny and smoothly reflective.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The art book was printed on heavy ___ pages.",
+      "clozeDistractors": [
+        "durable",
+        "flammable"
+      ]
+    },
+    {
+      "word": "matte",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having a soft, flat, non-reflective finish without shine.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She chose a calm ___ charcoal paint for the bookshelf.",
+      "clozeDistractors": [
+        "elastic",
+        "slippery"
+      ]
+    },
+    {
+      "word": "transparent",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Completely clear so objects behind are sharply visible.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The mountain stream was so ___ we saw every pebble.",
+      "clozeDistractors": [
+        "porous",
+        "matte"
+      ],
+      "shades": [
+        "transparent",
+        "translucent",
+        "opaque"
+      ]
+    },
+    {
+      "word": "translucent",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Allowing soft light through without clear sharp visibility.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Frosted ___ bathroom glass ensures privacy with daylight.",
+      "clozeDistractors": [
+        "coarse",
+        "flexible"
+      ]
+    },
+    {
+      "word": "opaque",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Blocking all light completely so nothing shows through.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Thick ___ blackout curtains help shift workers sleep.",
+      "clozeDistractors": [
+        "smooth",
+        "porous"
+      ]
+    },
+    {
+      "word": "fragile",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Delicate and easily broken if dropped or bumped.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Wrap the ___ glass ornaments in soft tissue paper.",
+      "clozeDistractors": [
+        "matte",
+        "brittle"
+      ],
+      "wordFormation": {
+        "root": "FRAGILE",
+        "sentence": "Handle antique porcelain respecting its ___.",
+        "answer": "fragility"
+      }
+    },
+    {
+      "word": "durable",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Built tough to resist wear and last for many years.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Canvas backpacks are famously ___ on rugged trips.",
+      "clozeDistractors": [
+        "opaque",
+        "transparent"
+      ],
+      "wordFormation": {
+        "root": "DURABLE",
+        "sentence": "Engineers tested the strap's long-term ___.",
+        "answer": "durability"
+      }
+    },
+    {
+      "word": "flexible",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Able to bend smoothly without snapping.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Silicone baking mats are heatproof and ___.",
+      "clozeDistractors": [
+        "rigid",
+        "flammable"
+      ],
+      "wordFormation": {
+        "root": "FLEXIBLE",
+        "sentence": "Bamboo bends thanks to natural ___.",
+        "answer": "flexibility"
+      }
+    },
+    {
+      "word": "rigid",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Stiff, firm, and unable to bend easily.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A ___ aluminum frame protects delicate camera lenses.",
+      "clozeDistractors": [
+        "flammable",
+        "dense"
+      ]
+    },
+    {
+      "word": "elastic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Stretching easily and springing right back to its original shape.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Natural rubber bands are remarkably ___.",
+      "clozeDistractors": [
+        "hollow",
+        "smooth"
+      ],
+      "wordFormation": {
+        "root": "ELASTIC",
+        "sentence": "Old hair ties gradually lose their ___.",
+        "answer": "elasticity"
+      }
+    },
+    {
+      "word": "waterproof",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Completely sealing out rain and moisture.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Pack a ___ shell before hiking in Scotland.",
+      "clozeDistractors": [
+        "brittle",
+        "translucent"
+      ]
+    },
+    {
+      "word": "flammable",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Catching fire quickly and burning easily.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Store ___ paint thinners far away from heat.",
+      "clozeDistractors": [
+        "glossy",
+        "rigid"
+      ]
+    },
+    {
+      "word": "porous",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Full of tiny microscopic holes allowing air or liquid through.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Unglazed terracotta pots are naturally ___.",
+      "clozeDistractors": [
+        "translucent",
+        "hollow"
+      ]
+    },
+    {
+      "word": "dense",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Tightly packed with heavy mass for its small size.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Oak is a far more ___ timber than soft pine.",
+      "clozeDistractors": [
+        "durable",
+        "rough"
+      ],
+      "wordFormation": {
+        "root": "DENSE",
+        "sentence": "Lead is known for its extreme ___.",
+        "answer": "density"
+      }
+    },
+    {
+      "word": "hollow",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having an empty open space inside.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Bamboo stalks are light and strong because they are ___.",
+      "clozeDistractors": [
+        "elastic",
+        "opaque"
+      ]
+    },
+    {
+      "word": "coarse",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Thick, gritty, or noticeably rough in texture.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sprinkle ___ sea salt over freshly baked focaccia.",
+      "clozeDistractors": [
+        "porous",
+        "elastic"
+      ]
+    },
+    {
+      "word": "slippery",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Wet or icy enough to cause feet to slide easily.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Wet autumn leaves make stone paths unexpectedly ___.",
+      "clozeDistractors": [
+        "coarse",
+        "hollow"
+      ]
+    },
+    {
+      "word": "brittle",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Hard yet prone to snapping sharply rather than bending.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Freezing temperatures can turn thin plastic ___.",
+      "clozeDistractors": [
+        "rough",
+        "glossy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "id": "animals_habitats",
+  "title": "Animal Behavior & Habitats",
+  "subtitle": "Wildlife biology, survival strategies, and ecosystems",
+  "level": "B2–C1",
+  "illustration": "animals_wildlife",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "habitat",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The natural home environment where a species lives and thrives.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Protecting wetlands saves the ___ of thousands of birds.",
+      "clozeDistractors": [
+        "hibernation",
+        "camouflage"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'habitat'",
+        "correct": [
+          "natural",
+          "loss"
+        ],
+        "wrong": [
+          "loud",
+          "sweet"
+        ]
+      }
+    },
+    {
+      "word": "migration",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The seasonal long-distance journey of animals to warmer regions.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every autumn, swallows begin their epic south ___.",
+      "clozeDistractors": [
+        "prey",
+        "extinct"
+      ],
+      "wordFormation": {
+        "root": "MIGRATE",
+        "sentence": "Monarch butterflies ___ thousands of miles.",
+        "answer": "migrate"
+      }
+    },
+    {
+      "word": "hibernation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Deep winter dormancy allowing animals to conserve energy.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Bears store fat in autumn before entering ___.",
+      "clozeDistractors": [
+        "extinct",
+        "flock"
+      ],
+      "wordFormation": {
+        "root": "HIBERNATE",
+        "sentence": "Hedgehogs ___ throughout the coldest months.",
+        "answer": "hibernate"
+      }
+    },
+    {
+      "word": "camouflage",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Natural colors or patterns that help an animal blend into its surroundings.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Snowy white fur gives arctic foxes ideal winter ___.",
+      "clozeDistractors": [
+        "omnivore",
+        "territorial"
+      ]
+    },
+    {
+      "word": "predator",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An animal that hunts and eats other animals for food.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Healthy ecosystems depend on balance between ___ and prey.",
+      "clozeDistractors": [
+        "herd",
+        "camouflage"
+      ],
+      "oddOneOut": {
+        "words": [
+          "predator",
+          "hunter",
+          "carnivore",
+          "prey"
+        ],
+        "odd": "prey",
+        "reason": "'Prey' is the hunted animal, not the hunter."
+      }
+    },
+    {
+      "word": "prey",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An animal hunted and eaten by another creature.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Hawks spot small ___ from hundreds of meters up.",
+      "clozeDistractors": [
+        "instinct",
+        "herbivore"
+      ]
+    },
+    {
+      "word": "nocturnal",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Naturally active at night and resting during daylight.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Owls and bats are classic ___ creatures.",
+      "clozeDistractors": [
+        "habitat",
+        "herd"
+      ]
+    },
+    {
+      "word": "endangered",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Facing a serious risk of disappearing forever in the wild.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Conservation parks protect ___ sea turtles.",
+      "clozeDistractors": [
+        "camouflage",
+        "biodiversity"
+      ]
+    },
+    {
+      "word": "extinct",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "No longer existing anywhere on Earth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Dinosaurs became ___ sixty-six million years ago.",
+      "clozeDistractors": [
+        "nocturnal",
+        "predator"
+      ],
+      "wordFormation": {
+        "root": "EXTINCT",
+        "sentence": "Habitat destruction threatens many species with ___.",
+        "answer": "extinction"
+      }
+    },
+    {
+      "word": "herbivore",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An animal that feeds exclusively on plants and leaves.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Despite its enormous size, the elephant is a strict ___.",
+      "clozeDistractors": [
+        "carnivore",
+        "flock"
+      ]
+    },
+    {
+      "word": "carnivore",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An animal whose diet consists mainly of meat.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Lions and sharks are apex ___s.",
+      "clozeDistractors": [
+        "flock",
+        "ecosystem"
+      ]
+    },
+    {
+      "word": "omnivore",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An animal that eats both plants and meat.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Bears and raccoons are adaptable ___s.",
+      "clozeDistractors": [
+        "adaptation",
+        "habitat"
+      ]
+    },
+    {
+      "word": "pack",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A coordinated social family group of wolves or wild dogs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Wolves hunt far more effectively as a unified ___.",
+      "clozeDistractors": [
+        "biodiversity",
+        "prey"
+      ]
+    },
+    {
+      "word": "flock",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large group of birds flying or sheep grazing together.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A ___ of geese formed a neat V across the sky.",
+      "clozeDistractors": [
+        "hibernation",
+        "carnivore"
+      ]
+    },
+    {
+      "word": "herd",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large group of grazing mammals such as elephants or deer.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A vast ___ of zebras crossed the shallow river.",
+      "clozeDistractors": [
+        "prey",
+        "adaptation"
+      ]
+    },
+    {
+      "word": "ecosystem",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A connected biological web of living organisms and their environment.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Coral reefs are among the richest marine ___s.",
+      "clozeDistractors": [
+        "extinct",
+        "migration"
+      ]
+    },
+    {
+      "word": "adaptation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A physical or behavioral trait evolved to help survival.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Thick blubber is a vital cold-water ___ for whales.",
+      "clozeDistractors": [
+        "omnivore",
+        "nocturnal"
+      ],
+      "wordFormation": {
+        "root": "ADAPT",
+        "sentence": "Desert plants ___ to survive with tiny rain.",
+        "answer": "adapt"
+      }
+    },
+    {
+      "word": "instinct",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Inborn natural behavior requiring zero prior teaching.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Hatchling sea turtles head straight for the ocean by ___.",
+      "clozeDistractors": [
+        "herd",
+        "omnivore"
+      ],
+      "wordFormation": {
+        "root": "INSTINCT",
+        "sentence": "Birds build intricate nests ___ly.",
+        "answer": "instinctive"
+      }
+    },
+    {
+      "word": "territorial",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Actively guarding a specific home area against intruders.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Many songbirds become strongly ___ during nesting season.",
+      "clozeDistractors": [
+        "instinct",
+        "adaptation"
+      ]
+    },
+    {
+      "word": "biodiversity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The rich variety of all plant and animal life in a region.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rainforests shelter over half of Earth's land ___.",
+      "clozeDistractors": [
+        "migration",
+        "hibernation"
+      ]
+    }
+  ]
+}

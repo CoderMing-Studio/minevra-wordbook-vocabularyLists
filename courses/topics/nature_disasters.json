@@ -1,0 +1,297 @@
+{
+  "id": "nature_disasters",
+  "title": "Accidents, Emergencies & Natural Disasters",
+  "subtitle": "Safety preparedness, rescue, and natural hazards",
+  "level": "A2–B2",
+  "illustration": "nature_weather",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "earthquake",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sudden shaking of the ground caused by shifting tectonic plates.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Drop, cover, and hold on during an ___.",
+      "clozeDistractors": [
+        "wildfire",
+        "landslide"
+      ]
+    },
+    {
+      "word": "tsunami",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A towering ocean wave triggered by an undersea earthquake.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Coastal residents move immediately to high ground after a ___ alert.",
+      "clozeDistractors": [
+        "evacuate",
+        "siren"
+      ]
+    },
+    {
+      "word": "wildfire",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A fast-spreading uncontrolled fire burning across dry woods or brush.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Firefighters worked tirelessly to contain the forest ___.",
+      "clozeDistractors": [
+        "siren",
+        "collapse"
+      ]
+    },
+    {
+      "word": "landslide",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sudden rush of mud, rocks, and soil sliding down a steep slope.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Heavy rain triggered a ___ blocking the mountain pass.",
+      "clozeDistractors": [
+        "survivor",
+        "relief"
+      ]
+    },
+    {
+      "word": "eruption",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A dramatic burst of lava, ash, and gas from a volcano.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Geologists spotted warning tremors days before the ___.",
+      "clozeDistractors": [
+        "outage",
+        "landslide"
+      ],
+      "wordFormation": {
+        "root": "ERUPT",
+        "sentence": "The island volcano could ___ again.",
+        "answer": "erupt"
+      }
+    },
+    {
+      "word": "evacuate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To move people swiftly and safely out of a danger zone.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Authorities told nearby neighborhoods to ___ calmly.",
+      "clozeDistractors": [
+        "precaution",
+        "first aid"
+      ],
+      "wordFormation": {
+        "root": "EVACUATE",
+        "sentence": "Follow the posted ___ route.",
+        "answer": "evacuation"
+      }
+    },
+    {
+      "word": "shelter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A safe protected place shielding people during a storm or crisis.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The school gym opened as an emergency storm ___.",
+      "clozeDistractors": [
+        "earthquake",
+        "outage"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'shelter'",
+        "correct": [
+          "take",
+          "emergency"
+        ],
+        "wrong": [
+          "cook",
+          "peel"
+        ]
+      }
+    },
+    {
+      "word": "rescue",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To save someone from imminent danger or entrapment.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Coast guard teams managed to ___ the stranded sailors.",
+      "clozeDistractors": [
+        "landslide",
+        "resilient"
+      ]
+    },
+    {
+      "word": "siren",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A loud wailing warning signal on emergency vehicles or towers.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ambulance ___ cleared a path through busy traffic.",
+      "clozeDistractors": [
+        "shelter",
+        "eruption"
+      ]
+    },
+    {
+      "word": "first aid",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Immediate basic medical care given before professionals arrive.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every car and backpack should carry a compact ___ kit.",
+      "clozeDistractors": [
+        "emergency",
+        "collapse"
+      ]
+    },
+    {
+      "word": "emergency",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sudden urgent crisis requiring immediate action.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Keep key ___ phone numbers saved offline.",
+      "clozeDistractors": [
+        "collapse",
+        "warning"
+      ]
+    },
+    {
+      "word": "survivor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person who lives safely through a serious accident or disaster.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rescue dogs helped locate every ___ beneath the snow.",
+      "clozeDistractors": [
+        "collision",
+        "earthquake"
+      ],
+      "wordFormation": {
+        "root": "SURVIVE",
+        "sentence": "Warm gear helps hikers ___ freezing nights.",
+        "answer": "survive"
+      }
+    },
+    {
+      "word": "hazard",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A potential source of physical danger or harm.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Icy steps outside the entrance pose a slipping ___.",
+      "clozeDistractors": [
+        "resilient",
+        "evacuate"
+      ],
+      "wordFormation": {
+        "root": "HAZARD",
+        "sentence": "Store ___ chemicals safely out of reach.",
+        "answer": "hazardous"
+      }
+    },
+    {
+      "word": "collapse",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To fall down suddenly due to structural failure.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Strict building codes prevent bridges from ___ing in quakes.",
+      "clozeDistractors": [
+        "wildfire",
+        "emergency"
+      ]
+    },
+    {
+      "word": "outage",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A temporary interruption of electricity or internet service.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Keep a charged flashlight handy for winter power ___s.",
+      "clozeDistractors": [
+        "evacuate",
+        "collision"
+      ]
+    },
+    {
+      "word": "warning",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An advance notice alerting people to approaching danger.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Early storm ___s gave ships plenty of time to reach harbor.",
+      "clozeDistractors": [
+        "siren",
+        "tsunami"
+      ]
+    },
+    {
+      "word": "collision",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A forceful crash between two moving vehicles or objects.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Automatic braking prevented a highway ___.",
+      "clozeDistractors": [
+        "survivor",
+        "shelter"
+      ],
+      "wordFormation": {
+        "root": "COLLIDE",
+        "sentence": "Two cyclists almost ___d at the blind corner.",
+        "answer": "collide"
+      }
+    },
+    {
+      "word": "precaution",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sensible step taken ahead of time to prevent accidents.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Wearing a helmet is a simple safety ___.",
+      "clozeDistractors": [
+        "outage",
+        "survivor"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'precaution'",
+        "correct": [
+          "take a",
+          "safety"
+        ],
+        "wrong": [
+          "eat a",
+          "loud"
+        ]
+      }
+    },
+    {
+      "word": "relief",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Emergency food, water, and medical supplies sent to affected communities.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Volunteers packed blankets for the disaster ___ convoy.",
+      "clozeDistractors": [
+        "precaution",
+        "collision"
+      ]
+    },
+    {
+      "word": "resilient",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Designed to withstand shocks and bounce back rapidly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Smart cities build ___ power grids.",
+      "clozeDistractors": [
+        "tsunami",
+        "wildfire"
+      ]
+    }
+  ]
+}

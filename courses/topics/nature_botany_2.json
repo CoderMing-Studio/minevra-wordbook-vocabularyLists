@@ -1,0 +1,275 @@
+{
+  "id": "nature_botany_2",
+  "title": "Botany & Ecosystems 2",
+  "subtitle": "Plant science, forest layers, and Earth's biomes",
+  "level": "B2–C1",
+  "illustration": "nature_weather",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "photosynthesis",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The process plants use to turn sunlight, water, and CO2 into food and oxygen.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Green leaves power life on Earth through ___.",
+      "clozeDistractors": [
+        "bloom",
+        "sprout"
+      ]
+    },
+    {
+      "word": "pollen",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Fine powdery grains carried by bees or wind to fertilize flowers.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Bees return to the hive dusted in golden ___.",
+      "clozeDistractors": [
+        "deciduous",
+        "moss"
+      ],
+      "wordFormation": {
+        "root": "POLLEN",
+        "sentence": "Wild bees ___ countless orchard trees.",
+        "answer": "pollinate"
+      }
+    },
+    {
+      "word": "bloom",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To open brightly into full flower.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Desert wildflowers ___ overnight after rare spring rain.",
+      "clozeDistractors": [
+        "moss",
+        "nectar"
+      ]
+    },
+    {
+      "word": "sprout",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To push the very first tender green shoot out of a seed.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Tiny basil leaves began to ___ after five warm days.",
+      "clozeDistractors": [
+        "fertilizer",
+        "savanna"
+      ]
+    },
+    {
+      "word": "canopy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The high overarching roof of treetops inside a forest.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Colorful toucans live high in the rainforest ___.",
+      "clozeDistractors": [
+        "biome",
+        "sprout"
+      ]
+    },
+    {
+      "word": "deciduous",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Describing trees that shed all their leaves every autumn.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Oaks and maples are classic ___ trees.",
+      "clozeDistractors": [
+        "rainforest",
+        "fern"
+      ],
+      "oddOneOut": {
+        "words": [
+          "deciduous",
+          "maple",
+          "oak",
+          "evergreen"
+        ],
+        "odd": "evergreen",
+        "reason": "'Evergreen' trees keep green needles all year."
+      }
+    },
+    {
+      "word": "evergreen",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Keeping green needles or leaves throughout all four seasons.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Pines and spruces keep mountain slopes ___ in winter.",
+      "clozeDistractors": [
+        "photosynthesis",
+        "biome"
+      ]
+    },
+    {
+      "word": "fungi",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Living kingdom including mushrooms and molds that recycle organic matter.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Forest ___ help break down fallen logs into rich soil.",
+      "clozeDistractors": [
+        "sprout",
+        "symbiotic"
+      ]
+    },
+    {
+      "word": "moss",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Soft velvety green plant carpets growing on damp stones and bark.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Thick green ___ cushioned the shady forest boulders.",
+      "clozeDistractors": [
+        "evergreen",
+        "canopy"
+      ]
+    },
+    {
+      "word": "fern",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A feathery shade-loving plant with curling green fronds.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Delicate green ___s lined the misty waterfall trail.",
+      "clozeDistractors": [
+        "soil",
+        "nectar"
+      ]
+    },
+    {
+      "word": "soil",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Nutrient-rich upper earth layer where plants root and grow.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Adding compost keeps garden ___ dark and fertile.",
+      "clozeDistractors": [
+        "nectar",
+        "wetland"
+      ]
+    },
+    {
+      "word": "fertilizer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Natural or mineral nutrients added to help crops grow strong.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Organic ___ enriches depleted farmland safely.",
+      "clozeDistractors": [
+        "tundra",
+        "photosynthesis"
+      ],
+      "wordFormation": {
+        "root": "FERTILE",
+        "sentence": "River valleys have naturally ___ land.",
+        "answer": "fertile"
+      }
+    },
+    {
+      "word": "germinate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "When a dormant seed awakens and begins growing roots.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Warmth and moisture help tomato seeds ___ quickly.",
+      "clozeDistractors": [
+        "symbiotic",
+        "deciduous"
+      ],
+      "wordFormation": {
+        "root": "GERMINATE",
+        "sentence": "Keep the tray covered until ___ starts.",
+        "answer": "germination"
+      }
+    },
+    {
+      "word": "nectar",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sweet energy-rich liquid produced inside flowers to attract pollinators.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Hummingbirds sip sweet ___ on the wing.",
+      "clozeDistractors": [
+        "bloom",
+        "soil"
+      ]
+    },
+    {
+      "word": "biome",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A major global ecological zone shaped by climate, plants, and wildlife.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Taiga, savanna, and coral reef are distinct ___s.",
+      "clozeDistractors": [
+        "deciduous",
+        "tundra"
+      ]
+    },
+    {
+      "word": "wetland",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Water-soaked marsh or swamp acting as nature's water filter.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Restoring coastal ___s absorbs storm surges naturally.",
+      "clozeDistractors": [
+        "moss",
+        "pollen"
+      ]
+    },
+    {
+      "word": "tundra",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Vast treeless Arctic plain with permanently frozen subsoil.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Caribou roam the chilly northern ___ each summer.",
+      "clozeDistractors": [
+        "fertilizer",
+        "evergreen"
+      ]
+    },
+    {
+      "word": "rainforest",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Dense tropical forest receiving abundant rainfall year-round.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The Amazon ___ produces vast moisture and shelters millions of species.",
+      "clozeDistractors": [
+        "biome",
+        "fertilizer"
+      ]
+    },
+    {
+      "word": "savanna",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Warm grassy plain dotted with scattered flat-topped trees.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Elephants and giraffes share the sunlit African ___.",
+      "clozeDistractors": [
+        "rainforest",
+        "tundra"
+      ]
+    },
+    {
+      "word": "symbiotic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A close mutually helpful partnership between two species.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Clownfish and sea anemones share a ___ bond.",
+      "clozeDistractors": [
+        "pollen",
+        "bloom"
+      ]
+    }
+  ]
+}

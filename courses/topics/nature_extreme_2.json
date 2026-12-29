@@ -1,0 +1,242 @@
+{
+  "id": "nature_extreme_2",
+  "title": "Extreme Weather & Climate 2",
+  "subtitle": "Severe atmospheric events and climate patterns",
+  "level": "B1–B2",
+  "illustration": "nature_weather",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "hurricane",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A massive spinning tropical storm with destructive winds and rain.",
+      "visualKey": "hurricane",
+      "visualOnly": false,
+      "clozeSentence": "Coastal towns prepared shutters before the ___ hit.",
+      "clozeDistractors": [
+        "flood",
+        "drought"
+      ]
+    },
+    {
+      "word": "tornado",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A violently whirling funnel of wind touching down on land.",
+      "visualKey": "tornado",
+      "visualOnly": false,
+      "clozeSentence": "Residents hurried to shelters when the ___ siren rang.",
+      "clozeDistractors": [
+        "heatwave",
+        "avalanche"
+      ]
+    },
+    {
+      "word": "flood",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Overflowing water covering normally dry land after heavy rain.",
+      "visualKey": "flood",
+      "visualOnly": false,
+      "clozeSentence": "Days of nonstop rain caused a sudden river ___.",
+      "clozeDistractors": [
+        "avalanche",
+        "atmosphere"
+      ]
+    },
+    {
+      "word": "drought",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A prolonged dry period with dangerously little rainfall.",
+      "visualKey": "drought",
+      "visualOnly": false,
+      "clozeSentence": "Farmers conserved water carefully during the summer ___.",
+      "clozeDistractors": [
+        "frost",
+        "hurricane"
+      ]
+    },
+    {
+      "word": "blizzard",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A severe snowstorm combining heavy snow and howling winds.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Flights were grounded overnight by the fierce ___.",
+      "clozeDistractors": [
+        "forecast",
+        "hail"
+      ]
+    },
+    {
+      "word": "heatwave",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An extended stretch of unusually intense hot weather.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "City cooling centers stayed open during the July ___.",
+      "clozeDistractors": [
+        "temperature",
+        "frost"
+      ]
+    },
+    {
+      "word": "hail",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Hard pellets of frozen rain falling from thunderstorm clouds.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Loud ___ clattered sharply against the skylight.",
+      "clozeDistractors": [
+        "flood",
+        "glacier"
+      ]
+    },
+    {
+      "word": "thunderstorm",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A heavy storm marked by booming thunder and lightning.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A sudden afternoon ___ cooled down the muggy air.",
+      "clozeDistractors": [
+        "heatwave",
+        "drought"
+      ]
+    },
+    {
+      "word": "avalanche",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A massive cascade of snow roaring rapidly down a mountainside.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ski patrols check snowpacks daily to prevent an ___.",
+      "clozeDistractors": [
+        "monsoon",
+        "humidity"
+      ]
+    },
+    {
+      "word": "monsoon",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Seasonal prevailing winds bringing heavy lifesaving rains across Asia.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Lush green fields spring to life when the ___ arrives.",
+      "clozeDistractors": [
+        "humidity",
+        "forecast"
+      ]
+    },
+    {
+      "word": "cyclone",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A huge rotating low-pressure weather system forming over warm oceans.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Satellites tracked the tropical ___ across the bay.",
+      "clozeDistractors": [
+        "climate",
+        "tornado"
+      ]
+    },
+    {
+      "word": "frost",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A delicate white layer of frozen dew coating grass on chilly mornings.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Silvery ___ sparkled across the pumpkin leaves at dawn.",
+      "clozeDistractors": [
+        "hurricane",
+        "hail"
+      ]
+    },
+    {
+      "word": "humidity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The amount of moisture suspended in the air.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "High tropical ___ makes hot days feel even warmer.",
+      "clozeDistractors": [
+        "drought",
+        "frost"
+      ],
+      "wordFormation": {
+        "root": "HUMIDITY",
+        "sentence": "August afternoons here are terribly ___.",
+        "answer": "humid"
+      }
+    },
+    {
+      "word": "atmosphere",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The protective blanket of gases surrounding Earth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Earth's ___ shields life from harmful radiation.",
+      "clozeDistractors": [
+        "hail",
+        "temperature"
+      ]
+    },
+    {
+      "word": "forecast",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A scientific prediction of upcoming weather conditions.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Check the weekend ___ before packing for the hike.",
+      "clozeDistractors": [
+        "monsoon",
+        "blizzard"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'forecast'",
+        "correct": [
+          "weather",
+          "accurate"
+        ],
+        "wrong": [
+          "delicious",
+          "heavy"
+        ]
+      }
+    },
+    {
+      "word": "climate",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The long-term average weather pattern of a region.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Mediterranean regions enjoy mild winters and a sunny ___.",
+      "clozeDistractors": [
+        "humidity",
+        "monsoon"
+      ]
+    },
+    {
+      "word": "glacier",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A slow-moving river of ancient compacted mountain ice.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Warming temperatures are causing alpine ___s to shrink.",
+      "clozeDistractors": [
+        "climate",
+        "forecast"
+      ]
+    },
+    {
+      "word": "temperature",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The measured degree of warmth or coldness.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Nighttime ___s drop sharply in the high desert.",
+      "clozeDistractors": [
+        "tornado",
+        "flood"
+      ]
+    }
+  ]
+}

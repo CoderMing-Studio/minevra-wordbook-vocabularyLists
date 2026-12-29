@@ -1,0 +1,250 @@
+{
+  "id": "animals_wild_sea_2",
+  "title": "Wild Animals & Sea Life 2",
+  "subtitle": "Iconic wildlife from savannas, forests, and oceans",
+  "level": "A1–A2",
+  "illustration": "animals_wildlife",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "lion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A powerful golden wild cat known for its thick mane.",
+      "visualKey": "lion",
+      "visualOnly": true,
+      "clozeSentence": "The ___'s deep roar echoed across the savanna.",
+      "clozeDistractors": [
+        "elephant",
+        "giraffe"
+      ]
+    },
+    {
+      "word": "tiger",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A huge orange wild cat marked with bold black stripes.",
+      "visualKey": "tiger",
+      "visualOnly": true,
+      "clozeSentence": "The striped ___ moved silently through tall jungle grass.",
+      "clozeDistractors": [
+        "bear",
+        "fox"
+      ]
+    },
+    {
+      "word": "elephant",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The largest land mammal, with big ears and a long trunk.",
+      "visualKey": "elephant",
+      "visualOnly": true,
+      "clozeSentence": "The gentle ___ sprayed cool water with its trunk.",
+      "clozeDistractors": [
+        "fox",
+        "whale"
+      ]
+    },
+    {
+      "word": "giraffe",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The tallest land animal, reaching high treetops with its long neck.",
+      "visualKey": "giraffe",
+      "visualOnly": true,
+      "clozeSentence": "A spotted ___ nibbled tender acacia leaves overhead.",
+      "clozeDistractors": [
+        "kangaroo",
+        "crab"
+      ]
+    },
+    {
+      "word": "monkey",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A clever agile primate that swings easily among branches.",
+      "visualKey": "monkey",
+      "visualOnly": true,
+      "clozeSentence": "A playful ___ leaped from one branch to the next.",
+      "clozeDistractors": [
+        "dolphin",
+        "giraffe"
+      ]
+    },
+    {
+      "word": "bear",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large furry forest mammal that sleeps through winter.",
+      "visualKey": "bear",
+      "visualOnly": true,
+      "clozeSentence": "The brown ___ fished for salmon in the rushing stream.",
+      "clozeDistractors": [
+        "jellyfish",
+        "deer"
+      ]
+    },
+    {
+      "word": "zebra",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A swift African mammal covered in black-and-white stripes.",
+      "visualKey": "zebra",
+      "visualOnly": true,
+      "clozeSentence": "Every ___ has its own unique stripe pattern.",
+      "clozeDistractors": [
+        "lion",
+        "dolphin"
+      ]
+    },
+    {
+      "word": "wolf",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A wild gray hunter that lives and travels in packs.",
+      "visualKey": "wolf",
+      "visualOnly": true,
+      "clozeSentence": "A lone ___ howled softly beneath the full moon.",
+      "clozeDistractors": [
+        "giraffe",
+        "seal"
+      ]
+    },
+    {
+      "word": "fox",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A clever orange-red woodland mammal with a bushy tail.",
+      "visualKey": "fox",
+      "visualOnly": true,
+      "clozeSentence": "A bright red ___ darted quietly behind the pine trees.",
+      "clozeDistractors": [
+        "zebra",
+        "monkey"
+      ]
+    },
+    {
+      "word": "deer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A graceful forest mammal with branching antlers.",
+      "visualKey": "deer",
+      "visualOnly": true,
+      "clozeSentence": "A quiet ___ paused at the edge of the misty clearing.",
+      "clozeDistractors": [
+        "panda",
+        "whale"
+      ]
+    },
+    {
+      "word": "panda",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A gentle black-and-white bear that eats fresh bamboo.",
+      "visualKey": "panda",
+      "visualOnly": true,
+      "clozeSentence": "The giant ___ munched calmly on green bamboo shoots.",
+      "clozeDistractors": [
+        "whale",
+        "shark"
+      ]
+    },
+    {
+      "word": "kangaroo",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An Australian mammal that hops powerfully and carries young in a pouch.",
+      "visualKey": "kangaroo",
+      "visualOnly": true,
+      "clozeSentence": "A ___ bounded effortlessly across the sunlit plain.",
+      "clozeDistractors": [
+        "octopus",
+        "lion"
+      ]
+    },
+    {
+      "word": "penguin",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A black-and-white flightless bird that swims expertly in icy seas.",
+      "visualKey": "penguin",
+      "visualOnly": true,
+      "clozeSentence": "The tuxedoed ___ waddled along the snowy shore.",
+      "clozeDistractors": [
+        "seal",
+        "bear"
+      ]
+    },
+    {
+      "word": "whale",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A gigantic ocean mammal that breathes air through a blowhole.",
+      "visualKey": "whale",
+      "visualOnly": true,
+      "clozeSentence": "A blue ___ breached dramatically beside our boat.",
+      "clozeDistractors": [
+        "elephant",
+        "panda"
+      ]
+    },
+    {
+      "word": "dolphin",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An intelligent playful ocean mammal that leaps over waves.",
+      "visualKey": "dolphin",
+      "visualOnly": true,
+      "clozeSentence": "A pod of ___s raced cheerfully alongside the ferry.",
+      "clozeDistractors": [
+        "bear",
+        "octopus"
+      ]
+    },
+    {
+      "word": "shark",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A fast streamlined ocean predator with a tall dorsal fin.",
+      "visualKey": "shark",
+      "visualOnly": true,
+      "clozeSentence": "A gray ___ glided smoothly beneath the coral reef.",
+      "clozeDistractors": [
+        "fox",
+        "tiger"
+      ]
+    },
+    {
+      "word": "octopus",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A clever sea creature with eight flexible arms.",
+      "visualKey": "octopus",
+      "visualOnly": true,
+      "clozeSentence": "The purple ___ squeezed effortlessly through a tiny rock gap.",
+      "clozeDistractors": [
+        "kangaroo",
+        "zebra"
+      ]
+    },
+    {
+      "word": "jellyfish",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A translucent bell-shaped sea creature drifting with trailing tentacles.",
+      "visualKey": "jellyfish",
+      "visualOnly": true,
+      "clozeSentence": "Glowing pink ___ floated gracefully in the aquarium.",
+      "clozeDistractors": [
+        "dolphin",
+        "kangaroo"
+      ]
+    },
+    {
+      "word": "crab",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A hard-shelled coastal creature with two front pincers that walks sideways.",
+      "visualKey": "crab",
+      "visualOnly": true,
+      "clozeSentence": "A bright red ___ scuttled sideways into the wet sand.",
+      "clozeDistractors": [
+        "jellyfish",
+        "octopus"
+      ]
+    },
+    {
+      "word": "seal",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A whiskered marine mammal with flippers that basks on coastal rocks.",
+      "visualKey": "seal",
+      "visualOnly": true,
+      "clozeSentence": "A sleek gray ___ clapped its flippers on the sunny pier.",
+      "clozeDistractors": [
+        "tiger",
+        "elephant"
+      ]
+    }
+  ]
+}

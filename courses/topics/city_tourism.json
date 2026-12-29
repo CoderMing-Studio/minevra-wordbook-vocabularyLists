@@ -1,0 +1,287 @@
+{
+  "id": "city_tourism",
+  "title": "Tourism & Sightseeing",
+  "subtitle": "Exploring landmarks, culture, and unforgettable places",
+  "level": "B1–B2",
+  "illustration": "city_travel",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "landmark",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A famous recognizable monument or sight defining a city.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The stone clock tower is the city's oldest ___.",
+      "clozeDistractors": [
+        "excursion",
+        "guidebook"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'landmark'",
+        "correct": [
+          "famous",
+          "historic"
+        ],
+        "wrong": [
+          "crispy",
+          "sour"
+        ]
+      }
+    },
+    {
+      "word": "souvenir",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small keepsake bought to remember a special journey.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She brought home hand-painted tiles as a ___.",
+      "clozeDistractors": [
+        "cathedral",
+        "bustling"
+      ]
+    },
+    {
+      "word": "excursion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A fun short organized day trip to a nearby attraction.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We booked a boat ___ to the hidden sea caves.",
+      "clozeDistractors": [
+        "bustling",
+        "backpacker"
+      ]
+    },
+    {
+      "word": "guidebook",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A handy travel book filled with maps, history, and tips.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Flipping through a ___ helped us plan walking routes.",
+      "clozeDistractors": [
+        "stroll",
+        "guided tour"
+      ]
+    },
+    {
+      "word": "monument",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A grand statue or structure built to honor history.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Lanterns illuminated the marble ___ at dusk.",
+      "clozeDistractors": [
+        "resort",
+        "guidebook"
+      ]
+    },
+    {
+      "word": "cathedral",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A magnificent historic main church with soaring vaults.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Stained glass bathed the ___ floor in rainbow light.",
+      "clozeDistractors": [
+        "local",
+        "heritage"
+      ]
+    },
+    {
+      "word": "scenic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Offering breathtaking natural beauty and sweeping views.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We chose the longer ___ coastal highway.",
+      "clozeDistractors": [
+        "landmark",
+        "resort"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'scenic'",
+        "correct": [
+          "route",
+          "view"
+        ],
+        "wrong": [
+          "homework",
+          "receipt"
+        ]
+      }
+    },
+    {
+      "word": "picturesque",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "So charming and visually balanced it looks like a painting.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cobblestone alleys wind through the ___ hillside village.",
+      "clozeDistractors": [
+        "guidebook",
+        "unforgettable"
+      ]
+    },
+    {
+      "word": "bustling",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Energetically lively and full of friendly crowd motion.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Spices perfumed the ___ open-air morning bazaar.",
+      "clozeDistractors": [
+        "scenic",
+        "monument"
+      ],
+      "oddOneOut": {
+        "words": [
+          "bustling",
+          "lively",
+          "vibrant",
+          "deserted"
+        ],
+        "odd": "deserted",
+        "reason": "'Deserted' means completely empty and quiet."
+      }
+    },
+    {
+      "word": "heritage",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Valued cultural traditions, architecture, and history passed down.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Stone bridges form a proud part of the town's ___.",
+      "clozeDistractors": [
+        "panoramic",
+        "backpacker"
+      ]
+    },
+    {
+      "word": "panoramic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Wide unobstructed view stretching across an entire horizon.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The hilltop tower gave a ___ 360-degree view.",
+      "clozeDistractors": [
+        "backpacker",
+        "hospitality"
+      ]
+    },
+    {
+      "word": "stroll",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To walk slowly and pleasantly without any rush.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Locals love to ___ along the waterfront after dinner.",
+      "clozeDistractors": [
+        "off the beaten path",
+        "landmark"
+      ]
+    },
+    {
+      "word": "wander",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To roam curiously with no rigid destination in mind.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Some of our best discoveries came when we chose to ___.",
+      "clozeDistractors": [
+        "unforgettable",
+        "cathedral"
+      ]
+    },
+    {
+      "word": "backpacker",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An independent budget traveler exploring with a single pack.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every ___ swapped favorite train tips in the lounge.",
+      "clozeDistractors": [
+        "excursion",
+        "panoramic"
+      ]
+    },
+    {
+      "word": "resort",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A relaxing vacation property offering pools, dining, and recreation.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Families unwound at the quiet seaside ___.",
+      "clozeDistractors": [
+        "cathedral",
+        "off the beaten path"
+      ]
+    },
+    {
+      "word": "hospitality",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Warm generous welcome extended to visitors and guests.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Small island towns are renowned for heartfelt ___.",
+      "clozeDistractors": [
+        "bustling",
+        "souvenir"
+      ],
+      "wordFormation": {
+        "root": "HOSPITALITY",
+        "sentence": "Our hosts were wonderfully ___.",
+        "answer": "hospitable"
+      }
+    },
+    {
+      "word": "off the beaten path",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "Quiet authentic spots far from crowded tourist buses.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We rented bikes to find cafés ___.",
+      "clozeDistractors": [
+        "stroll",
+        "scenic"
+      ]
+    },
+    {
+      "word": "local",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Native to a specific neighborhood, town, or culture.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Always sample fresh ___ specialties at morning markets.",
+      "clozeDistractors": [
+        "resort",
+        "stroll"
+      ]
+    },
+    {
+      "word": "guided tour",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An educational walk led by a knowledgeable expert.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The evening ___ brought medieval legends to life.",
+      "clozeDistractors": [
+        "local",
+        "off the beaten path"
+      ]
+    },
+    {
+      "word": "unforgettable",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "So memorable and vivid that it stays with you forever.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Watching sunrise over Cappadocia was truly ___.",
+      "clozeDistractors": [
+        "souvenir",
+        "excursion"
+      ]
+    }
+  ]
+}

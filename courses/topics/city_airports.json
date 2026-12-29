@@ -1,0 +1,282 @@
+{
+  "id": "city_airports",
+  "title": "Airports, Flights & Hotels",
+  "subtitle": "Smooth travel vocabulary from check-in to hotel stay",
+  "level": "A2–B1",
+  "illustration": "city_travel",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "passport",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Official government booklet verifying identity for international travel.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Double-check that your ___ hasn't expired before booking.",
+      "clozeDistractors": [
+        "luggage",
+        "suitcase"
+      ]
+    },
+    {
+      "word": "boarding pass",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Printed or mobile ticket required to step onto your plane.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Keep your digital ___ ready at the departure gate.",
+      "clozeDistractors": [
+        "gate",
+        "delay"
+      ]
+    },
+    {
+      "word": "luggage",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Suitcases and travel bags carried on a journey.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Packing light makes carrying your ___ effortless.",
+      "clozeDistractors": [
+        "delay",
+        "reservation"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'luggage'",
+        "correct": [
+          "carry-on",
+          "claim"
+        ],
+        "wrong": [
+          "spicy",
+          "tall"
+        ]
+      }
+    },
+    {
+      "word": "suitcase",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A rectangular wheeled bag holding clothes for a trip.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She zipped up her blue ___ with room to spare.",
+      "clozeDistractors": [
+        "turbulence",
+        "hostel"
+      ]
+    },
+    {
+      "word": "terminal",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A major airport building handling departures and arrivals.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "International flights depart from ___ Two.",
+      "clozeDistractors": [
+        "check-in",
+        "suitcase"
+      ]
+    },
+    {
+      "word": "gate",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The numbered boarding lounge where passengers enter the plane.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Our flight begins boarding at ___ B14 in ten minutes.",
+      "clozeDistractors": [
+        "concierge",
+        "customs"
+      ]
+    },
+    {
+      "word": "departure",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The scheduled time a flight or train leaves.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Check the ___ board in case the gate changed.",
+      "clozeDistractors": [
+        "passport",
+        "check-in"
+      ],
+      "wordFormation": {
+        "root": "DEPART",
+        "sentence": "The evening express will ___ on time.",
+        "answer": "depart"
+      }
+    },
+    {
+      "word": "arrival",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Reaching your destination airport or station.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Friendly drivers waited right outside the ___ hall.",
+      "clozeDistractors": [
+        "suitcase",
+        "itinerary"
+      ],
+      "wordFormation": {
+        "root": "ARRIVE",
+        "sentence": "We expect to ___ just before noon.",
+        "answer": "arrive"
+      }
+    },
+    {
+      "word": "delay",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An unexpected wait pushing departure later than planned.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Fog caused a short forty-minute flight ___.",
+      "clozeDistractors": [
+        "departure",
+        "terminal"
+      ]
+    },
+    {
+      "word": "customs",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Border checkpoint where travelers declare imported goods.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Walking through ___ took less than five minutes.",
+      "clozeDistractors": [
+        "runway",
+        "reservation"
+      ]
+    },
+    {
+      "word": "runway",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The long paved strip where aircraft take off and land.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The plane aligned smoothly down the sunlit ___.",
+      "clozeDistractors": [
+        "reservation",
+        "reception"
+      ]
+    },
+    {
+      "word": "turbulence",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Bumpy pockets of shifting air encountered mid-flight.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Fasten your seatbelt whenever mild ___ begins.",
+      "clozeDistractors": [
+        "lobby",
+        "passport"
+      ]
+    },
+    {
+      "word": "jet lag",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Temporary tiredness after flying rapidly across several time zones.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Morning sunlight helps your body shake off ___ quickly.",
+      "clozeDistractors": [
+        "itinerary",
+        "gate"
+      ]
+    },
+    {
+      "word": "reservation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An advance booking securing a room, seat, or table.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We confirmed our hotel ___ two weeks ahead.",
+      "clozeDistractors": [
+        "luggage",
+        "runway"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'reservation'",
+        "correct": [
+          "make a",
+          "confirm a"
+        ],
+        "wrong": [
+          "cook a",
+          "boil"
+        ]
+      }
+    },
+    {
+      "word": "check-in",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Registering at an airport desk or hotel reception upon arrival.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Online ___ saves twenty minutes at the airport.",
+      "clozeDistractors": [
+        "gate",
+        "lobby"
+      ]
+    },
+    {
+      "word": "reception",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The front welcome desk of a hotel.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Leave your room key at ___ if you head to the beach.",
+      "clozeDistractors": [
+        "delay",
+        "boarding pass"
+      ]
+    },
+    {
+      "word": "lobby",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The spacious entrance lounge of a hotel.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Let's meet on the leather sofas in the hotel ___.",
+      "clozeDistractors": [
+        "turbulence",
+        "departure"
+      ]
+    },
+    {
+      "word": "concierge",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Helpful hotel staff recommending local dining and tickets.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ suggested an amazing hidden noodle shop.",
+      "clozeDistractors": [
+        "check-in",
+        "turbulence"
+      ]
+    },
+    {
+      "word": "hostel",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Budget-friendly shared lodging popular with young travelers.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We met hikers from five countries at the mountain ___.",
+      "clozeDistractors": [
+        "concierge",
+        "lobby"
+      ]
+    },
+    {
+      "word": "itinerary",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A day-by-day planned schedule of stops during a trip.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Our flexible ___ left plenty of free afternoons.",
+      "clozeDistractors": [
+        "boarding pass",
+        "luggage"
+      ]
+    }
+  ]
+}

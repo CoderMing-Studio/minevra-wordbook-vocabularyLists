@@ -1,0 +1,256 @@
+{
+  "id": "actions_moving_2",
+  "title": "Ways of Moving & Walking 2",
+  "subtitle": "Expressive verbs describing speed, rhythm, and grace",
+  "level": "A2–B1",
+  "illustration": "actions_senses",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "stroll",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To walk slowly and happily for pure pleasure.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Couples ___ed beneath the glowing cherry trees.",
+      "clozeDistractors": [
+        "march",
+        "tiptoe"
+      ],
+      "shades": [
+        "stroll",
+        "walk",
+        "jog",
+        "sprint"
+      ]
+    },
+    {
+      "word": "wander",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To walk casually without a fixed route or hurry.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We loved to ___ through the sunny antique market.",
+      "clozeDistractors": [
+        "sprint",
+        "crawl"
+      ]
+    },
+    {
+      "word": "march",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To walk briskly with crisp, rhythmic, purposeful steps.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The brass band began to ___ down Main Street.",
+      "clozeDistractors": [
+        "crawl",
+        "pace"
+      ]
+    },
+    {
+      "word": "tiptoe",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To walk quietly on the very tips of your toes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He had to ___ past the nursery so the baby stayed asleep.",
+      "clozeDistractors": [
+        "slip",
+        "stride"
+      ]
+    },
+    {
+      "word": "limp",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To walk unevenly while favoring an injured leg or foot.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "After twisting his ankle, he walked home with a slight ___.",
+      "clozeDistractors": [
+        "skip",
+        "tiptoe"
+      ]
+    },
+    {
+      "word": "sprint",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To run at absolute top speed for a short burst.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She saved energy to ___ the final hundred meters.",
+      "clozeDistractors": [
+        "creep",
+        "slide"
+      ]
+    },
+    {
+      "word": "jog",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To run at a steady, relaxed aerobic pace.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They ___ around the park loop every Tuesday morning.",
+      "clozeDistractors": [
+        "stroll",
+        "skip"
+      ]
+    },
+    {
+      "word": "leap",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To spring high or far across a gap with strong energy.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The deer made a graceful ___ over the fallen log.",
+      "clozeDistractors": [
+        "tiptoe",
+        "trudge"
+      ]
+    },
+    {
+      "word": "crawl",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To move low along the ground on hands and knees.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The curious baby just learned to ___ across the rug.",
+      "clozeDistractors": [
+        "jog",
+        "limp"
+      ]
+    },
+    {
+      "word": "slide",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To glide smoothly along a slick or polished surface.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Children laughed as they tried to ___ down the snowy hill.",
+      "clozeDistractors": [
+        "stumble",
+        "pace"
+      ]
+    },
+    {
+      "word": "stumble",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To briefly trip and almost lose your balance while walking.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Watch for loose cobblestones so you don't ___.",
+      "clozeDistractors": [
+        "pace",
+        "glide"
+      ]
+    },
+    {
+      "word": "slip",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To lose footing suddenly on wet, icy, or smooth ground.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Step carefully so you don't ___ on the wet tiles.",
+      "clozeDistractors": [
+        "rush",
+        "stroll"
+      ]
+    },
+    {
+      "word": "dash",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To dart suddenly and quickly in a short rush.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We made a quick ___ for the doorway when rain poured.",
+      "clozeDistractors": [
+        "trudge",
+        "sprint"
+      ]
+    },
+    {
+      "word": "pace",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To walk steadily back and forth while thinking or waiting.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He began to ___ across the waiting room before the news.",
+      "clozeDistractors": [
+        "march",
+        "stumble"
+      ]
+    },
+    {
+      "word": "skip",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To move lightly forward with alternating playful little hops.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Happy kids ___ped down the sunlit sidewalk.",
+      "clozeDistractors": [
+        "sprint",
+        "rush"
+      ]
+    },
+    {
+      "word": "glide",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To move smoothly and effortlessly as if floating.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Skaters seemed to ___ effortlessly over the fresh ice.",
+      "clozeDistractors": [
+        "crawl",
+        "wander"
+      ]
+    },
+    {
+      "word": "rush",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To move hastily with urgent speed to beat the clock.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Leave ten minutes early so you never have to ___.",
+      "clozeDistractors": [
+        "slip",
+        "jog"
+      ]
+    },
+    {
+      "word": "creep",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To advance slowly, low, and silently to avoid notice.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The striped cat began to ___ softly toward the toy mouse.",
+      "clozeDistractors": [
+        "skip",
+        "slip"
+      ]
+    },
+    {
+      "word": "stride",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To walk boldly with long, confident, decisive steps.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She entered with a calm, energetic ___.",
+      "clozeDistractors": [
+        "creep",
+        "rush"
+      ]
+    },
+    {
+      "word": "trudge",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To walk slowly with heavy tired steps through snow or mud.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Hikers had to ___ uphill through deep wet snow.",
+      "clozeDistractors": [
+        "wander",
+        "march"
+      ]
+    }
+  ]
+}

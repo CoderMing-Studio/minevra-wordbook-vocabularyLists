@@ -1,0 +1,296 @@
+{
+  "id": "nature_sustainability",
+  "title": "Pollution, Energy & Sustainability",
+  "subtitle": "Clean power, recycling, and protecting the planet",
+  "level": "B1–C1",
+  "illustration": "nature_weather",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "pollution",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Harmful substances contaminating air, water, or soil.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Electric buses dramatically lower urban air ___.",
+      "clozeDistractors": [
+        "renewable",
+        "solar"
+      ],
+      "wordFormation": {
+        "root": "POLLUTE",
+        "sentence": "Factories must never ___ local rivers.",
+        "answer": "pollute"
+      }
+    },
+    {
+      "word": "recycle",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To process used paper, glass, or metal into new materials.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rinse glass jars before placing them out to ___.",
+      "clozeDistractors": [
+        "fossil fuel",
+        "conservation"
+      ],
+      "wordFormation": {
+        "root": "RECYCLE",
+        "sentence": "Separate ___ items from general waste.",
+        "answer": "recyclable"
+      }
+    },
+    {
+      "word": "renewable",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Energy sourced from sunlight, wind, or water that never runs out.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Solar and wind are clean ___ energy sources.",
+      "clozeDistractors": [
+        "conservation",
+        "efficiency"
+      ],
+      "oddOneOut": {
+        "words": [
+          "renewable",
+          "solar",
+          "wind",
+          "coal"
+        ],
+        "odd": "coal",
+        "reason": "'Coal' is a finite fossil fuel, not renewable."
+      }
+    },
+    {
+      "word": "solar",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Powered directly by light energy from the sun.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rooftop ___ panels cut the family's power bill.",
+      "clozeDistractors": [
+        "landfill",
+        "reusable"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'solar'",
+        "correct": [
+          "panel",
+          "energy"
+        ],
+        "wrong": [
+          "rain",
+          "recipe"
+        ]
+      }
+    },
+    {
+      "word": "emissions",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Gases released into the air by engines, power plants, or factories.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Strict standards helped lower vehicle carbon ___.",
+      "clozeDistractors": [
+        "greenhouse",
+        "solar"
+      ],
+      "wordFormation": {
+        "root": "EMIT",
+        "sentence": "Electric trains ___ zero tailpipe smoke.",
+        "answer": "emit"
+      }
+    },
+    {
+      "word": "fossil fuel",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Ancient carbon fuels like coal, oil, and natural gas formed underground.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Shifting away from ___ slows global warming.",
+      "clozeDistractors": [
+        "turbine",
+        "carbon footprint"
+      ]
+    },
+    {
+      "word": "compost",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Rich garden fertilizer formed by naturally decaying food scraps and leaves.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Fruit peels and coffee grounds turn into rich ___.",
+      "clozeDistractors": [
+        "pollution",
+        "greenhouse"
+      ]
+    },
+    {
+      "word": "deforestation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Clearing vast areas of natural forest for timber or farmland.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Stopping ___ protects both rainfall and wildlife.",
+      "clozeDistractors": [
+        "solar",
+        "ecosystem"
+      ]
+    },
+    {
+      "word": "conservation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Careful protection and preservation of nature and water.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Community ___ efforts revived the local river.",
+      "clozeDistractors": [
+        "compost",
+        "emissions"
+      ],
+      "wordFormation": {
+        "root": "CONSERVE",
+        "sentence": "Turn off taps to ___ fresh water.",
+        "answer": "conserve"
+      }
+    },
+    {
+      "word": "carbon footprint",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The total greenhouse gases produced by a person or activity.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Taking trains instead of short flights shrinks your ___.",
+      "clozeDistractors": [
+        "biodegradable",
+        "efficiency"
+      ]
+    },
+    {
+      "word": "biodegradable",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Able to break down naturally and harmlessly in soil.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The cafe switched to plant-based ___ cups.",
+      "clozeDistractors": [
+        "efficiency",
+        "waste"
+      ]
+    },
+    {
+      "word": "landfill",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A designated ground site where municipal garbage is buried.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Composting keeps kitchen scraps out of the ___.",
+      "clozeDistractors": [
+        "organic",
+        "pollution"
+      ]
+    },
+    {
+      "word": "smog",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Hazy polluted fog created when smoke and exhaust mix in sunlight.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Mountain breezes cleared the city's morning ___.",
+      "clozeDistractors": [
+        "ecosystem",
+        "fossil fuel"
+      ]
+    },
+    {
+      "word": "efficiency",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Getting more output while using less energy or resources.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "LED bulbs offer remarkable energy ___.",
+      "clozeDistractors": [
+        "renewable",
+        "biodegradable"
+      ],
+      "wordFormation": {
+        "root": "EFFICIENCY",
+        "sentence": "Modern heat pumps are highly ___.",
+        "answer": "efficient"
+      }
+    },
+    {
+      "word": "greenhouse",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Heat-trapping atmospheric effect warming Earth's surface.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Reducing ___ gases protects polar ice sheets.",
+      "clozeDistractors": [
+        "fossil fuel",
+        "organic"
+      ]
+    },
+    {
+      "word": "waste",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Discarded materials or unused food thrown away.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Meal planning helps cut household food ___ in half.",
+      "clozeDistractors": [
+        "conservation",
+        "recycle"
+      ]
+    },
+    {
+      "word": "organic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Grown naturally without synthetic pesticides or chemical fertilizers.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Local farmers brought fresh ___ berries to market.",
+      "clozeDistractors": [
+        "landfill",
+        "compost"
+      ]
+    },
+    {
+      "word": "turbine",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Giant spinning blades turning wind or water flow into electricity.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Offshore wind ___s generate power for thousands of homes.",
+      "clozeDistractors": [
+        "greenhouse",
+        "landfill"
+      ]
+    },
+    {
+      "word": "reusable",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Designed to be washed and used again many times.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Bringing a ___ bottle saves hundreds of plastic bottles a year.",
+      "clozeDistractors": [
+        "turbine",
+        "organic"
+      ]
+    },
+    {
+      "word": "ecosystem",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Interconnected living community sharing water, soil, and climate.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Healthy oceans stabilize the entire global ___.",
+      "clozeDistractors": [
+        "recycle",
+        "renewable"
+      ]
+    }
+  ]
+}

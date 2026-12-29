@@ -1,0 +1,250 @@
+{
+  "id": "animals_pets_farm_1",
+  "title": "Pets & Farm Animals 1",
+  "subtitle": "Friendly household pets and farmyard animals",
+  "level": "A0–A1",
+  "illustration": "animals_wildlife",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "cat",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small furry pet with whiskers that purrs.",
+      "visualKey": "cat",
+      "visualOnly": true,
+      "clozeSentence": "Our orange ___ loves napping on the sunny windowsill.",
+      "clozeDistractors": [
+        "cow",
+        "pig"
+      ]
+    },
+    {
+      "word": "dog",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A loyal four-legged pet that barks and wags its tail.",
+      "visualKey": "dog",
+      "visualOnly": true,
+      "clozeSentence": "Take the friendly ___ for a morning walk in the park.",
+      "clozeDistractors": [
+        "horse",
+        "rabbit"
+      ]
+    },
+    {
+      "word": "cow",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large farm animal kept for milk.",
+      "visualKey": "cow",
+      "visualOnly": true,
+      "clozeSentence": "Spotted ___s grazed peacefully in the green pasture.",
+      "clozeDistractors": [
+        "rabbit",
+        "hamster"
+      ]
+    },
+    {
+      "word": "pig",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A pink farm animal with a round flat snout.",
+      "visualKey": "pig",
+      "visualOnly": true,
+      "clozeSentence": "The playful pink ___ splashed happily in the mud.",
+      "clozeDistractors": [
+        "rooster",
+        "kitten"
+      ]
+    },
+    {
+      "word": "sheep",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A fluffy farm animal raised for warm wool.",
+      "visualKey": "sheep",
+      "visualOnly": true,
+      "clozeSentence": "A flock of white ___ wandered across the hillside.",
+      "clozeDistractors": [
+        "goldfish",
+        "pig"
+      ]
+    },
+    {
+      "word": "horse",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A strong graceful animal ridden or kept on farms.",
+      "visualKey": "horse",
+      "visualOnly": true,
+      "clozeSentence": "The brown ___ galloped swiftly across the meadow.",
+      "clozeDistractors": [
+        "puppy",
+        "goat"
+      ]
+    },
+    {
+      "word": "chicken",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A common farm bird raised for fresh eggs.",
+      "visualKey": "animal_chicken",
+      "visualOnly": true,
+      "clozeSentence": "We collected warm eggs from the ___ coop at dawn.",
+      "clozeDistractors": [
+        "cat",
+        "goldfish"
+      ]
+    },
+    {
+      "word": "duck",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A swimming water bird with a flat yellow bill.",
+      "visualKey": "duck",
+      "visualOnly": true,
+      "clozeSentence": "A yellow ___ paddled smoothly across the pond.",
+      "clozeDistractors": [
+        "pig",
+        "goose"
+      ]
+    },
+    {
+      "word": "rabbit",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A soft furry animal with long ears that hops.",
+      "visualKey": "rabbit",
+      "visualOnly": true,
+      "clozeSentence": "The white ___ twitched its nose near the carrots.",
+      "clozeDistractors": [
+        "chicken",
+        "sheep"
+      ]
+    },
+    {
+      "word": "goat",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A nimble horned farm animal that loves climbing rocks.",
+      "visualKey": "goat",
+      "visualOnly": true,
+      "clozeSentence": "The mountain ___ balanced effortlessly on the ledge.",
+      "clozeDistractors": [
+        "donkey",
+        "hamster"
+      ]
+    },
+    {
+      "word": "donkey",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sturdy long-eared farm animal related to the horse.",
+      "visualKey": "donkey",
+      "visualOnly": true,
+      "clozeSentence": "The patient ___ carried baskets down the narrow path.",
+      "clozeDistractors": [
+        "hamster",
+        "parrot"
+      ]
+    },
+    {
+      "word": "rooster",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A male chicken that crows loudly at sunrise.",
+      "visualKey": "rooster",
+      "visualOnly": true,
+      "clozeSentence": "The ___ woke the entire farm before six o'clock.",
+      "clozeDistractors": [
+        "mouse",
+        "cat"
+      ]
+    },
+    {
+      "word": "turkey",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large plump farm bird with fan-shaped tail feathers.",
+      "visualKey": "turkey",
+      "visualOnly": true,
+      "clozeSentence": "A proud ___ strutted across the barn yard.",
+      "clozeDistractors": [
+        "goose",
+        "horse"
+      ]
+    },
+    {
+      "word": "hamster",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tiny round furry pet that runs on a wheel.",
+      "visualKey": "hamster",
+      "visualOnly": true,
+      "clozeSentence": "Her golden ___ stuffed sunflower seeds into its cheeks.",
+      "clozeDistractors": [
+        "cow",
+        "donkey"
+      ]
+    },
+    {
+      "word": "goldfish",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A bright orange pet fish kept in a bowl or pond.",
+      "visualKey": "goldfish",
+      "visualOnly": true,
+      "clozeSentence": "The shiny ___ darted between the green water plants.",
+      "clozeDistractors": [
+        "horse",
+        "mouse"
+      ]
+    },
+    {
+      "word": "parrot",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A colorful tropical bird that can mimic human words.",
+      "visualKey": "parrot",
+      "visualOnly": true,
+      "clozeSentence": "The red-and-blue ___ greeted every visitor with 'Hello!'",
+      "clozeDistractors": [
+        "rabbit",
+        "dog"
+      ]
+    },
+    {
+      "word": "mouse",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tiny gray rodent with large round ears and a long tail.",
+      "visualKey": "mouse",
+      "visualOnly": true,
+      "clozeSentence": "A tiny ___ nibbled a crumb near the pantry door.",
+      "clozeDistractors": [
+        "rooster",
+        "chicken"
+      ]
+    },
+    {
+      "word": "puppy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A very young playful dog.",
+      "visualKey": "puppy",
+      "visualOnly": true,
+      "clozeSentence": "The bouncy ___ chased its own tail across the lawn.",
+      "clozeDistractors": [
+        "goldfish",
+        "rooster"
+      ]
+    },
+    {
+      "word": "kitten",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A very young tiny cat.",
+      "visualKey": "kitten",
+      "visualOnly": true,
+      "clozeSentence": "The curious ___ batted gently at a ball of yarn.",
+      "clozeDistractors": [
+        "puppy",
+        "mouse"
+      ]
+    },
+    {
+      "word": "goose",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large white or gray water bird with a long neck.",
+      "visualKey": "goose",
+      "visualOnly": true,
+      "clozeSentence": "A white ___ honked loudly near the wooden dock.",
+      "clozeDistractors": [
+        "dog",
+        "cow"
+      ]
+    }
+  ]
+}

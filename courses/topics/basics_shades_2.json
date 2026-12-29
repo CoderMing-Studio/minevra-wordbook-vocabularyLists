@@ -1,0 +1,226 @@
+{
+  "id": "basics_shades_2",
+  "title": "Nuanced Shades & Visuals 2",
+  "subtitle": "Rich artistic color shades for vivid description",
+  "level": "B1–C1",
+  "illustration": "colors_shapes",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "crimson",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A deep, rich, dramatic dark red.",
+      "visualKey": "crimson",
+      "visualOnly": true,
+      "clozeSentence": "Velvet ___ curtains framed the concert stage.",
+      "clozeDistractors": [
+        "burgundy",
+        "navy"
+      ]
+    },
+    {
+      "word": "scarlet",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A vivid, fiery bright orange-red.",
+      "visualKey": "scarlet",
+      "visualOnly": true,
+      "clozeSentence": "A ___ macaw flashed across the treetops.",
+      "clozeDistractors": [
+        "teal",
+        "amber"
+      ]
+    },
+    {
+      "word": "burgundy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A rich dark wine-red shade with purple undertones.",
+      "visualKey": "burgundy",
+      "visualOnly": true,
+      "clozeSentence": "He wore a warm ___ wool scarf in December.",
+      "clozeDistractors": [
+        "amber",
+        "lavender"
+      ]
+    },
+    {
+      "word": "navy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A classic, very dark midnight blue.",
+      "visualKey": "navy",
+      "visualOnly": true,
+      "clozeSentence": "A crisp ___ blazer pairs effortlessly with white.",
+      "clozeDistractors": [
+        "ivory",
+        "crimson"
+      ]
+    },
+    {
+      "word": "turquoise",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A luminous bright tropical blue-green.",
+      "visualKey": "turquoise",
+      "visualOnly": true,
+      "clozeSentence": "Shallow ___ waters sparkled along the Aegean cove.",
+      "clozeDistractors": [
+        "indigo",
+        "emerald"
+      ]
+    },
+    {
+      "word": "teal",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A deep sophisticated dark blue-green.",
+      "visualKey": "teal",
+      "visualOnly": true,
+      "clozeSentence": "Ceramic ___ tiles brightened the modern kitchen.",
+      "clozeDistractors": [
+        "charcoal",
+        "ivory"
+      ]
+    },
+    {
+      "word": "emerald",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A radiant rich jewel-tone green.",
+      "visualKey": "emerald",
+      "visualOnly": true,
+      "clozeSentence": "After rain, the Irish hillsides glow ___ green.",
+      "clozeDistractors": [
+        "burgundy",
+        "magenta"
+      ]
+    },
+    {
+      "word": "olive",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A muted earthy yellow-green like ripe olives.",
+      "visualKey": "olive",
+      "visualOnly": true,
+      "clozeSentence": "A rugged ___ canvas backpack suited the hike.",
+      "clozeDistractors": [
+        "teal",
+        "navy"
+      ]
+    },
+    {
+      "word": "amber",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A glowing warm golden-honey orange shade.",
+      "visualKey": "amber",
+      "visualOnly": true,
+      "clozeSentence": "Autumn sunlight poured ___ light across the hall.",
+      "clozeDistractors": [
+        "gold",
+        "beige"
+      ]
+    },
+    {
+      "word": "gold",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A lustrous metallic yellow like precious gold.",
+      "visualKey": "gold",
+      "visualOnly": true,
+      "clozeSentence": "Soft ___ lettering decorated the book spine.",
+      "clozeDistractors": [
+        "beige",
+        "indigo"
+      ]
+    },
+    {
+      "word": "silver",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A cool gleaming metallic gray-white.",
+      "visualKey": "silver",
+      "visualOnly": true,
+      "clozeSentence": "Moonlight painted a ___ ribbon across the bay.",
+      "clozeDistractors": [
+        "coral",
+        "scarlet"
+      ]
+    },
+    {
+      "word": "ivory",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A soft warm creamy off-white.",
+      "visualKey": "ivory",
+      "visualOnly": true,
+      "clozeSentence": "Thick ___ stationery feels wonderful to write on.",
+      "clozeDistractors": [
+        "crimson",
+        "emerald"
+      ]
+    },
+    {
+      "word": "beige",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A calm sandy pale brown neutral tone.",
+      "visualKey": "beige",
+      "visualOnly": true,
+      "clozeSentence": "Light ___ linen curtains kept the room airy.",
+      "clozeDistractors": [
+        "navy",
+        "ivory"
+      ]
+    },
+    {
+      "word": "lavender",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A soothing pale soft lilac-purple.",
+      "visualKey": "lavender",
+      "visualOnly": true,
+      "clozeSentence": "Fields of fragrant ___ bloomed across Provence.",
+      "clozeDistractors": [
+        "emerald",
+        "charcoal"
+      ]
+    },
+    {
+      "word": "indigo",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A deep velvety twilight blue-violet.",
+      "visualKey": "indigo",
+      "visualOnly": true,
+      "clozeSentence": "Artisans dyed cotton cloth in rich natural ___.",
+      "clozeDistractors": [
+        "gold",
+        "turquoise"
+      ]
+    },
+    {
+      "word": "coral",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A cheerful warm pinkish-orange tropical hue.",
+      "visualKey": "coral",
+      "visualOnly": true,
+      "clozeSentence": "A ___ sunset lingered long after the sun dipped.",
+      "clozeDistractors": [
+        "beige",
+        "gold"
+      ]
+    },
+    {
+      "word": "magenta",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "An electric vivid purplish-pink shade.",
+      "visualKey": "magenta",
+      "visualOnly": true,
+      "clozeSentence": "Bright ___ bougainvillea spilled over the white wall.",
+      "clozeDistractors": [
+        "coral",
+        "indigo"
+      ]
+    },
+    {
+      "word": "charcoal",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A refined deep dark smoky gray.",
+      "visualKey": "charcoal",
+      "visualOnly": true,
+      "clozeSentence": "He sketched the skyline on heavy ___ paper.",
+      "clozeDistractors": [
+        "scarlet",
+        "burgundy"
+      ]
+    }
+  ]
+}

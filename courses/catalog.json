@@ -445,36 +445,36 @@
               "id": "animals_pets_farm_1",
               "title": "Pets & Farm Animals 1",
               "level": "A0–A1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/animals_pets_farm_1.json"
             },
             {
               "id": "animals_wild_sea_2",
               "title": "Wild Animals & Sea Life 2",
               "level": "A1–A2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/animals_wild_sea_2.json"
             },
             {
               "id": "animals_birds_insects_3",
               "title": "Birds, Insects & Reptiles 3",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 18,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/animals_birds_insects_3.json"
             },
             {
               "id": "animals_habitats",
               "title": "Animal Behavior & Habitats",
               "level": "B2–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/animals_habitats.json"
             }
           ]
@@ -490,72 +490,72 @@
               "id": "nature_weather_1",
               "title": "Weather & Seasons 1",
               "level": "A0–A1",
-              "wordCount": 0,
+              "wordCount": 16,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/nature_weather_1.json"
             },
             {
               "id": "nature_extreme_2",
               "title": "Extreme Weather & Climate 2",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 18,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/nature_extreme_2.json"
             },
             {
               "id": "nature_plants_1",
               "title": "Plants, Trees & Flowers 1",
               "level": "A1–A2",
-              "wordCount": 0,
+              "wordCount": 16,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/nature_plants_1.json"
             },
             {
               "id": "nature_botany_2",
               "title": "Botany & Ecosystems 2",
               "level": "B2–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/nature_botany_2.json"
             },
             {
               "id": "nature_landscapes",
               "title": "Landscapes & Geography",
               "level": "A2–B1",
-              "wordCount": 0,
+              "wordCount": 18,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/nature_landscapes.json"
             },
             {
               "id": "nature_sustainability",
               "title": "Pollution, Energy & Sustainability",
               "level": "B1–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/nature_sustainability.json"
             },
             {
               "id": "nature_ecology",
               "title": "Environmental Policy & Ecology",
               "level": "C1–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/nature_ecology.json"
             },
             {
               "id": "nature_disasters",
               "title": "Accidents, Emergencies & Natural Disasters",
               "level": "A2–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/nature_disasters.json"
             }
           ]
@@ -571,54 +571,54 @@
               "id": "city_vehicles_1",
               "title": "Vehicles & Transport 1",
               "level": "A0–A1",
-              "wordCount": 0,
+              "wordCount": 18,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/city_vehicles_1.json"
             },
             {
               "id": "city_places_1",
               "title": "Places in the City 1",
               "level": "A0–A1",
-              "wordCount": 0,
+              "wordCount": 16,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/city_places_1.json"
             },
             {
               "id": "city_directions",
               "title": "Directions & Getting Around",
               "level": "A1–A2",
-              "wordCount": 0,
+              "wordCount": 16,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/city_directions.json"
             },
             {
               "id": "city_airports",
               "title": "Airports, Flights & Hotels",
               "level": "A2–B1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/city_airports.json"
             },
             {
               "id": "city_tourism",
               "title": "Tourism & Sightseeing",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/city_tourism.json"
             },
             {
               "id": "city_urban",
               "title": "Urban Life & Infrastructure",
               "level": "B2–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/city_urban.json"
             }
           ]
@@ -634,54 +634,54 @@
               "id": "basics_time",
               "title": "Numbers, Dates & Telling Time",
               "level": "A0–A1",
-              "wordCount": 0,
+              "wordCount": 16,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/basics_time.json"
             },
             {
               "id": "basics_colors_shapes_1",
               "title": "Basic Colors & Shapes 1",
               "level": "A0–A1",
-              "wordCount": 0,
+              "wordCount": 22,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/basics_colors_shapes_1.json"
             },
             {
               "id": "basics_shades_2",
               "title": "Nuanced Shades & Visuals 2",
               "level": "B1–C1",
-              "wordCount": 0,
+              "wordCount": 18,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/basics_shades_2.json"
             },
             {
               "id": "basics_measurements",
               "title": "Sizes, Weights & Measurements",
               "level": "A1–A2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/basics_measurements.json"
             },
             {
               "id": "basics_materials_1",
               "title": "Materials & Textures 1",
               "level": "A2–B1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/basics_materials_1.json"
             },
             {
               "id": "basics_properties_2",
               "title": "Surfaces & Physical Properties 2",
               "level": "B2–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/basics_properties_2.json"
             }
           ]
@@ -697,45 +697,45 @@
               "id": "actions_everyday_1",
               "title": "Everyday Actions 1",
               "level": "A0–A1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/actions_everyday_1.json"
             },
             {
               "id": "actions_moving_2",
               "title": "Ways of Moving & Walking 2",
               "level": "A2–B1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/actions_moving_2.json"
             },
             {
               "id": "actions_precise_3",
               "title": "Precise Action Verbs 3",
               "level": "B2–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/actions_precise_3.json"
             },
             {
               "id": "actions_senses",
               "title": "The Five Senses & Perception",
               "level": "A2–B2",
-              "wordCount": 0,
+              "wordCount": 18,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/actions_senses.json"
             },
             {
               "id": "actions_speaking",
               "title": "Ways of Speaking & Looking",
               "level": "B1–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/actions_speaking.json"
             }
           ]

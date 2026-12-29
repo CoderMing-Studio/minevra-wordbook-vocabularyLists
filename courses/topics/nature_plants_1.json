@@ -1,0 +1,202 @@
+{
+  "id": "nature_plants_1",
+  "title": "Plants, Trees & Flowers 1",
+  "subtitle": "Visual guide to trees, blooms, and greenery",
+  "level": "A1–A2",
+  "illustration": "nature_weather",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "tree",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tall woody plant with a sturdy trunk and leafy branches.",
+      "visualKey": "tree",
+      "visualOnly": true,
+      "clozeSentence": "We spread our picnic blanket beneath a shady oak ___.",
+      "clozeDistractors": [
+        "rose",
+        "sunflower"
+      ]
+    },
+    {
+      "word": "flower",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The colorful blooming part of a plant.",
+      "visualKey": "flower",
+      "visualOnly": true,
+      "clozeSentence": "A bright ___ opened in the morning sunlight.",
+      "clozeDistractors": [
+        "daisy",
+        "leaf"
+      ]
+    },
+    {
+      "word": "rose",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A fragrant layered red or pink bloom with thorny stems.",
+      "visualKey": "rose",
+      "visualOnly": true,
+      "clozeSentence": "He brought a single velvety red ___ from the garden.",
+      "clozeDistractors": [
+        "leaf",
+        "root"
+      ]
+    },
+    {
+      "word": "sunflower",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tall cheerful yellow flower that turns toward the sun.",
+      "visualKey": "sunflower",
+      "visualOnly": true,
+      "clozeSentence": "A row of giant golden ___s lined the wooden fence.",
+      "clozeDistractors": [
+        "bamboo",
+        "rose"
+      ]
+    },
+    {
+      "word": "tulip",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A cup-shaped bright spring flower growing from a bulb.",
+      "visualKey": "tulip",
+      "visualOnly": true,
+      "clozeSentence": "Rows of pink and red ___s bloom every April.",
+      "clozeDistractors": [
+        "seed",
+        "leaf"
+      ]
+    },
+    {
+      "word": "daisy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A simple sunny meadow flower with white petals and a yellow center.",
+      "visualKey": "daisy",
+      "visualOnly": true,
+      "clozeSentence": "Children wove fresh ___ chains on the lawn.",
+      "clozeDistractors": [
+        "flower",
+        "root"
+      ]
+    },
+    {
+      "word": "cactus",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A thick prickly desert plant that stores water inside.",
+      "visualKey": "cactus",
+      "visualOnly": true,
+      "clozeSentence": "A tall green ___ thrived on the sunny windowsill.",
+      "clozeDistractors": [
+        "tulip",
+        "rose"
+      ]
+    },
+    {
+      "word": "grass",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Short green blades covering fields, lawns, and parks.",
+      "visualKey": "grass",
+      "visualOnly": true,
+      "clozeSentence": "Walking barefoot on cool morning ___ feels refreshing.",
+      "clozeDistractors": [
+        "leaf",
+        "bamboo"
+      ]
+    },
+    {
+      "word": "leaf",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A flat green organ on a branch that captures sunlight.",
+      "visualKey": "leaf",
+      "visualOnly": true,
+      "clozeSentence": "A single bright green ___ floated gently down the stream.",
+      "clozeDistractors": [
+        "bamboo",
+        "root"
+      ]
+    },
+    {
+      "word": "palm",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tall tropical tree crowned with fan-like fronds.",
+      "visualKey": "palm",
+      "visualOnly": true,
+      "clozeSentence": "Tall ___ trees swayed softly beside the sandy beach.",
+      "clozeDistractors": [
+        "seed",
+        "rose"
+      ]
+    },
+    {
+      "word": "pine",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tall evergreen cone-bearing tree with fragrant needles.",
+      "visualKey": "pine",
+      "visualOnly": true,
+      "clozeSentence": "The mountain trail smelled crisp with fresh ___ needles.",
+      "clozeDistractors": [
+        "flower",
+        "grass"
+      ]
+    },
+    {
+      "word": "bamboo",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tall fast-growing hollow green tropical grass stalk.",
+      "visualKey": "bamboo",
+      "visualOnly": true,
+      "clozeSentence": "Sunlight filtered softly through the tall ___ grove.",
+      "clozeDistractors": [
+        "tulip",
+        "root"
+      ]
+    },
+    {
+      "word": "branch",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A woody arm extending outward from a tree trunk.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A bluebird perched lightly on the highest ___.",
+      "clozeDistractors": [
+        "grass",
+        "rose"
+      ]
+    },
+    {
+      "word": "root",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Underground plant fibers absorbing water and anchoring the stem.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Deep ___s help old trees withstand winter gales.",
+      "clozeDistractors": [
+        "pine",
+        "grass"
+      ]
+    },
+    {
+      "word": "seed",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tiny dormant grain from which a new plant grows.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Plant each tiny ___ two centimeters deep in warm soil.",
+      "clozeDistractors": [
+        "root",
+        "branch"
+      ]
+    },
+    {
+      "word": "bush",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A low dense leafy woody shrub.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Wild berries grew thick along the thorny ___.",
+      "clozeDistractors": [
+        "flower",
+        "rose"
+      ]
+    }
+  ]
+}

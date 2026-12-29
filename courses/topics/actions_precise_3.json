@@ -1,0 +1,265 @@
+{
+  "id": "actions_precise_3",
+  "title": "Precise Action Verbs 3",
+  "subtitle": "Vivid C1–C2 physical verbs for crisp writing and speech",
+  "level": "B2–C2",
+  "illustration": "actions_senses",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "grasp",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To seize and hold something firmly with your hand or mind.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___ the handrail tightly when the ferry rolls.",
+      "clozeDistractors": [
+        "fumble",
+        "tug"
+      ]
+    },
+    {
+      "word": "clench",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To squeeze fingers, teeth, or fists tightly shut.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Try not to ___ your jaw when concentrating hard.",
+      "clozeDistractors": [
+        "nudge",
+        "toss"
+      ]
+    },
+    {
+      "word": "fumble",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To handle something clumsily while searching or nervous.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cold fingers made him ___ with the front door keys.",
+      "clozeDistractors": [
+        "toss",
+        "swerve"
+      ]
+    },
+    {
+      "word": "tug",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To pull firmly with a sharp short jerk.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The excited puppy gave a playful ___ on the leash.",
+      "clozeDistractors": [
+        "soar",
+        "carve"
+      ]
+    },
+    {
+      "word": "yank",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To pull something abruptly with sudden strong force.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Never ___ a power plug out by its thin cord.",
+      "clozeDistractors": [
+        "dodge",
+        "tug"
+      ]
+    },
+    {
+      "word": "nudge",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To gently tap someone with your elbow to get attention.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She gave me a subtle ___ to look toward the window.",
+      "clozeDistractors": [
+        "dismantle",
+        "skim"
+      ]
+    },
+    {
+      "word": "shove",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To push roughly or forcefully out of the way.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Don't ___ in line — everyone will board in time.",
+      "clozeDistractors": [
+        "grasp",
+        "dodge"
+      ]
+    },
+    {
+      "word": "hurl",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To throw something powerfully with great speed and force.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The athlete prepared to ___ the javelin across the field.",
+      "clozeDistractors": [
+        "tug",
+        "polish"
+      ]
+    },
+    {
+      "word": "toss",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To throw lightly and casually with an easy flick.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Please ___ me the car keys before you leave.",
+      "clozeDistractors": [
+        "shove",
+        "yank"
+      ],
+      "shades": [
+        "toss",
+        "throw",
+        "hurl"
+      ]
+    },
+    {
+      "word": "skim",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To glide lightly just above a surface or read quickly for main ideas.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Flat stones can ___ six times across calm lake water.",
+      "clozeDistractors": [
+        "plunge",
+        "swerve"
+      ]
+    },
+    {
+      "word": "plunge",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To dive or drop steeply and dramatically downward.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Brave swimmers ___ into the crisp fjord every January.",
+      "clozeDistractors": [
+        "swerve",
+        "retrieve"
+      ]
+    },
+    {
+      "word": "soar",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To rise effortlessly high into the open sky.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Golden eagles ___ for miles on rising warm currents.",
+      "clozeDistractors": [
+        "assemble",
+        "grasp"
+      ]
+    },
+    {
+      "word": "hover",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To stay suspended steadily in midair in one spot.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Hummingbirds can ___ motionless right beside a bloom.",
+      "clozeDistractors": [
+        "polish",
+        "nudge"
+      ]
+    },
+    {
+      "word": "swerve",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To veer sharply aside to avoid an obstacle.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The cyclist had to ___ smoothly around a deep pothole.",
+      "clozeDistractors": [
+        "fumble",
+        "plunge"
+      ]
+    },
+    {
+      "word": "dodge",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To duck or sidestep swiftly to avoid being hit.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Goalkeepers train reflexes to ___ or block fast shots.",
+      "clozeDistractors": [
+        "nudge",
+        "assemble"
+      ]
+    },
+    {
+      "word": "retrieve",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To go fetch and bring back something misplaced or stored.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The trained golden retriever raced to ___ the ball.",
+      "clozeDistractors": [
+        "toss",
+        "clench"
+      ]
+    },
+    {
+      "word": "assemble",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To fit separate parts neatly together into a finished whole.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "It took thirty minutes to ___ the wooden bookcase.",
+      "clozeDistractors": [
+        "soar",
+        "shove"
+      ],
+      "oddOneOut": {
+        "words": [
+          "assemble",
+          "build",
+          "construct",
+          "dismantle"
+        ],
+        "odd": "dismantle",
+        "reason": "'Dismantle' means taking something apart."
+      }
+    },
+    {
+      "word": "dismantle",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To carefully take a structure or machine apart piece by piece.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Crews arrived at dawn to ___ the festival stage.",
+      "clozeDistractors": [
+        "dodge",
+        "soar"
+      ]
+    },
+    {
+      "word": "carve",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To shape wood, stone, or food cleanly with a sharp blade.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Artisans ___ intricate patterns into cedar doors.",
+      "clozeDistractors": [
+        "dismantle",
+        "assemble"
+      ]
+    },
+    {
+      "word": "polish",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To rub a surface until it gleams smoothly and brightly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A soft cloth will ___ the brass handles to a mirror shine.",
+      "clozeDistractors": [
+        "clench",
+        "fumble"
+      ]
+    }
+  ]
+}

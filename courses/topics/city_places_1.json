@@ -1,0 +1,202 @@
+{
+  "id": "city_places_1",
+  "title": "Places in the City 1",
+  "subtitle": "Essential buildings, squares, and neighborhood landmarks",
+  "level": "A0–A1",
+  "illustration": "city_travel",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "school",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A place where children and students learn daily.",
+      "visualKey": "school",
+      "visualOnly": true,
+      "clozeSentence": "The cheerful bell rang as students walked to ___.",
+      "clozeDistractors": [
+        "library",
+        "museum"
+      ]
+    },
+    {
+      "word": "hospital",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A major medical center providing emergency and specialist care.",
+      "visualKey": "hospital",
+      "visualOnly": true,
+      "clozeSentence": "The city ___ opened a bright new pediatric wing.",
+      "clozeDistractors": [
+        "bank",
+        "cafe"
+      ]
+    },
+    {
+      "word": "library",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A quiet public building filled with books to borrow and study.",
+      "visualKey": "library",
+      "visualOnly": true,
+      "clozeSentence": "She spent Saturday afternoon reading at the public ___.",
+      "clozeDistractors": [
+        "cafe",
+        "bakery"
+      ]
+    },
+    {
+      "word": "museum",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A cultural hall exhibiting art, history, or science treasures.",
+      "visualKey": "museum",
+      "visualOnly": true,
+      "clozeSentence": "The ancient pottery room at the ___ was fascinating.",
+      "clozeDistractors": [
+        "bridge",
+        "library"
+      ]
+    },
+    {
+      "word": "park",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A green public outdoor space with trees, lawns, and benches.",
+      "visualKey": "park",
+      "visualOnly": true,
+      "clozeSentence": "Families gathered for a sunny picnic in the central ___.",
+      "clozeDistractors": [
+        "pharmacy",
+        "cafe"
+      ]
+    },
+    {
+      "word": "bank",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A financial building where money is safely kept or exchanged.",
+      "visualKey": "bank",
+      "visualOnly": true,
+      "clozeSentence": "He stopped by the ___ to open a savings account.",
+      "clozeDistractors": [
+        "hospital",
+        "bakery"
+      ]
+    },
+    {
+      "word": "hotel",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A hospitality building offering comfortable rooms for travelers.",
+      "visualKey": "hotel",
+      "visualOnly": true,
+      "clozeSentence": "Our cozy ___ overlooked the old town square.",
+      "clozeDistractors": [
+        "park",
+        "library"
+      ]
+    },
+    {
+      "word": "restaurant",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A place where freshly cooked meals are served at tables.",
+      "visualKey": "restaurant",
+      "visualOnly": true,
+      "clozeSentence": "We booked a quiet corner table at the seafood ___.",
+      "clozeDistractors": [
+        "cafe",
+        "bridge"
+      ]
+    },
+    {
+      "word": "cafe",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A cozy coffee shop serving warm drinks and light pastries.",
+      "visualKey": "cafe",
+      "visualOnly": true,
+      "clozeSentence": "They met at a sunlit corner ___ to sketch and talk.",
+      "clozeDistractors": [
+        "bridge",
+        "bakery"
+      ]
+    },
+    {
+      "word": "cinema",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A movie theater showing films on a giant screen.",
+      "visualKey": "cinema",
+      "visualOnly": true,
+      "clozeSentence": "We bought warm popcorn at the ___ before the previews.",
+      "clozeDistractors": [
+        "pharmacy",
+        "library"
+      ]
+    },
+    {
+      "word": "station",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A transit hub where trains or buses pick up passengers.",
+      "visualKey": "station",
+      "visualOnly": true,
+      "clozeSentence": "Meet me beneath the main clock inside the train ___.",
+      "clozeDistractors": [
+        "hospital",
+        "restaurant"
+      ]
+    },
+    {
+      "word": "bridge",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A structure spanning gracefully over a river or road.",
+      "visualKey": "bridge",
+      "visualOnly": true,
+      "clozeSentence": "Sunset views from the red suspension ___ are breathtaking.",
+      "clozeDistractors": [
+        "park",
+        "bakery"
+      ]
+    },
+    {
+      "word": "stadium",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A giant open or domed arena hosting sports and concerts.",
+      "visualKey": "stadium",
+      "visualOnly": true,
+      "clozeSentence": "Fifty thousand fans cheered inside the packed ___.",
+      "clozeDistractors": [
+        "restaurant",
+        "library"
+      ]
+    },
+    {
+      "word": "bakery",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A fragrant shop baking fresh bread, croissants, and cakes.",
+      "visualKey": "bakery",
+      "visualOnly": true,
+      "clozeSentence": "Warm crusty loaves filled the neighborhood ___ window.",
+      "clozeDistractors": [
+        "station",
+        "restaurant"
+      ]
+    },
+    {
+      "word": "pharmacy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A local shop selling medicine and everyday health care items.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The corner ___ stays open late on weekends.",
+      "clozeDistractors": [
+        "bakery",
+        "stadium"
+      ]
+    },
+    {
+      "word": "square",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An open paved plaza in the heart of a town.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Musicians played violins around the fountain in the main ___.",
+      "clozeDistractors": [
+        "hospital",
+        "library"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "city_vehicles_1",
+  "title": "Vehicles & Transport 1",
+  "subtitle": "Everyday cars, trains, planes, and boats",
+  "level": "A0–A1",
+  "illustration": "city_travel",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "car",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A four-wheeled motor vehicle for personal travel.",
+      "visualKey": "car",
+      "visualOnly": true,
+      "clozeSentence": "We loaded our camping gear into the red ___.",
+      "clozeDistractors": [
+        "train",
+        "bicycle"
+      ]
+    },
+    {
+      "word": "bus",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large passenger vehicle following city or highway routes.",
+      "visualKey": "bus",
+      "visualOnly": true,
+      "clozeSentence": "The yellow school ___ stops right at the corner.",
+      "clozeDistractors": [
+        "airplane",
+        "taxi"
+      ]
+    },
+    {
+      "word": "train",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Connected rail cars gliding smoothly along steel tracks.",
+      "visualKey": "train",
+      "visualOnly": true,
+      "clozeSentence": "The high-speed ___ reached the capital in two hours.",
+      "clozeDistractors": [
+        "taxi",
+        "scooter"
+      ]
+    },
+    {
+      "word": "bicycle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A clean human-powered two-wheeled vehicle with pedals.",
+      "visualKey": "bicycle",
+      "visualOnly": true,
+      "clozeSentence": "She rides her ___ along the river path every morning.",
+      "clozeDistractors": [
+        "tram",
+        "car"
+      ]
+    },
+    {
+      "word": "motorcycle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A fast two-wheeled motorized road vehicle.",
+      "visualKey": "motorcycle",
+      "visualOnly": true,
+      "clozeSentence": "Always wear a sturdy helmet when riding a ___.",
+      "clozeDistractors": [
+        "fire truck",
+        "ship"
+      ]
+    },
+    {
+      "word": "airplane",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A winged aircraft carrying travelers swiftly through the sky.",
+      "visualKey": "airplane",
+      "visualOnly": true,
+      "clozeSentence": "The ___ climbed smoothly above the white clouds.",
+      "clozeDistractors": [
+        "ambulance",
+        "tram"
+      ]
+    },
+    {
+      "word": "ship",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large ocean-going vessel carrying passengers or cargo.",
+      "visualKey": "ship",
+      "visualOnly": true,
+      "clozeSentence": "The huge ___ docked calmly inside the harbor.",
+      "clozeDistractors": [
+        "train",
+        "ferry"
+      ]
+    },
+    {
+      "word": "boat",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A smaller watercraft used on lakes, rivers, or coastal bays.",
+      "visualKey": "boat",
+      "visualOnly": true,
+      "clozeSentence": "We rented a wooden ___ to row across the calm lake.",
+      "clozeDistractors": [
+        "airplane",
+        "bicycle"
+      ]
+    },
+    {
+      "word": "taxi",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A licensed car hired for direct door-to-door rides.",
+      "visualKey": "taxi",
+      "visualOnly": true,
+      "clozeSentence": "We waved down a yellow ___ outside the train station.",
+      "clozeDistractors": [
+        "truck",
+        "helicopter"
+      ]
+    },
+    {
+      "word": "truck",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A heavy-duty road vehicle built to haul freight and deliveries.",
+      "visualKey": "truck",
+      "visualOnly": true,
+      "clozeSentence": "The delivery ___ unloaded fresh fruit at the market.",
+      "clozeDistractors": [
+        "helicopter",
+        "fire truck"
+      ]
+    },
+    {
+      "word": "subway",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An underground electric city rail system.",
+      "visualKey": "subway",
+      "visualOnly": true,
+      "clozeSentence": "Taking the ___ avoids all downtown traffic jams.",
+      "clozeDistractors": [
+        "rocket",
+        "bus"
+      ]
+    },
+    {
+      "word": "tram",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sleek streetcar gliding along rails embedded in city avenues.",
+      "visualKey": "tram",
+      "visualOnly": true,
+      "clozeSentence": "The historic green ___ rang its bell along the boulevard.",
+      "clozeDistractors": [
+        "car",
+        "ship"
+      ]
+    },
+    {
+      "word": "helicopter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An aircraft lifted vertically by spinning overhead rotor blades.",
+      "visualKey": "helicopter",
+      "visualOnly": true,
+      "clozeSentence": "A rescue ___ hovered safely above the ridge.",
+      "clozeDistractors": [
+        "bicycle",
+        "tram"
+      ]
+    },
+    {
+      "word": "scooter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A nimble compact two-wheeled ride for short urban trips.",
+      "visualKey": "scooter",
+      "visualOnly": true,
+      "clozeSentence": "He zip-commutes to college on an electric ___.",
+      "clozeDistractors": [
+        "ship",
+        "ambulance"
+      ]
+    },
+    {
+      "word": "fire truck",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A red emergency vehicle equipped with ladders and water hoses.",
+      "visualKey": "fire_truck",
+      "visualOnly": true,
+      "clozeSentence": "The bright red ___ raced past with flashing lights.",
+      "clozeDistractors": [
+        "truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "word": "rocket",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A towering spacecraft propelled into orbit by fiery boosters.",
+      "visualKey": "rocket",
+      "visualOnly": true,
+      "clozeSentence": "Everyone counted down as the ___ lifted off the launchpad.",
+      "clozeDistractors": [
+        "helicopter",
+        "truck"
+      ]
+    },
+    {
+      "word": "ferry",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A regular shuttle vessel carrying people and cars across water.",
+      "visualKey": "ferry",
+      "visualOnly": true,
+      "clozeSentence": "Sipping hot tea on the Istanbul ___ is unforgettable.",
+      "clozeDistractors": [
+        "rocket",
+        "fire truck"
+      ]
+    },
+    {
+      "word": "ambulance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An emergency medical van transporting patients quickly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Drivers yield immediately whenever an ___ approaches.",
+      "clozeDistractors": [
+        "bus",
+        "train"
+      ]
+    }
+  ]
+}

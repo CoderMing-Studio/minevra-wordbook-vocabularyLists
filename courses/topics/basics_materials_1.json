@@ -1,0 +1,260 @@
+{
+  "id": "basics_materials_1",
+  "title": "Materials & Textures 1",
+  "subtitle": "Common raw and manufactured everyday substances",
+  "level": "A2–B1",
+  "illustration": "colors_shapes",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "wood",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Natural sturdy material cut from tree trunks.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Warm polished ___ gives libraries a timeless feel.",
+      "clozeDistractors": [
+        "glass",
+        "plastic"
+      ],
+      "wordFormation": {
+        "root": "WOOD",
+        "sentence": "She carved a smooth ___ spoon.",
+        "answer": "wooden"
+      }
+    },
+    {
+      "word": "metal",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Hard shiny solid element like iron, steel, or aluminum.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Recycled ___ cans save enormous energy.",
+      "clozeDistractors": [
+        "stone",
+        "clay"
+      ],
+      "wordFormation": {
+        "root": "METAL",
+        "sentence": "The lamp had a sleek ___ finish.",
+        "answer": "metallic"
+      }
+    },
+    {
+      "word": "glass",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Clear transparent hard material made from melted sand.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Tall ___ windows flooded the studio with daylight.",
+      "clozeDistractors": [
+        "clay",
+        "cardboard"
+      ]
+    },
+    {
+      "word": "plastic",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Light moldable synthetic material used in everyday items.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Bring a cloth tote to skip single-use ___ bags.",
+      "clozeDistractors": [
+        "ceramic",
+        "cork"
+      ]
+    },
+    {
+      "word": "paper",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Thin flat sheets pressed from wood pulp for writing and books.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Heavy watercolor ___ absorbs paint without curling.",
+      "clozeDistractors": [
+        "foam",
+        "plastic"
+      ]
+    },
+    {
+      "word": "stone",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Hard solid natural rock shaped for paths and buildings.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Centuries of footsteps polished the ancient ___ steps.",
+      "clozeDistractors": [
+        "canvas",
+        "steel"
+      ]
+    },
+    {
+      "word": "brick",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Baked clay block stacked with mortar to build warm walls.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Exposed red ___ walls gave the loft cozy charm.",
+      "clozeDistractors": [
+        "wood",
+        "foam"
+      ]
+    },
+    {
+      "word": "rubber",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Bouncy, waterproof elastic material used for tires and soles.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Thick ___ boots keep feet dry through deep puddles.",
+      "clozeDistractors": [
+        "plastic",
+        "velvet"
+      ]
+    },
+    {
+      "word": "clay",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Soft moldable earth baked hard in a kiln to make pottery.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She shaped wet ___ smoothly on the potter's wheel.",
+      "clozeDistractors": [
+        "brick",
+        "paper"
+      ]
+    },
+    {
+      "word": "steel",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Exceptionally strong iron alloy used in bridges and knives.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Stainless ___ pans last a lifetime with basic care.",
+      "clozeDistractors": [
+        "copper",
+        "cardboard"
+      ]
+    },
+    {
+      "word": "copper",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Warm reddish-orange metal prized for wiring and cookware.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Chefs admire shiny ___ pots for rapid even heat.",
+      "clozeDistractors": [
+        "cardboard",
+        "marble"
+      ]
+    },
+    {
+      "word": "ceramic",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Hard glazed baked clay used for mugs, tiles, and plates.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He sipped espresso from a handmade blue ___ cup.",
+      "clozeDistractors": [
+        "bronze",
+        "wood"
+      ]
+    },
+    {
+      "word": "concrete",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Rock-hard structural mix of cement, sand, and gravel.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Smooth architectural ___ formed the modern museum.",
+      "clozeDistractors": [
+        "velvet",
+        "stone"
+      ]
+    },
+    {
+      "word": "cardboard",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Thick stiff layered paper used for shipping boxes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Flatten empty ___ boxes neatly for recycling.",
+      "clozeDistractors": [
+        "glass",
+        "copper"
+      ]
+    },
+    {
+      "word": "foam",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Soft airy cushiony material packed with tiny pockets of air.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Memory ___ pillows contour softly to your neck.",
+      "clozeDistractors": [
+        "stone",
+        "bronze"
+      ]
+    },
+    {
+      "word": "marble",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Luxurious veined polished natural stone used in sculpture.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cool white ___ stairs gleamed in the sunlit hall.",
+      "clozeDistractors": [
+        "clay",
+        "metal"
+      ]
+    },
+    {
+      "word": "bronze",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Golden-brown alloy of copper and tin used in statues and medals.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A weathered ___ statue stood in the central square.",
+      "clozeDistractors": [
+        "ceramic",
+        "brick"
+      ]
+    },
+    {
+      "word": "canvas",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Heavy tightly woven cloth used for sails, bags, and paintings.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Oil painters stretch fresh ___ over wooden frames.",
+      "clozeDistractors": [
+        "foam",
+        "ceramic"
+      ]
+    },
+    {
+      "word": "cork",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Light spongy bark harvested sustainably for bottle stoppers and boards.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Pin postcards cleanly onto the bedroom ___ board.",
+      "clozeDistractors": [
+        "canvas",
+        "bronze"
+      ]
+    },
+    {
+      "word": "velvet",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Rich plush textile with a deeply soft pile.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The violin rested safely inside a ___ case.",
+      "clozeDistractors": [
+        "metal",
+        "glass"
+      ]
+    }
+  ]
+}

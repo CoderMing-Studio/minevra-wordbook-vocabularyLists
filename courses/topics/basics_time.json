@@ -1,0 +1,202 @@
+{
+  "id": "basics_time",
+  "title": "Numbers, Dates & Telling Time",
+  "subtitle": "Everyday clocks, parts of the day, and calendar units",
+  "level": "A0–A1",
+  "illustration": "colors_shapes",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "morning",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The early part of the day from sunrise until noon.",
+      "visualKey": "morning",
+      "visualOnly": true,
+      "clozeSentence": "Cool fresh air makes ___ my favorite time to run.",
+      "clozeDistractors": [
+        "evening",
+        "night"
+      ]
+    },
+    {
+      "word": "noon",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Exactly twelve o'clock in the middle of the day.",
+      "visualKey": "noon",
+      "visualOnly": true,
+      "clozeSentence": "Let's break for lunch right at ___.",
+      "clozeDistractors": [
+        "calendar",
+        "second"
+      ]
+    },
+    {
+      "word": "evening",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The peaceful part of the day between late afternoon and night.",
+      "visualKey": "evening",
+      "visualOnly": true,
+      "clozeSentence": "Warm streetlamps switch on every ___ at dusk.",
+      "clozeDistractors": [
+        "second",
+        "tomorrow"
+      ]
+    },
+    {
+      "word": "night",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The dark hours between sunset and sunrise when people sleep.",
+      "visualKey": "night",
+      "visualOnly": true,
+      "clozeSentence": "Thousands of stars shone brightly across the clear ___.",
+      "clozeDistractors": [
+        "year",
+        "evening"
+      ]
+    },
+    {
+      "word": "midnight",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Twelve o'clock in the middle of the night.",
+      "visualKey": "midnight",
+      "visualOnly": true,
+      "clozeSentence": "Fireworks burst over the bay right at ___.",
+      "clozeDistractors": [
+        "yesterday",
+        "second"
+      ]
+    },
+    {
+      "word": "calendar",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A chart showing all days, weeks, and months of the year.",
+      "visualKey": "calendar",
+      "visualOnly": true,
+      "clozeSentence": "Circle our exam date clearly on the wall ___.",
+      "clozeDistractors": [
+        "noon",
+        "tomorrow"
+      ]
+    },
+    {
+      "word": "hour",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A unit of time equal to sixty minutes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The scenic ferry ride takes exactly one ___.",
+      "clozeDistractors": [
+        "midnight",
+        "evening"
+      ]
+    },
+    {
+      "word": "minute",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A short unit of time equal to sixty seconds.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Give me just one ___ to grab my jacket.",
+      "clozeDistractors": [
+        "second",
+        "year"
+      ]
+    },
+    {
+      "word": "second",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The basic tiny tick of time; sixty make one minute.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The sprinter won the race by half a ___.",
+      "clozeDistractors": [
+        "year",
+        "tomorrow"
+      ]
+    },
+    {
+      "word": "week",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A cycle of seven consecutive days from Monday through Sunday.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We practice English vocabulary every day of the ___.",
+      "clozeDistractors": [
+        "yesterday",
+        "evening"
+      ]
+    },
+    {
+      "word": "month",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "One of the twelve divisions of a calendar year.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "May is the loveliest ___ for blooming gardens.",
+      "clozeDistractors": [
+        "noon",
+        "minute"
+      ]
+    },
+    {
+      "word": "year",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Twelve months totaling 365 days as Earth orbits the sun.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Learning ten words daily builds huge fluency in one ___.",
+      "clozeDistractors": [
+        "midnight",
+        "tomorrow"
+      ]
+    },
+    {
+      "word": "today",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "This very present day happening right now.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "What is your main goal to finish ___?",
+      "clozeDistractors": [
+        "minute",
+        "evening"
+      ]
+    },
+    {
+      "word": "tomorrow",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The day coming right after today.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We are hiking up to the waterfall early ___.",
+      "clozeDistractors": [
+        "month",
+        "minute"
+      ]
+    },
+    {
+      "word": "yesterday",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The day directly before today.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "It rained heavily ___, so the hills look bright green.",
+      "clozeDistractors": [
+        "tomorrow",
+        "today"
+      ]
+    },
+    {
+      "word": "weekend",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Saturday and Sunday, usually free from school or work.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Do you have fun plans for the sunny ___?",
+      "clozeDistractors": [
+        "noon",
+        "evening"
+      ]
+    }
+  ]
+}

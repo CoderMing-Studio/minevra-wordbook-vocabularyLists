@@ -1,0 +1,296 @@
+{
+  "id": "basics_measurements",
+  "title": "Sizes, Weights & Measurements",
+  "subtitle": "Everyday units, dimensions, and describing scale",
+  "level": "A1–A2",
+  "illustration": "colors_shapes",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "length",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "How long something measures from one end to the other.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Measure the exact ___ of the table before buying a cloth.",
+      "clozeDistractors": [
+        "height",
+        "depth"
+      ],
+      "wordFormation": {
+        "root": "LONG",
+        "sentence": "Check the total ___ of the ribbon.",
+        "answer": "length"
+      }
+    },
+    {
+      "word": "width",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "How wide something measures from side to side.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The sofa's ___ barely cleared the narrow doorway.",
+      "clozeDistractors": [
+        "distance",
+        "gram"
+      ],
+      "wordFormation": {
+        "root": "WIDE",
+        "sentence": "Check the doorway ___ first.",
+        "answer": "width"
+      }
+    },
+    {
+      "word": "height",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "How tall something rises from base to top.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ceiling's generous ___ makes the studio feel open.",
+      "clozeDistractors": [
+        "gram",
+        "narrow"
+      ],
+      "wordFormation": {
+        "root": "HIGH",
+        "sentence": "Adjust your chair ___ for comfort.",
+        "answer": "height"
+      }
+    },
+    {
+      "word": "depth",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "How far down something extends below the surface.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Signs warned swimmers of the lake's sudden ___.",
+      "clozeDistractors": [
+        "tiny",
+        "scale"
+      ],
+      "wordFormation": {
+        "root": "DEEP",
+        "sentence": "Divers checked the water ___.",
+        "answer": "depth"
+      }
+    },
+    {
+      "word": "weight",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "How heavy an object or person is.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Airlines check suitcase ___ at the counter.",
+      "clozeDistractors": [
+        "wide",
+        "depth"
+      ],
+      "wordFormation": {
+        "root": "WEIGH",
+        "sentence": "Please ___ the apples on the scale.",
+        "answer": "weigh"
+      }
+    },
+    {
+      "word": "distance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The space measured between two places.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Walking that short ___ takes less than ten minutes.",
+      "clozeDistractors": [
+        "lightweight",
+        "kilogram"
+      ],
+      "wordFormation": {
+        "root": "DISTANCE",
+        "sentence": "Snowy peaks shimmered in the ___.",
+        "answer": "distance"
+      }
+    },
+    {
+      "word": "meter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The core metric unit of length (100 centimeters).",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An Olympic swimming pool is fifty ___s long.",
+      "clozeDistractors": [
+        "length",
+        "wide"
+      ]
+    },
+    {
+      "word": "kilometer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "One thousand meters, used for road distances.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The scenic village lies twelve ___s north.",
+      "clozeDistractors": [
+        "depth",
+        "average"
+      ]
+    },
+    {
+      "word": "gram",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A light metric unit of weight for food and ingredients.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The cake recipe calls for two hundred ___s of flour.",
+      "clozeDistractors": [
+        "meter",
+        "weight"
+      ]
+    },
+    {
+      "word": "kilogram",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "One thousand grams, standard metric unit of mass.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A full watermelon can weigh over five ___s.",
+      "clozeDistractors": [
+        "liter",
+        "narrow"
+      ]
+    },
+    {
+      "word": "liter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Standard metric unit measuring liquid volume.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Try to drink at least two ___s of water daily.",
+      "clozeDistractors": [
+        "narrow",
+        "shallow"
+      ]
+    },
+    {
+      "word": "tiny",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Extremely small in size.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A ___ hummingbird hovered beside the red hibiscus.",
+      "clozeDistractors": [
+        "heavy",
+        "length"
+      ],
+      "shades": [
+        "tiny",
+        "small",
+        "medium",
+        "enormous"
+      ]
+    },
+    {
+      "word": "enormous",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Astonishingly huge in size or amount.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An ___ ancient redwood towered above the path.",
+      "clozeDistractors": [
+        "average",
+        "distance"
+      ],
+      "oddOneOut": {
+        "words": [
+          "enormous",
+          "gigantic",
+          "massive",
+          "tiny"
+        ],
+        "odd": "tiny",
+        "reason": "'Tiny' means extremely small."
+      }
+    },
+    {
+      "word": "narrow",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having very little side-to-side width.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cobblestone alleys in old towns are charmingly ___.",
+      "clozeDistractors": [
+        "height",
+        "liter"
+      ]
+    },
+    {
+      "word": "wide",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Measuring a great distance from side to side.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A ___ shaded boulevard led straight to the river.",
+      "clozeDistractors": [
+        "distance",
+        "heavy"
+      ]
+    },
+    {
+      "word": "shallow",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Not deep; having very little distance to the bottom.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Young children paddled safely in the ___ tide pool.",
+      "clozeDistractors": [
+        "gram",
+        "width"
+      ]
+    },
+    {
+      "word": "heavy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Weighing a lot and requiring effort to lift.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ask a friend to help carry that ___ oak chest.",
+      "clozeDistractors": [
+        "tiny",
+        "meter"
+      ]
+    },
+    {
+      "word": "lightweight",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Weighing remarkably little and easy to carry.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Hikers love a ___ waterproof rain jacket.",
+      "clozeDistractors": [
+        "wide",
+        "tiny"
+      ]
+    },
+    {
+      "word": "scale",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A measuring device for weighing ingredients or people.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Place the mixing bowl on the kitchen ___ and zero it.",
+      "clozeDistractors": [
+        "lightweight",
+        "heavy"
+      ]
+    },
+    {
+      "word": "average",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Typical, middle-range, or calculated mean value.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ summer temperature here hovers around 26°C.",
+      "clozeDistractors": [
+        "width",
+        "height"
+      ]
+    }
+  ]
+}

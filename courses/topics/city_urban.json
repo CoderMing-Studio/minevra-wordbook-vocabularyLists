@@ -1,0 +1,275 @@
+{
+  "id": "city_urban",
+  "title": "Urban Life & Infrastructure",
+  "subtitle": "C1–C2 vocabulary for cities, transit, and civic design",
+  "level": "B2–C2",
+  "illustration": "city_travel",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "metropolis",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A vast, bustling major city serving as a cultural and economic hub.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Tokyo is a remarkably orderly modern ___.",
+      "clozeDistractors": [
+        "commuter",
+        "congestion"
+      ],
+      "wordFormation": {
+        "root": "METROPOLIS",
+        "sentence": "The ___ rail map connects millions daily.",
+        "answer": "metropolitan"
+      }
+    },
+    {
+      "word": "infrastructure",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The underlying bridges, pipes, power, and transit keeping a city running.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Smart ___ investments reduce commuter delays.",
+      "clozeDistractors": [
+        "skyline",
+        "transit"
+      ]
+    },
+    {
+      "word": "commuter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person who travels regularly into the city for work.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Express trains cut thirty minutes off every ___'s day.",
+      "clozeDistractors": [
+        "transit",
+        "revitalize"
+      ]
+    },
+    {
+      "word": "congestion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Heavy gridlocked traffic crowding major roads.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Dedicated bike lanes ease rush-hour ___.",
+      "clozeDistractors": [
+        "civic",
+        "livability"
+      ],
+      "wordFormation": {
+        "root": "CONGESTION",
+        "sentence": "Downtown avenues get heavily ___ at five.",
+        "answer": "congested"
+      }
+    },
+    {
+      "word": "pedestrian",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person traveling on foot along sidewalks and plazas.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Turning the historic avenue into a ___ zone revived shops.",
+      "clozeDistractors": [
+        "promenade",
+        "congestion"
+      ]
+    },
+    {
+      "word": "skyline",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The recognizable outline of city towers against the horizon.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Twilight lit up the glass waterfront ___.",
+      "clozeDistractors": [
+        "cosmopolitan",
+        "density"
+      ]
+    },
+    {
+      "word": "gentrification",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Rapid neighborhood redevelopment that often raises rents for longtime residents.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Planners debate how to modernize districts without harsh ___.",
+      "clozeDistractors": [
+        "metropolis",
+        "promenade"
+      ]
+    },
+    {
+      "word": "zoning",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Municipal rules guiding where homes, parks, and shops may be built.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Mixed-use ___ lets residents walk easily to groceries.",
+      "clozeDistractors": [
+        "congestion",
+        "borough"
+      ]
+    },
+    {
+      "word": "transit",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Public bus, tram, ferry, and metro transport networks.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Clean affordable public ___ connects every district.",
+      "clozeDistractors": [
+        "gentrification",
+        "pedestrian"
+      ]
+    },
+    {
+      "word": "density",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "How closely homes and buildings are clustered within an area.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Thoughtful urban ___ supports lively neighborhood cafés.",
+      "clozeDistractors": [
+        "municipality",
+        "revitalize"
+      ]
+    },
+    {
+      "word": "municipality",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A self-governing city or town administration.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ planted five thousand shade trees this spring.",
+      "clozeDistractors": [
+        "revitalize",
+        "overpass"
+      ],
+      "wordFormation": {
+        "root": "MUNICIPALITY",
+        "sentence": "Clean water is a core ___ service.",
+        "answer": "municipal"
+      }
+    },
+    {
+      "word": "civic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Relating to city citizenship, public life, and community duty.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Public libraries anchor vibrant ___ life.",
+      "clozeDistractors": [
+        "gridlock",
+        "metropolis"
+      ]
+    },
+    {
+      "word": "sprawl",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Uncontrolled outward spreading of low-density car-dependent suburbs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Green belts help contain unchecked urban ___.",
+      "clozeDistractors": [
+        "borough",
+        "skyline"
+      ]
+    },
+    {
+      "word": "revitalize",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To breathe fresh energy, beauty, and economic life into an older area.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An art museum helped ___ the quiet riverfront.",
+      "clozeDistractors": [
+        "commuter",
+        "municipality"
+      ],
+      "wordFormation": {
+        "root": "REVITALIZE",
+        "sentence": "Neighborhood ___ created three new parks.",
+        "answer": "revitalization"
+      }
+    },
+    {
+      "word": "promenade",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A wide scenic walkway designed for leisurely strolling by water.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Lanterns glowed along the evening seaside ___.",
+      "clozeDistractors": [
+        "skyline",
+        "gridlock"
+      ]
+    },
+    {
+      "word": "overpass",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An elevated roadway or footbridge crossing safely over traffic.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A planted pedestrian ___ links both halves of the park.",
+      "clozeDistractors": [
+        "transit",
+        "infrastructure"
+      ]
+    },
+    {
+      "word": "gridlock",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Complete traffic standstill where vehicles can barely move.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An unexpected parade threw central avenues into ___.",
+      "clozeDistractors": [
+        "civic",
+        "gentrification"
+      ]
+    },
+    {
+      "word": "cosmopolitan",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Richly international, diverse, and welcoming cultures from everywhere.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Istanbul has been a ___ crossroads for centuries.",
+      "clozeDistractors": [
+        "promenade",
+        "civic"
+      ]
+    },
+    {
+      "word": "livability",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "How pleasant, healthy, safe, and convenient a city feels to live in.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Clean parks and quiet streets boost urban ___.",
+      "clozeDistractors": [
+        "cosmopolitan",
+        "gridlock"
+      ],
+      "wordFormation": {
+        "root": "LIVABILITY",
+        "sentence": "Trees make dense blocks far more ___.",
+        "answer": "livable"
+      }
+    },
+    {
+      "word": "borough",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A distinct administrative district within a large city.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Each ___ has its own street markets and character.",
+      "clozeDistractors": [
+        "infrastructure",
+        "commuter"
+      ]
+    }
+  ]
+}

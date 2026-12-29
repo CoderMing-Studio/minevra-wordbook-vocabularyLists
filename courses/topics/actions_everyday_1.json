@@ -1,0 +1,250 @@
+{
+  "id": "actions_everyday_1",
+  "title": "Everyday Actions 1",
+  "subtitle": "Essential core action verbs for daily life",
+  "level": "A0–A1",
+  "illustration": "actions_senses",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "walk",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To move steadily forward on foot at a normal pace.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We love to ___ along the waterfront after dinner.",
+      "clozeDistractors": [
+        "jump",
+        "sit"
+      ]
+    },
+    {
+      "word": "run",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To move swiftly on foot faster than walking.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He likes to ___ five kilometers before breakfast.",
+      "clozeDistractors": [
+        "open",
+        "pull"
+      ]
+    },
+    {
+      "word": "jump",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To push off the ground into the air using both legs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The cat managed to ___ effortlessly onto the high shelf.",
+      "clozeDistractors": [
+        "pull",
+        "catch"
+      ]
+    },
+    {
+      "word": "sit",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To rest your body comfortably on a chair or bench.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Come ___ beside the fireplace and warm your hands.",
+      "clozeDistractors": [
+        "drop",
+        "draw"
+      ]
+    },
+    {
+      "word": "stand",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To stay upright on both feet.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Please ___ back behind the yellow safety line.",
+      "clozeDistractors": [
+        "climb",
+        "sit"
+      ]
+    },
+    {
+      "word": "open",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To move a door, lid, or book so it is no longer shut.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___ the curtains to fill the kitchen with sunlight.",
+      "clozeDistractors": [
+        "read",
+        "carry"
+      ]
+    },
+    {
+      "word": "close",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To shut a door, window, or container neatly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Remember to ___ the garden gate behind you.",
+      "clozeDistractors": [
+        "walk",
+        "climb"
+      ]
+    },
+    {
+      "word": "push",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To press forward against something to move it away.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___ the heavy wooden door firmly to open it.",
+      "clozeDistractors": [
+        "sit",
+        "listen"
+      ]
+    },
+    {
+      "word": "pull",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To tug something steadily toward yourself.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___ the handle gently instead of pushing it.",
+      "clozeDistractors": [
+        "close",
+        "stand"
+      ]
+    },
+    {
+      "word": "carry",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To hold and transport something from one place to another.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Can I help you ___ those heavy grocery bags upstairs?",
+      "clozeDistractors": [
+        "hold",
+        "catch"
+      ]
+    },
+    {
+      "word": "hold",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To keep something firmly in your hands or arms.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___ the warm mug carefully with both hands.",
+      "clozeDistractors": [
+        "catch",
+        "swim"
+      ]
+    },
+    {
+      "word": "drop",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To accidentally let something fall downward.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Be careful not to ___ the porcelain teapot.",
+      "clozeDistractors": [
+        "write",
+        "walk"
+      ]
+    },
+    {
+      "word": "throw",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To send an object through the air with a swing of your arm.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He learned to ___ a smooth curveball in the backyard.",
+      "clozeDistractors": [
+        "listen",
+        "open"
+      ]
+    },
+    {
+      "word": "catch",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To grab and stop a moving object in your hands.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She leaped sideways to ___ the flying frisbee.",
+      "clozeDistractors": [
+        "jump",
+        "hold"
+      ]
+    },
+    {
+      "word": "climb",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To move upward using hands and feet on stairs, trees, or rocks.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We started early to ___ the steep lighthouse stairs.",
+      "clozeDistractors": [
+        "open",
+        "write"
+      ]
+    },
+    {
+      "word": "swim",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To move smoothly through water using arms and legs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She goes to the indoor pool twice a week to ___.",
+      "clozeDistractors": [
+        "pull",
+        "run"
+      ]
+    },
+    {
+      "word": "write",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To form words on paper or a screen to record ideas.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Take five minutes each evening to ___ in your journal.",
+      "clozeDistractors": [
+        "drop",
+        "close"
+      ]
+    },
+    {
+      "word": "read",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To look at written words and understand their meaning.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He tries to ___ twenty pages of a novel before sleep.",
+      "clozeDistractors": [
+        "climb",
+        "drop"
+      ]
+    },
+    {
+      "word": "draw",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To create pictures or sketches using a pencil or pen.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She loves to ___ city cafes in her pocket sketchbook.",
+      "clozeDistractors": [
+        "read",
+        "write"
+      ]
+    },
+    {
+      "word": "listen",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To pay close active attention to sounds or someone speaking.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Good friends ___ warmly without rushing to interrupt.",
+      "clozeDistractors": [
+        "run",
+        "jump"
+      ]
+    }
+  ]
+}

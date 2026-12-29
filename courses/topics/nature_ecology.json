@@ -1,0 +1,275 @@
+{
+  "id": "nature_ecology",
+  "title": "Environmental Policy & Ecology",
+  "subtitle": "Advanced C1–C2 climate action and environmental science",
+  "level": "C1–C2",
+  "illustration": "nature_weather",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "mitigation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Proactive action taken to reduce the severity of climate harm.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Clean transit investments are central to climate ___.",
+      "clozeDistractors": [
+        "biosphere",
+        "reforestation"
+      ],
+      "wordFormation": {
+        "root": "MITIGATE",
+        "sentence": "Green roofs help ___ urban summer heat.",
+        "answer": "mitigate"
+      }
+    },
+    {
+      "word": "stewardship",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Responsible, ethical long-term care of shared natural resources.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Indigenous communities have practiced forest ___ for centuries.",
+      "clozeDistractors": [
+        "acidification",
+        "regulation"
+      ]
+    },
+    {
+      "word": "biosphere",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The global zone encompassing all living ecosystems on Earth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every river and forest links within one fragile ___.",
+      "clozeDistractors": [
+        "regulation",
+        "ecological"
+      ]
+    },
+    {
+      "word": "reforestation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Actively replanting native trees to restore cleared woodlands.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Large-scale ___ cools regional air and revives streams.",
+      "clozeDistractors": [
+        "net zero",
+        "sanctuary"
+      ]
+    },
+    {
+      "word": "desertification",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The gradual degradation of fertile drylands into barren desert.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Smart soil management helps halt ___.",
+      "clozeDistractors": [
+        "equilibrium",
+        "reforestation"
+      ]
+    },
+    {
+      "word": "acidification",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Rising ocean acidity caused by absorbing excess atmospheric carbon.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ocean ___ threatens delicate coral and shellfish.",
+      "clozeDistractors": [
+        "remediation",
+        "treaty"
+      ]
+    },
+    {
+      "word": "erosion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Gradual wearing away of soil or coastline by wind and water.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Deep tree roots anchor hillsides against ___.",
+      "clozeDistractors": [
+        "mitigation",
+        "equilibrium"
+      ],
+      "wordFormation": {
+        "root": "ERODE",
+        "sentence": "Heavy storms rapidly ___ bare slopes.",
+        "answer": "erode"
+      }
+    },
+    {
+      "word": "watershed",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An entire land basin draining rainfall into a shared river system.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Keeping the upper ___ clean protects drinking water downstream.",
+      "clozeDistractors": [
+        "reforestation",
+        "viability"
+      ]
+    },
+    {
+      "word": "regulation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Official legal rules protecting air, water, and ecosystems.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Clean-water ___s restored fish to urban rivers.",
+      "clozeDistractors": [
+        "erosion",
+        "desertification"
+      ],
+      "wordFormation": {
+        "root": "REGULATE",
+        "sentence": "Agencies ___ industrial chemical disposal.",
+        "answer": "regulate"
+      }
+    },
+    {
+      "word": "treaty",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A binding international agreement signed between nations.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Over 190 nations joined the global climate ___.",
+      "clozeDistractors": [
+        "subsidy",
+        "ecological"
+      ]
+    },
+    {
+      "word": "subsidy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Public funding granted to encourage clean energy or sustainable practices.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A rooftop solar ___ helped homeowners switch faster.",
+      "clozeDistractors": [
+        "ecological",
+        "irreversible"
+      ]
+    },
+    {
+      "word": "net zero",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Balancing any remaining carbon output with equal carbon removal.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Dozens of cities pledged to achieve ___ by 2040.",
+      "clozeDistractors": [
+        "depletion",
+        "mitigation"
+      ]
+    },
+    {
+      "word": "circular economy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An economic model designing products to be repaired, reused, and endlessly recycled.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A ___ eliminates the old 'make, use, discard' cycle.",
+      "clozeDistractors": [
+        "viability",
+        "acidification"
+      ]
+    },
+    {
+      "word": "ecological",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Relating to relationships among living things and their environment.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Restoring wolves triggered a positive ___ cascade.",
+      "clozeDistractors": [
+        "biosphere",
+        "subsidy"
+      ]
+    },
+    {
+      "word": "equilibrium",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A stable natural balance maintained across a complex system.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Overfishing can upset delicate marine ___.",
+      "clozeDistractors": [
+        "acidification",
+        "depletion"
+      ]
+    },
+    {
+      "word": "irreversible",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Impossible to undo or restore once lost.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Species extinction is tragically ___.",
+      "clozeDistractors": [
+        "regulation",
+        "stewardship"
+      ]
+    },
+    {
+      "word": "depletion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Severe exhaustion of finite natural reserves like groundwater.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Drip irrigation helps prevent aquifer ___.",
+      "clozeDistractors": [
+        "net zero",
+        "erosion"
+      ],
+      "wordFormation": {
+        "root": "DEPLETE",
+        "sentence": "Overuse can rapidly ___ local wells.",
+        "answer": "deplete"
+      }
+    },
+    {
+      "word": "remediation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Scientific cleanup restoring polluted land or waterways to safety.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Soil ___ turned an old factory site into a green park.",
+      "clozeDistractors": [
+        "equilibrium",
+        "net zero"
+      ]
+    },
+    {
+      "word": "sanctuary",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A legally protected safe haven for endangered wildlife.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Migrating cranes rest safely in the coastal ___.",
+      "clozeDistractors": [
+        "remediation",
+        "depletion"
+      ]
+    },
+    {
+      "word": "viability",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The practical ability of an ecosystem or clean solution to endure.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Plummeting battery prices proved electric transit's ___.",
+      "clozeDistractors": [
+        "stewardship",
+        "biosphere"
+      ],
+      "wordFormation": {
+        "root": "VIABILITY",
+        "sentence": "Solar microgrids are now economically ___.",
+        "answer": "viable"
+      }
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": "actions_senses",
+  "title": "The Five Senses & Perception",
+  "subtitle": "How we see, hear, smell, taste, and feel the world",
+  "level": "A2–B2",
+  "illustration": "actions_senses",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "sight",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The sense of seeing shapes, colors, and light with your eyes.",
+      "visualKey": "sight",
+      "visualOnly": false,
+      "clozeSentence": "Sharp ___ lets hawks spot tiny movements far below.",
+      "clozeDistractors": [
+        "smell",
+        "taste"
+      ]
+    },
+    {
+      "word": "hearing",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The sense of perceiving sounds, voices, and music through your ears.",
+      "visualKey": "hearing",
+      "visualOnly": false,
+      "clozeSentence": "Lower headphone volume to protect your ___ for life.",
+      "clozeDistractors": [
+        "vision",
+        "odor"
+      ]
+    },
+    {
+      "word": "smell",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The sense of detecting aromas and scents through your nose.",
+      "visualKey": "smell",
+      "visualOnly": false,
+      "clozeSentence": "The warm ___ of fresh cinnamon rolls filled the house.",
+      "clozeDistractors": [
+        "odor",
+        "notice"
+      ]
+    },
+    {
+      "word": "taste",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The sense of detecting sweet, salty, sour, or bitter flavors on the tongue.",
+      "visualKey": "taste",
+      "visualOnly": false,
+      "clozeSentence": "A stuffy nose temporarily dulls your sense of ___.",
+      "clozeDistractors": [
+        "texture",
+        "sight"
+      ]
+    },
+    {
+      "word": "touch",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The sense of feeling pressure, warmth, and texture through your skin.",
+      "visualKey": "touch",
+      "visualOnly": false,
+      "clozeSentence": "Soft cashmere feels unmistakable to the ___.",
+      "clozeDistractors": [
+        "observe",
+        "scent"
+      ]
+    },
+    {
+      "word": "vision",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Clear eyesight or the ability to see vividly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Regular eye exams keep your ___ sharp.",
+      "clozeDistractors": [
+        "vivid",
+        "texture"
+      ]
+    },
+    {
+      "word": "scent",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A pleasant, delicate natural smell like flowers or pine.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Evening breezes carried the sweet ___ of jasmine.",
+      "clozeDistractors": [
+        "smell",
+        "sensation"
+      ],
+      "oddOneOut": {
+        "words": [
+          "scent",
+          "aroma",
+          "fragrance",
+          "stench"
+        ],
+        "odd": "stench",
+        "reason": "'Stench' is an extremely foul unpleasant smell."
+      }
+    },
+    {
+      "word": "aroma",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A warm inviting appetizing smell from coffee, herbs, or baking.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The rich ___ of freshly ground espresso woke everyone.",
+      "clozeDistractors": [
+        "vision",
+        "taste"
+      ]
+    },
+    {
+      "word": "odor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Any distinctive smell, often neutral or unpleasant.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Baking soda absorbs lingering refrigerator ___s.",
+      "clozeDistractors": [
+        "echo",
+        "glimpse"
+      ]
+    },
+    {
+      "word": "echo",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A reflected sound bouncing clearly back across a canyon or hall.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Our cheerful shout sent a crisp ___ across the valley.",
+      "clozeDistractors": [
+        "glimpse",
+        "observe"
+      ]
+    },
+    {
+      "word": "rhythm",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A steady recurring pattern of musical beats or motion.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rain tapping on the tin roof kept a soothing ___.",
+      "clozeDistractors": [
+        "recognize",
+        "hearing"
+      ]
+    },
+    {
+      "word": "texture",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "How a surface or food physically feels when touched or chewed.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Toasted walnuts add crunch and ___ to soft oatmeal.",
+      "clozeDistractors": [
+        "sight",
+        "scent"
+      ]
+    },
+    {
+      "word": "glimpse",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A very brief fleeting look at something passing quickly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We caught a quick ___ of a red fox crossing the road.",
+      "clozeDistractors": [
+        "taste",
+        "texture"
+      ]
+    },
+    {
+      "word": "notice",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To become aware of a detail using your eyes or ears.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Did you ___ the new mural painted down the lane?",
+      "clozeDistractors": [
+        "scent",
+        "vivid"
+      ]
+    },
+    {
+      "word": "observe",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To watch something carefully and thoughtfully over time.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Astronomers ___ distant comets through mountaintop domes.",
+      "clozeDistractors": [
+        "echo",
+        "touch"
+      ],
+      "wordFormation": {
+        "root": "OBSERVE",
+        "sentence": "Careful ___ reveals hidden patterns.",
+        "answer": "observation"
+      }
+    },
+    {
+      "word": "recognize",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To identify a familiar face, voice, or tune instantly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "I would ___ her warm laugh anywhere.",
+      "clozeDistractors": [
+        "glimpse",
+        "echo"
+      ],
+      "wordFormation": {
+        "root": "RECOGNIZE",
+        "sentence": "Facial ___ unlocks modern phones.",
+        "answer": "recognition"
+      }
+    },
+    {
+      "word": "sensation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A distinct physical feeling experienced through the nerves.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Stepping from snow into a warm cabin brings a tingling ___.",
+      "clozeDistractors": [
+        "recognize",
+        "observe"
+      ]
+    },
+    {
+      "word": "vivid",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Remarkably bright, sharp, and full of lifelike clarity.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She painted the harbor in ___ turquoise and gold.",
+      "clozeDistractors": [
+        "hearing",
+        "smell"
+      ]
+    }
+  ]
+}

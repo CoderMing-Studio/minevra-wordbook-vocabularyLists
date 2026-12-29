@@ -1,0 +1,274 @@
+{
+  "id": "basics_colors_shapes_1",
+  "title": "Basic Colors & Shapes 1",
+  "subtitle": "Pure visual mastery of everyday colors and geometric shapes",
+  "level": "A0–A1",
+  "illustration": "colors_shapes",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "red",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "The bold warm color of ripe apples and strawberries.",
+      "visualKey": "red",
+      "visualOnly": true,
+      "clozeSentence": "She chose a bright ___ umbrella for rainy days.",
+      "clozeDistractors": [
+        "green",
+        "yellow"
+      ]
+    },
+    {
+      "word": "blue",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "The clear cool color of a summer sky and calm sea.",
+      "visualKey": "blue",
+      "visualOnly": true,
+      "clozeSentence": "Not a single cloud crossed the crisp ___ sky.",
+      "clozeDistractors": [
+        "purple",
+        "black"
+      ]
+    },
+    {
+      "word": "green",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "The fresh color of spring leaves and lush grass.",
+      "visualKey": "green",
+      "visualOnly": true,
+      "clozeSentence": "Tall ___ pines surrounded the mountain cabin.",
+      "clozeDistractors": [
+        "black",
+        "triangle"
+      ]
+    },
+    {
+      "word": "yellow",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "The bright cheerful color of lemons and sunflowers.",
+      "visualKey": "yellow",
+      "visualOnly": true,
+      "clozeSentence": "A ___ butterfly drifted over the garden.",
+      "clozeDistractors": [
+        "circle",
+        "heart"
+      ]
+    },
+    {
+      "word": "orange",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "The vibrant warm color blending red and yellow.",
+      "visualKey": "color_orange",
+      "visualOnly": true,
+      "clozeSentence": "Sunset painted the clouds glowing ___.",
+      "clozeDistractors": [
+        "rectangle",
+        "blue"
+      ]
+    },
+    {
+      "word": "purple",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "The rich royal color blending blue and red.",
+      "visualKey": "purple",
+      "visualOnly": true,
+      "clozeSentence": "Fragrant ___ lavender lined the stone pathway.",
+      "clozeDistractors": [
+        "oval",
+        "brown"
+      ]
+    },
+    {
+      "word": "pink",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A soft cheerful light shade of red.",
+      "visualKey": "pink",
+      "visualOnly": true,
+      "clozeSentence": "Delicate ___ cherry blossoms fell like snow.",
+      "clozeDistractors": [
+        "hexagon",
+        "square"
+      ]
+    },
+    {
+      "word": "brown",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "The warm earthy color of tree bark and roasted coffee.",
+      "visualKey": "brown",
+      "visualOnly": true,
+      "clozeSentence": "Polished ___ oak tables filled the cozy library.",
+      "clozeDistractors": [
+        "blue",
+        "oval"
+      ]
+    },
+    {
+      "word": "black",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "The deepest dark color of midnight skies.",
+      "visualKey": "black",
+      "visualOnly": true,
+      "clozeSentence": "A sleek ___ cat stretched quietly on the rug.",
+      "clozeDistractors": [
+        "orange",
+        "red"
+      ]
+    },
+    {
+      "word": "white",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "The pure bright color of fresh winter snow.",
+      "visualKey": "white",
+      "visualOnly": true,
+      "clozeSentence": "Crisp ___ clouds floated high above the sea.",
+      "clozeDistractors": [
+        "brown",
+        "purple"
+      ]
+    },
+    {
+      "word": "gray",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "The calm neutral shade midway between black and white.",
+      "visualKey": "gray",
+      "visualOnly": true,
+      "clozeSentence": "Soft ___ pebbles lined the quiet river bank.",
+      "clozeDistractors": [
+        "circle",
+        "rectangle"
+      ]
+    },
+    {
+      "word": "circle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A perfectly round flat shape with no corners.",
+      "visualKey": "circle",
+      "visualOnly": true,
+      "clozeSentence": "Draw a neat ___ using a compass.",
+      "clozeDistractors": [
+        "rectangle",
+        "diamond"
+      ]
+    },
+    {
+      "word": "square",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A four-sided shape with four equal sides and right angles.",
+      "visualKey": "square",
+      "visualOnly": true,
+      "clozeSentence": "Fold the origami paper into a neat ___.",
+      "clozeDistractors": [
+        "oval",
+        "crescent"
+      ]
+    },
+    {
+      "word": "triangle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A three-sided geometric shape with three angles.",
+      "visualKey": "triangle",
+      "visualOnly": true,
+      "clozeSentence": "Each roof gable formed a sharp ___.",
+      "clozeDistractors": [
+        "hexagon",
+        "orange"
+      ]
+    },
+    {
+      "word": "rectangle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A four-sided shape with opposite sides equal and four right angles.",
+      "visualKey": "rectangle",
+      "visualOnly": true,
+      "clozeSentence": "A standard sheet of paper is a neat ___.",
+      "clozeDistractors": [
+        "blue",
+        "white"
+      ]
+    },
+    {
+      "word": "star",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A pointed radiant shape with five or more peaks.",
+      "visualKey": "star",
+      "visualOnly": true,
+      "clozeSentence": "She placed a golden ___ at the top of the tree.",
+      "clozeDistractors": [
+        "orange",
+        "rectangle"
+      ]
+    },
+    {
+      "word": "diamond",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A symmetric four-sided rhombus standing upright on its point.",
+      "visualKey": "diamond",
+      "visualOnly": true,
+      "clozeSentence": "Kites often take the classic ___ shape.",
+      "clozeDistractors": [
+        "brown",
+        "hexagon"
+      ]
+    },
+    {
+      "word": "oval",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A smooth elongated egg-like curved shape.",
+      "visualKey": "oval",
+      "visualOnly": true,
+      "clozeSentence": "An antique ___ mirror hung above the dresser.",
+      "clozeDistractors": [
+        "gray",
+        "yellow"
+      ]
+    },
+    {
+      "word": "heart",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The classic curved symbol of love and affection.",
+      "visualKey": "heart",
+      "visualOnly": true,
+      "clozeSentence": "He drew a bright red ___ on the birthday card.",
+      "clozeDistractors": [
+        "triangle",
+        "black"
+      ]
+    },
+    {
+      "word": "pentagon",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A flat five-sided polygon.",
+      "visualKey": "pentagon",
+      "visualOnly": true,
+      "clozeSentence": "Each black panel on a classic soccer ball is a ___.",
+      "clozeDistractors": [
+        "diamond",
+        "triangle"
+      ]
+    },
+    {
+      "word": "hexagon",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A flat six-sided polygon like a honeycomb cell.",
+      "visualKey": "hexagon",
+      "visualOnly": true,
+      "clozeSentence": "Bees build wax cells in a perfect ___ grid.",
+      "clozeDistractors": [
+        "pentagon",
+        "heart"
+      ]
+    },
+    {
+      "word": "crescent",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A slender curved sickle shape like a young moon.",
+      "visualKey": "crescent",
+      "visualOnly": true,
+      "clozeSentence": "A glowing silver ___ moon rose above the hills.",
+      "clozeDistractors": [
+        "blue",
+        "green"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "actions_speaking",
+  "title": "Ways of Speaking & Looking",
+  "subtitle": "Nuanced B1–C2 verbs for voice tones and visual gaze",
+  "level": "B1–C2",
+  "illustration": "actions_senses",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "whisper",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To speak very softly using breath so only nearby ears hear.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She leaned close to ___ the secret answer.",
+      "clozeDistractors": [
+        "mumble",
+        "shout"
+      ],
+      "shades": [
+        "whisper",
+        "speak",
+        "shout",
+        "yell"
+      ]
+    },
+    {
+      "word": "mutter",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To speak quietly and indistinctly, often in annoyance.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He began to ___ under his breath when the bus drove past.",
+      "clozeDistractors": [
+        "stammer",
+        "boast"
+      ]
+    },
+    {
+      "word": "mumble",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To speak unclearly without opening the mouth cleanly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Speak clearly into the mic and try not to ___.",
+      "clozeDistractors": [
+        "boast",
+        "peer"
+      ]
+    },
+    {
+      "word": "shout",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To call out loudly so your voice carries across a distance.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He had to ___ above the roar of the stadium crowd.",
+      "clozeDistractors": [
+        "peek",
+        "overhear"
+      ]
+    },
+    {
+      "word": "yell",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To cry out at full volume from excitement, urgency, or anger.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Friends began to ___ with joy when the winning shot landed.",
+      "clozeDistractors": [
+        "squint",
+        "shout"
+      ]
+    },
+    {
+      "word": "stammer",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To pause or repeat initial sounds nervously while speaking.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Nerves made him briefly ___ during his first presentation.",
+      "clozeDistractors": [
+        "glare",
+        "interrupt"
+      ]
+    },
+    {
+      "word": "exclaim",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To cry out suddenly in delight, wonder, or surprise.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "'What a view!' she could not help but ___.",
+      "clozeDistractors": [
+        "whisper",
+        "squint"
+      ],
+      "wordFormation": {
+        "root": "EXCLAIM",
+        "sentence": "An ___ mark adds lively energy.",
+        "answer": "exclamation"
+      }
+    },
+    {
+      "word": "murmur",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To speak in a soft, gentle, low continuous tone.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A quiet ___ of approval rippled through the audience.",
+      "clozeDistractors": [
+        "shout",
+        "articulate"
+      ]
+    },
+    {
+      "word": "boast",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To talk proudly and excessively about your own achievements.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Truly skilled craftspeople rarely feel the need to ___.",
+      "clozeDistractors": [
+        "exclaim",
+        "yell"
+      ]
+    },
+    {
+      "word": "interrupt",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To break into someone else's sentence before they finish.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Wait politely for a pause so you don't ___.",
+      "clozeDistractors": [
+        "glance",
+        "peer"
+      ],
+      "wordFormation": {
+        "root": "INTERRUPT",
+        "sentence": "We worked two hours without a single ___.",
+        "answer": "interruption"
+      }
+    },
+    {
+      "word": "glance",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To take a very quick, brief casual look at something.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She took a quick ___ at her watch before boarding.",
+      "clozeDistractors": [
+        "peer",
+        "inspect"
+      ],
+      "shades": [
+        "glance",
+        "look",
+        "gaze",
+        "stare"
+      ]
+    },
+    {
+      "word": "peek",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To look quickly and playfully from behind cover.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "No fair trying to ___ at your birthday gifts early!",
+      "clozeDistractors": [
+        "scan",
+        "whisper"
+      ]
+    },
+    {
+      "word": "gaze",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To look steadily for a long time with wonder or calm thought.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We lay on blankets to ___ up at the Milky Way.",
+      "clozeDistractors": [
+        "articulate",
+        "stammer"
+      ]
+    },
+    {
+      "word": "peer",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To look closely and intently when something is dim or tiny.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He had to ___ through the foggy glass to read the street sign.",
+      "clozeDistractors": [
+        "mumble",
+        "glance"
+      ]
+    },
+    {
+      "word": "squint",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To narrow your eyes slightly against bright glare or small print.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Put on sunglasses so you don't have to ___ at noon.",
+      "clozeDistractors": [
+        "stammer",
+        "scan"
+      ]
+    },
+    {
+      "word": "inspect",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To examine something thoroughly and carefully for quality or flaws.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Engineers ___ every bridge cable once a year.",
+      "clozeDistractors": [
+        "boast",
+        "mutter"
+      ],
+      "wordFormation": {
+        "root": "INSPECT",
+        "sentence": "The ship passed safety ___ easily.",
+        "answer": "inspection"
+      }
+    },
+    {
+      "word": "scan",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To sweep your eyes rapidly over a page or crowd searching for one detail.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Quickly ___ the departure screen for our flight number.",
+      "clozeDistractors": [
+        "peek",
+        "exclaim"
+      ]
+    },
+    {
+      "word": "glare",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To fix someone with a sharp, angry look.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He gave a brief ___ when a phone rang during the concerto.",
+      "clozeDistractors": [
+        "squint",
+        "peek"
+      ]
+    },
+    {
+      "word": "overhear",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To accidentally hear someone else's nearby conversation.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "I happened to ___ them praising your new bakery.",
+      "clozeDistractors": [
+        "glare",
+        "scan"
+      ]
+    },
+    {
+      "word": "articulate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To pronounce and express complex thoughts with crisp clarity.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Great teachers ___ difficult concepts effortlessly.",
+      "clozeDistractors": [
+        "mutter",
+        "mumble"
+      ]
+    }
+  ]
+}

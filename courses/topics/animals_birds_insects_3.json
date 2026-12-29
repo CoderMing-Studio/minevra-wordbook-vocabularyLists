@@ -1,0 +1,226 @@
+{
+  "id": "animals_birds_insects_3",
+  "title": "Birds, Insects & Reptiles 3",
+  "subtitle": "Winged creatures, tiny bugs, and scaly reptiles",
+  "level": "B1–B2",
+  "illustration": "animals_wildlife",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "eagle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A majestic bird of prey with sharp vision and huge wings.",
+      "visualKey": "eagle",
+      "visualOnly": true,
+      "clozeSentence": "A bald ___ soared high above the canyon cliffs.",
+      "clozeDistractors": [
+        "swan",
+        "flamingo"
+      ]
+    },
+    {
+      "word": "owl",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A silent nocturnal bird with huge forward-facing eyes.",
+      "visualKey": "owl",
+      "visualOnly": true,
+      "clozeSentence": "A barn ___ hooted softly from the old oak tree.",
+      "clozeDistractors": [
+        "butterfly",
+        "ant"
+      ]
+    },
+    {
+      "word": "swan",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An elegant white water bird with a graceful curved neck.",
+      "visualKey": "swan",
+      "visualOnly": true,
+      "clozeSentence": "Two white ___s glided silently across the glassy lake.",
+      "clozeDistractors": [
+        "ant",
+        "frog"
+      ]
+    },
+    {
+      "word": "flamingo",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tall pink wading bird famous for standing on one leg.",
+      "visualKey": "flamingo",
+      "visualOnly": true,
+      "clozeSentence": "A bright pink ___ stood calmly in the shallow lagoon.",
+      "clozeDistractors": [
+        "mosquito",
+        "eagle"
+      ]
+    },
+    {
+      "word": "peacock",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A dazzling bird that fans out iridescent green-and-gold tail feathers.",
+      "visualKey": "peacock",
+      "visualOnly": true,
+      "clozeSentence": "The ___ spread its shimmering tail feathers in the garden.",
+      "clozeDistractors": [
+        "snake",
+        "bee"
+      ]
+    },
+    {
+      "word": "butterfly",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A delicate winged insect with vividly patterned wings.",
+      "visualKey": "butterfly",
+      "visualOnly": true,
+      "clozeSentence": "An orange monarch ___ rested lightly on a lavender bloom.",
+      "clozeDistractors": [
+        "chameleon",
+        "mosquito"
+      ]
+    },
+    {
+      "word": "bee",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A yellow-and-black buzzing insect that pollinates flowers and makes honey.",
+      "visualKey": "bee",
+      "visualOnly": true,
+      "clozeSentence": "A busy honey ___ gathered pollen from the clover.",
+      "clozeDistractors": [
+        "swan",
+        "lizard"
+      ]
+    },
+    {
+      "word": "ladybug",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tiny shiny red beetle dotted with black spots.",
+      "visualKey": "ladybug",
+      "visualOnly": true,
+      "clozeSentence": "A lucky spotted ___ landed gently on her sleeve.",
+      "clozeDistractors": [
+        "butterfly",
+        "flamingo"
+      ]
+    },
+    {
+      "word": "ant",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tiny hardworking social insect living in organized colonies.",
+      "visualKey": "ant",
+      "visualOnly": true,
+      "clozeSentence": "A single ___ can lift many times its own body weight.",
+      "clozeDistractors": [
+        "spider",
+        "turtle"
+      ]
+    },
+    {
+      "word": "spider",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An eight-legged arachnid that spins intricate silk webs.",
+      "visualKey": "spider",
+      "visualOnly": true,
+      "clozeSentence": "Morning dew sparkled across the ___'s delicate web.",
+      "clozeDistractors": [
+        "turtle",
+        "snake"
+      ]
+    },
+    {
+      "word": "dragonfly",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A swift shimmering insect with two pairs of transparent wings.",
+      "visualKey": "dragonfly",
+      "visualOnly": true,
+      "clozeSentence": "A turquoise ___ hovered above the lily pads.",
+      "clozeDistractors": [
+        "crocodile",
+        "owl"
+      ]
+    },
+    {
+      "word": "mosquito",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tiny buzzing flying insect whose bite leaves an itchy bump.",
+      "visualKey": "mosquito",
+      "visualOnly": true,
+      "clozeSentence": "Close the window screen at dusk to keep ___es out.",
+      "clozeDistractors": [
+        "eagle",
+        "bee"
+      ]
+    },
+    {
+      "word": "turtle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A slow steady reptile protected by a hard dome-shaped shell.",
+      "visualKey": "turtle",
+      "visualOnly": true,
+      "clozeSentence": "The green ___ poked its head calmly out of its shell.",
+      "clozeDistractors": [
+        "flamingo",
+        "mosquito"
+      ]
+    },
+    {
+      "word": "frog",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A smooth green amphibian that leaps strongly and croaks near ponds.",
+      "visualKey": "frog",
+      "visualOnly": true,
+      "clozeSentence": "A bright green ___ leaped onto the floating lily pad.",
+      "clozeDistractors": [
+        "bee",
+        "chameleon"
+      ]
+    },
+    {
+      "word": "snake",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A long legless reptile that slithers smoothly along the ground.",
+      "visualKey": "snake",
+      "visualOnly": true,
+      "clozeSentence": "A harmless garden ___ slipped quietly into the tall grass.",
+      "clozeDistractors": [
+        "spider",
+        "peacock"
+      ]
+    },
+    {
+      "word": "crocodile",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large armored river reptile with powerful jaws.",
+      "visualKey": "crocodile",
+      "visualOnly": true,
+      "clozeSentence": "A huge green ___ floated motionless like a log in the river.",
+      "clozeDistractors": [
+        "turtle",
+        "spider"
+      ]
+    },
+    {
+      "word": "lizard",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A nimble scaly reptile with four legs and a long tail.",
+      "visualKey": "lizard",
+      "visualOnly": true,
+      "clozeSentence": "A small green ___ sunbathed on the warm stone wall.",
+      "clozeDistractors": [
+        "crocodile",
+        "snake"
+      ]
+    },
+    {
+      "word": "chameleon",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A slow climbing reptile famous for shifting its skin color.",
+      "visualKey": "chameleon",
+      "visualOnly": true,
+      "clozeSentence": "The ___ changed color to blend seamlessly into the branch.",
+      "clozeDistractors": [
+        "owl",
+        "swan"
+      ]
+    }
+  ]
+}

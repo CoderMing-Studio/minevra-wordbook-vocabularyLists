@@ -1,0 +1,202 @@
+{
+  "id": "nature_weather_1",
+  "title": "Weather & Seasons 1",
+  "subtitle": "Everyday sky conditions and the four seasons",
+  "level": "A0–A1",
+  "illustration": "nature_weather",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "sun",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The bright golden star that gives Earth light and warmth.",
+      "visualKey": "sun",
+      "visualOnly": true,
+      "clozeSentence": "The warm morning ___ dried the dew on the grass.",
+      "clozeDistractors": [
+        "snow",
+        "cloud"
+      ]
+    },
+    {
+      "word": "rain",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Drops of water falling from gray clouds.",
+      "visualKey": "rain",
+      "visualOnly": true,
+      "clozeSentence": "Grab an umbrella — steady ___ is starting outside.",
+      "clozeDistractors": [
+        "storm",
+        "ice"
+      ]
+    },
+    {
+      "word": "snow",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Soft white ice crystals falling gently in cold winter air.",
+      "visualKey": "snow",
+      "visualOnly": true,
+      "clozeSentence": "Fresh white ___ blanketed the quiet village overnight.",
+      "clozeDistractors": [
+        "ice",
+        "winter"
+      ]
+    },
+    {
+      "word": "cloud",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A white or gray floating mass of tiny water droplets in the sky.",
+      "visualKey": "cloud",
+      "visualOnly": true,
+      "clozeSentence": "Fluffy white ___s drifted slowly overhead.",
+      "clozeDistractors": [
+        "summer",
+        "snow"
+      ]
+    },
+    {
+      "word": "wind",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Moving air blowing across the outdoors.",
+      "visualKey": "wind",
+      "visualOnly": true,
+      "clozeSentence": "A cool autumn ___ swirled the golden leaves.",
+      "clozeDistractors": [
+        "sunny",
+        "ice"
+      ]
+    },
+    {
+      "word": "storm",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Severe weather with strong winds, heavy rain, and thunder.",
+      "visualKey": "storm",
+      "visualOnly": true,
+      "clozeSentence": "Everyone stayed cozy indoors during the summer ___.",
+      "clozeDistractors": [
+        "rain",
+        "winter"
+      ]
+    },
+    {
+      "word": "rainbow",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A colorful curved arc appearing in the sky after rain.",
+      "visualKey": "rainbow",
+      "visualOnly": true,
+      "clozeSentence": "A vivid ___ arched right over the wet valley.",
+      "clozeDistractors": [
+        "wind",
+        "snow"
+      ]
+    },
+    {
+      "word": "fog",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Thick low cloud near the ground reducing visibility.",
+      "visualKey": "fog",
+      "visualOnly": true,
+      "clozeSentence": "Drivers switched on headlights in the dense morning ___.",
+      "clozeDistractors": [
+        "ice",
+        "summer"
+      ]
+    },
+    {
+      "word": "ice",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Solid frozen water forming on cold surfaces.",
+      "visualKey": "ice",
+      "visualOnly": true,
+      "clozeSentence": "Watch your step on the slippery ___ along the path.",
+      "clozeDistractors": [
+        "summer",
+        "winter"
+      ]
+    },
+    {
+      "word": "lightning",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sudden bright electric flash crossing a storm sky.",
+      "visualKey": "lightning",
+      "visualOnly": true,
+      "clozeSentence": "A jagged bolt of ___ lit up the dark clouds.",
+      "clozeDistractors": [
+        "sunny",
+        "snow"
+      ]
+    },
+    {
+      "word": "spring",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The fresh blooming season between winter and summer.",
+      "visualKey": "spring",
+      "visualOnly": true,
+      "clozeSentence": "Cherry blossoms open every ___ across the park.",
+      "clozeDistractors": [
+        "rain",
+        "fog"
+      ]
+    },
+    {
+      "word": "summer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The warmest sunniest season of the year.",
+      "visualKey": "summer",
+      "visualOnly": true,
+      "clozeSentence": "Long golden evenings make ___ perfect for beach trips.",
+      "clozeDistractors": [
+        "wind",
+        "winter"
+      ]
+    },
+    {
+      "word": "autumn",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The crisp season when leaves turn red and gold before winter.",
+      "visualKey": "autumn",
+      "visualOnly": true,
+      "clozeSentence": "Crunchy orange leaves covered the sidewalk in ___.",
+      "clozeDistractors": [
+        "fog",
+        "snow"
+      ]
+    },
+    {
+      "word": "winter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The coldest season of the year, bringing frost and snow.",
+      "visualKey": "winter",
+      "visualOnly": true,
+      "clozeSentence": "Hot cocoa tastes best on snowy ___ nights.",
+      "clozeDistractors": [
+        "spring",
+        "fog"
+      ]
+    },
+    {
+      "word": "sunny",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Bright with clear skies and warm sunshine.",
+      "visualKey": "sunny",
+      "visualOnly": true,
+      "clozeSentence": "Let's plan a picnic on Saturday — the forecast is ___.",
+      "clozeDistractors": [
+        "winter",
+        "autumn"
+      ]
+    },
+    {
+      "word": "cloudy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Covered with gray or white clouds blocking direct sun.",
+      "visualKey": "cloudy",
+      "visualOnly": true,
+      "clozeSentence": "It stayed cool and ___ throughout the afternoon.",
+      "clozeDistractors": [
+        "rain",
+        "snow"
+      ]
+    }
+  ]
+}

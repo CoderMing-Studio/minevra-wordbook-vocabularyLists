@@ -1,0 +1,202 @@
+{
+  "id": "city_directions",
+  "title": "Directions & Getting Around",
+  "subtitle": "Navigation signs, street orientation, and asking the way",
+  "level": "A1–A2",
+  "illustration": "city_travel",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "left",
+      "partOfSpeech": "direction",
+      "simpleDefinition": "The direction opposite to right.",
+      "visualKey": "left",
+      "visualOnly": true,
+      "clozeSentence": "Turn ___ right after the stone fountain.",
+      "clozeDistractors": [
+        "straight",
+        "turn"
+      ]
+    },
+    {
+      "word": "right",
+      "partOfSpeech": "direction",
+      "simpleDefinition": "The direction opposite to left.",
+      "visualKey": "right",
+      "visualOnly": true,
+      "clozeSentence": "The museum entrance is on your ___.",
+      "clozeDistractors": [
+        "traffic light",
+        "compass"
+      ]
+    },
+    {
+      "word": "straight",
+      "partOfSpeech": "adverb",
+      "simpleDefinition": "Continuing directly forward without turning.",
+      "visualKey": "dir_straight",
+      "visualOnly": true,
+      "clozeSentence": "Walk ___ ahead for two blocks until you see the park.",
+      "clozeDistractors": [
+        "compass",
+        "south"
+      ]
+    },
+    {
+      "word": "turn",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To change direction onto another street or path.",
+      "visualKey": "turn",
+      "visualOnly": true,
+      "clozeSentence": "Take the next ___ toward the harbor.",
+      "clozeDistractors": [
+        "intersection",
+        "straight"
+      ]
+    },
+    {
+      "word": "crosswalk",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Painted white stripes marking a safe pedestrian road crossing.",
+      "visualKey": "crosswalk",
+      "visualOnly": true,
+      "clozeSentence": "Always look both ways before stepping onto the ___.",
+      "clozeDistractors": [
+        "east",
+        "compass"
+      ]
+    },
+    {
+      "word": "traffic light",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Red, yellow, and green signal controlling intersection flow.",
+      "visualKey": "traffic_light",
+      "visualOnly": true,
+      "clozeSentence": "Wait patiently until the ___ turns bright green.",
+      "clozeDistractors": [
+        "right",
+        "south"
+      ]
+    },
+    {
+      "word": "roundabout",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A circular intersection where cars loop smoothly around an island.",
+      "visualKey": "roundabout",
+      "visualOnly": true,
+      "clozeSentence": "Take the second exit at the busy ___.",
+      "clozeDistractors": [
+        "crosswalk",
+        "straight"
+      ]
+    },
+    {
+      "word": "map",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A visual drawing showing streets, landmarks, and routes.",
+      "visualKey": "map",
+      "visualOnly": true,
+      "clozeSentence": "Check the subway ___ to find the fastest transfer.",
+      "clozeDistractors": [
+        "compass",
+        "intersection"
+      ]
+    },
+    {
+      "word": "compass",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A magnetic instrument whose needle always points north.",
+      "visualKey": "compass",
+      "visualOnly": true,
+      "clozeSentence": "Hikers carry a reliable ___ alongside their trail map.",
+      "clozeDistractors": [
+        "intersection",
+        "south"
+      ]
+    },
+    {
+      "word": "corner",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The point where two streets meet.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "There is a bright flower stand on the street ___.",
+      "clozeDistractors": [
+        "east",
+        "straight"
+      ]
+    },
+    {
+      "word": "block",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The stretch of city street between two consecutive intersections.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The bakery is just three short ___s away.",
+      "clozeDistractors": [
+        "right",
+        "map"
+      ]
+    },
+    {
+      "word": "intersection",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A busy junction where two or more roads cross.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Slow down carefully approaching the four-way ___.",
+      "clozeDistractors": [
+        "crosswalk",
+        "south"
+      ]
+    },
+    {
+      "word": "north",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The top cardinal compass direction toward the North Pole.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Geese fly ___ again when spring warms the air.",
+      "clozeDistractors": [
+        "map",
+        "straight"
+      ]
+    },
+    {
+      "word": "south",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The bottom cardinal compass direction opposite north.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Warm breezes blew gently up from the ___.",
+      "clozeDistractors": [
+        "block",
+        "map"
+      ]
+    },
+    {
+      "word": "east",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The compass direction where the morning sun rises.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Golden dawn always breaks along the ___ horizon.",
+      "clozeDistractors": [
+        "south",
+        "north"
+      ]
+    },
+    {
+      "word": "west",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The compass direction where the evening sun sets.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The sky turned purple in the ___ after sunset.",
+      "clozeDistractors": [
+        "right",
+        "straight"
+      ]
+    }
+  ]
+}
