@@ -1,0 +1,314 @@
+{
+  "id": "food_kitchen_cooking",
+  "title": "Kitchen Tools & Cooking Methods",
+  "subtitle": "Essential utensils, appliances, and cooking actions",
+  "level": "A2–B1",
+  "illustration": "food_drink",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "knife",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sharp bladed tool used for slicing and chopping food.",
+      "visualKey": "knife",
+      "visualOnly": true,
+      "clozeSentence": "Use a sharp chef's ___ to slice the tomatoes cleanly.",
+      "clozeDistractors": [
+        "spoon",
+        "colander"
+      ]
+    },
+    {
+      "word": "fork",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Utensil with metal prongs used for lifting food.",
+      "visualKey": "fork",
+      "visualOnly": true,
+      "clozeSentence": "Twirl the spaghetti neatly around your ___.",
+      "clozeDistractors": [
+        "kettle",
+        "grater"
+      ]
+    },
+    {
+      "word": "spoon",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Rounded bowl-shaped utensil for eating soup or stirring.",
+      "visualKey": "spoon",
+      "visualOnly": true,
+      "clozeSentence": "Stir the simmering sauce gently with a wooden ___.",
+      "clozeDistractors": [
+        "knife",
+        "blender"
+      ]
+    },
+    {
+      "word": "plate",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Flat round dish used for serving meals.",
+      "visualKey": "plate",
+      "visualOnly": true,
+      "clozeSentence": "Place the grilled fish on a warm white ___.",
+      "clozeDistractors": [
+        "whisk",
+        "oven"
+      ]
+    },
+    {
+      "word": "bowl",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Deep round dish used for soups, salads, and cereals.",
+      "visualKey": "bowl",
+      "visualOnly": true,
+      "clozeSentence": "Pour the hot ramen into a deep ceramic ___.",
+      "clozeDistractors": [
+        "fork",
+        "cutting board"
+      ]
+    },
+    {
+      "word": "cup",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Small open container with a handle for drinking.",
+      "visualKey": "cup",
+      "visualOnly": true,
+      "clozeSentence": "She filled her blue ___ with steaming green tea.",
+      "clozeDistractors": [
+        "grater",
+        "pan"
+      ]
+    },
+    {
+      "word": "pan",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Flat wide metal vessel with a long handle for frying.",
+      "visualKey": "pan",
+      "visualOnly": true,
+      "clozeSentence": "Heat a spoonful of olive oil in the frying ___.",
+      "clozeDistractors": [
+        "kettle",
+        "spoon"
+      ]
+    },
+    {
+      "word": "pot",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Deep metal cooking vessel used for boiling soups and pasta.",
+      "visualKey": "pot",
+      "visualOnly": true,
+      "clozeSentence": "Bring a large ___ of salted water to a boil.",
+      "clozeDistractors": [
+        "fork",
+        "knife"
+      ]
+    },
+    {
+      "word": "kettle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Container with a spout used to boil water for tea or coffee.",
+      "visualKey": "kettle",
+      "visualOnly": true,
+      "clozeSentence": "Switch on the ___ so we can make fresh tea.",
+      "clozeDistractors": [
+        "plate",
+        "grater"
+      ]
+    },
+    {
+      "word": "whisk",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Wire-loop tool used to beat eggs and whip cream smoothly.",
+      "visualKey": "whisk",
+      "visualOnly": true,
+      "clozeSentence": "Beat the eggs and milk together with a metal ___.",
+      "clozeDistractors": [
+        "knife",
+        "oven"
+      ]
+    },
+    {
+      "word": "grater",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Perforated metal tool for shredding cheese or vegetables.",
+      "visualKey": "grater",
+      "visualOnly": true,
+      "clozeSentence": "Use the fine side of the ___ to shred parmesan.",
+      "clozeDistractors": [
+        "spoon",
+        "pot"
+      ]
+    },
+    {
+      "word": "cutting board",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Flat wooden or plastic surface protecting the counter while chopping.",
+      "visualKey": "cutting_board",
+      "visualOnly": true,
+      "clozeSentence": "Always chop raw vegetables on a clean ___.",
+      "clozeDistractors": [
+        "kettle",
+        "blender"
+      ]
+    },
+    {
+      "word": "oven",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Enclosed heated appliance for baking bread and roasting meals.",
+      "visualKey": "oven",
+      "visualOnly": true,
+      "clozeSentence": "Preheat the ___ to 180 degrees before baking the cake.",
+      "clozeDistractors": [
+        "fork",
+        "colander"
+      ]
+    },
+    {
+      "word": "blender",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Electric kitchen machine that mixes fruit or soup until smooth.",
+      "visualKey": "blender",
+      "visualOnly": true,
+      "clozeSentence": "Toss berries and yogurt into the ___ for thirty seconds.",
+      "clozeDistractors": [
+        "pan",
+        "knife"
+      ]
+    },
+    {
+      "word": "colander",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Perforated bowl used for draining water from pasta or washed greens.",
+      "visualKey": "colander",
+      "visualOnly": true,
+      "clozeSentence": "Pour the cooked pasta into a ___ in the sink.",
+      "clozeDistractors": [
+        "oven",
+        "whisk"
+      ]
+    },
+    {
+      "word": "boil",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To heat a liquid until bubbles rise and steam escapes.",
+      "visualKey": "boil",
+      "visualOnly": false,
+      "clozeSentence": "Let the water ___ before dropping the noodles in.",
+      "clozeDistractors": [
+        "bake",
+        "chop"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'boil'",
+        "correct": [
+          "water",
+          "eggs"
+        ],
+        "wrong": [
+          "bread",
+          "salad"
+        ]
+      },
+      "wordFormation": {
+        "root": "BOIL",
+        "sentence": "Add the pasta once the water is ___.",
+        "answer": "boiling"
+      }
+    },
+    {
+      "word": "fry",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To cook food in hot oil inside a shallow pan.",
+      "visualKey": "fry",
+      "visualOnly": false,
+      "clozeSentence": "___ the onions slowly until they turn golden.",
+      "clozeDistractors": [
+        "boil",
+        "chop"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'fry'",
+        "correct": [
+          "eggs",
+          "potatoes"
+        ],
+        "wrong": [
+          "water",
+          "soup"
+        ]
+      },
+      "wordFormation": {
+        "root": "FRY",
+        "sentence": "Crispy ___ chicken is popular worldwide.",
+        "answer": "fried"
+      }
+    },
+    {
+      "word": "bake",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To cook bread, cakes, or pastries using dry heat in an oven.",
+      "visualKey": "bake",
+      "visualOnly": false,
+      "clozeSentence": "She loves to ___ sourdough bread on Sunday mornings.",
+      "clozeDistractors": [
+        "boil",
+        "chop"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'bake'",
+        "correct": [
+          "a cake",
+          "bread"
+        ],
+        "wrong": [
+          "water",
+          "salad"
+        ]
+      },
+      "wordFormation": {
+        "root": "BAKE",
+        "sentence": "The local ___ opens at six every morning.",
+        "answer": "bakery"
+      }
+    },
+    {
+      "word": "grill",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To cook food directly over open heat or glowing charcoal.",
+      "visualKey": "grill",
+      "visualOnly": false,
+      "clozeSentence": "We decided to ___ vegetables and chicken in the backyard.",
+      "clozeDistractors": [
+        "boil",
+        "bake"
+      ],
+      "wordFormation": {
+        "root": "GRILL",
+        "sentence": "I ordered a ___ cheese sandwich.",
+        "answer": "grilled"
+      }
+    },
+    {
+      "word": "chop",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To cut food into small even pieces using a knife.",
+      "visualKey": "chop",
+      "visualOnly": false,
+      "clozeSentence": "___ the fresh herbs finely before sprinkling them on top.",
+      "clozeDistractors": [
+        "boil",
+        "bake"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'chop'",
+        "correct": [
+          "onions",
+          "vegetables"
+        ],
+        "wrong": [
+          "soup",
+          "milk"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "id": "food_fruits_veg_1",
+  "title": "Fruits & Vegetables 1",
+  "subtitle": "Essential everyday fruits and vegetables",
+  "level": "A0–A1",
+  "illustration": "food_drink",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "apple",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A crisp round red or green fruit.",
+      "visualKey": "apple",
+      "visualOnly": true,
+      "clozeSentence": "She packed a fresh red ___ in her lunchbox.",
+      "clozeDistractors": [
+        "carrot",
+        "onion"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'apple'",
+        "correct": [
+          "pie",
+          "juice"
+        ],
+        "wrong": [
+          "soup",
+          "steak"
+        ]
+      },
+      "oddOneOut": {
+        "words": [
+          "apple",
+          "pear",
+          "peach",
+          "potato"
+        ],
+        "odd": "potato",
+        "reason": "'Potato' is a vegetable, while the others are fruits."
+      }
+    },
+    {
+      "word": "banana",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A long curved yellow fruit with soft sweet flesh.",
+      "visualKey": "banana",
+      "visualOnly": true,
+      "clozeSentence": "He sliced a ripe ___ over his morning cereal.",
+      "clozeDistractors": [
+        "tomato",
+        "pepper"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'banana'",
+        "correct": [
+          "peel",
+          "smoothie"
+        ],
+        "wrong": [
+          "salad",
+          "soup"
+        ]
+      }
+    },
+    {
+      "word": "orange",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A juicy round citrus fruit with bright orange skin.",
+      "visualKey": "orange",
+      "visualOnly": true,
+      "clozeSentence": "I squeezed a fresh ___ to make juice for breakfast.",
+      "clozeDistractors": [
+        "potato",
+        "mushroom"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'orange'",
+        "correct": [
+          "juice",
+          "peel"
+        ],
+        "wrong": [
+          "toast",
+          "cheese"
+        ]
+      }
+    },
+    {
+      "word": "grape",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small sweet purple or green berry that grows in bunches.",
+      "visualKey": "grape",
+      "visualOnly": true,
+      "clozeSentence": "We washed a bunch of sweet purple ___s for dessert.",
+      "clozeDistractors": [
+        "onion",
+        "corn"
+      ],
+      "oddOneOut": {
+        "words": [
+          "grape",
+          "cherry",
+          "strawberry",
+          "broccoli"
+        ],
+        "odd": "broccoli",
+        "reason": "'Broccoli' is a green vegetable, not a fruit."
+      }
+    },
+    {
+      "word": "strawberry",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sweet red heart-shaped berry with tiny seeds outside.",
+      "visualKey": "strawberry",
+      "visualOnly": true,
+      "clozeSentence": "They topped the vanilla cake with fresh ___ slices.",
+      "clozeDistractors": [
+        "cucumber",
+        "potato"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'strawberry'",
+        "correct": [
+          "jam",
+          "milkshake"
+        ],
+        "wrong": [
+          "gravy",
+          "garlic"
+        ]
+      }
+    },
+    {
+      "word": "watermelon",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A huge green melon with sweet juicy red flesh inside.",
+      "visualKey": "watermelon",
+      "visualOnly": true,
+      "clozeSentence": "Cold ___ slices are the best snack on a hot summer day.",
+      "clozeDistractors": [
+        "onion",
+        "carrot"
+      ],
+      "oddOneOut": {
+        "words": [
+          "watermelon",
+          "melon",
+          "mango",
+          "carrot"
+        ],
+        "odd": "carrot",
+        "reason": "'Carrot' grows underground as a root vegetable."
+      }
+    },
+    {
+      "word": "pear",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sweet bell-shaped green or yellow fruit.",
+      "visualKey": "pear",
+      "visualOnly": true,
+      "clozeSentence": "The juicy green ___ was soft and sweet.",
+      "clozeDistractors": [
+        "pepper",
+        "corn"
+      ]
+    },
+    {
+      "word": "cherry",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small round dark-red fruit with a hard pit inside.",
+      "visualKey": "cherry",
+      "visualOnly": true,
+      "clozeSentence": "The baker placed a bright red ___ on top of the sundae.",
+      "clozeDistractors": [
+        "lettuce",
+        "potato"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'cherry'",
+        "correct": [
+          "pie",
+          "blossom"
+        ],
+        "wrong": [
+          "bread",
+          "butter"
+        ]
+      }
+    },
+    {
+      "word": "lemon",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A bright yellow citrus fruit with very sour juice.",
+      "visualKey": "lemon",
+      "visualOnly": true,
+      "clozeSentence": "Add a squeeze of fresh ___ to the grilled fish.",
+      "clozeDistractors": [
+        "banana",
+        "peach"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'lemon'",
+        "correct": [
+          "juice",
+          "slice"
+        ],
+        "wrong": [
+          "butter",
+          "steak"
+        ]
+      }
+    },
+    {
+      "word": "peach",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A soft sweet fruit with fuzzy orange-pink skin.",
+      "visualKey": "peach",
+      "visualOnly": true,
+      "clozeSentence": "She bit into a sweet ripe ___ from the orchard.",
+      "clozeDistractors": [
+        "onion",
+        "broccoli"
+      ]
+    },
+    {
+      "word": "pineapple",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large tropical fruit with spiky leaves and sweet yellow flesh.",
+      "visualKey": "pineapple",
+      "visualOnly": true,
+      "clozeSentence": "They grilled sweet rings of ___ for the barbecue.",
+      "clozeDistractors": [
+        "cucumber",
+        "mushroom"
+      ],
+      "oddOneOut": {
+        "words": [
+          "pineapple",
+          "mango",
+          "banana",
+          "lettuce"
+        ],
+        "odd": "lettuce",
+        "reason": "'Lettuce' is a leafy salad vegetable, not a tropical fruit."
+      }
+    },
+    {
+      "word": "mango",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sweet tropical fruit with smooth golden-orange flesh.",
+      "visualKey": "mango",
+      "visualOnly": true,
+      "clozeSentence": "We blended ripe ___ with yogurt for a tropical drink.",
+      "clozeDistractors": [
+        "potato",
+        "onion"
+      ]
+    },
+    {
+      "word": "kiwi",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small fuzzy brown fruit with bright green flesh and tiny black seeds.",
+      "visualKey": "kiwi",
+      "visualOnly": true,
+      "clozeSentence": "Slice the ___ in half and scoop out the green center.",
+      "clozeDistractors": [
+        "corn",
+        "carrot"
+      ]
+    },
+    {
+      "word": "melon",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large round sweet fruit with thick rind.",
+      "visualKey": "melon",
+      "visualOnly": true,
+      "clozeSentence": "We chilled the sweet ___ before serving it at noon.",
+      "clozeDistractors": [
+        "pepper",
+        "mushroom"
+      ]
+    },
+    {
+      "word": "tomato",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A juicy red fruit commonly used in salads and sauces.",
+      "visualKey": "tomato",
+      "visualOnly": true,
+      "clozeSentence": "She chopped a ripe red ___ for the pasta sauce.",
+      "clozeDistractors": [
+        "banana",
+        "apple"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'tomato'",
+        "correct": [
+          "sauce",
+          "soup"
+        ],
+        "wrong": [
+          "jam",
+          "milkshake"
+        ]
+      }
+    },
+    {
+      "word": "potato",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A starchy brown root vegetable that can be baked, boiled, or fried.",
+      "visualKey": "potato",
+      "visualOnly": true,
+      "clozeSentence": "We roasted ___es with olive oil and rosemary.",
+      "clozeDistractors": [
+        "cherry",
+        "peach"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'potato'",
+        "correct": [
+          "chips",
+          "salad"
+        ],
+        "wrong": [
+          "juice",
+          "pie"
+        ]
+      }
+    },
+    {
+      "word": "carrot",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A long crunchy orange root vegetable.",
+      "visualKey": "carrot",
+      "visualOnly": true,
+      "clozeSentence": "Rabbits love munching on a crunchy orange ___.",
+      "clozeDistractors": [
+        "grape",
+        "lemon"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'carrot'",
+        "correct": [
+          "cake",
+          "soup"
+        ],
+        "wrong": [
+          "milkshake",
+          "toast"
+        ]
+      }
+    },
+    {
+      "word": "onion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A round vegetable with layers and a strong sharp smell.",
+      "visualKey": "onion",
+      "visualOnly": true,
+      "clozeSentence": "Chopping a raw ___ always makes my eyes water.",
+      "clozeDistractors": [
+        "strawberry",
+        "melon"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'onion'",
+        "correct": [
+          "rings",
+          "soup"
+        ],
+        "wrong": [
+          "jam",
+          "pie"
+        ]
+      }
+    },
+    {
+      "word": "cucumber",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A long crisp green vegetable often sliced into salads.",
+      "visualKey": "cucumber",
+      "visualOnly": true,
+      "clozeSentence": "He added cool slices of ___ to the summer salad.",
+      "clozeDistractors": [
+        "banana",
+        "cherry"
+      ]
+    },
+    {
+      "word": "broccoli",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A green vegetable with a thick stalk and tree-like florets.",
+      "visualKey": "broccoli",
+      "visualOnly": true,
+      "clozeSentence": "Steamed ___ is full of vitamins and fiber.",
+      "clozeDistractors": [
+        "apple",
+        "mango"
+      ],
+      "oddOneOut": {
+        "words": [
+          "broccoli",
+          "lettuce",
+          "cucumber",
+          "peach"
+        ],
+        "odd": "peach",
+        "reason": "'Peach' is a sweet fruit, while the others are green vegetables."
+      }
+    },
+    {
+      "word": "corn",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tall plant producing yellow kernels on a cob.",
+      "visualKey": "corn",
+      "visualOnly": true,
+      "clozeSentence": "We brushed butter over the hot grilled ___ on the cob.",
+      "clozeDistractors": [
+        "kiwi",
+        "pear"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'corn'",
+        "correct": [
+          "cob",
+          "oil"
+        ],
+        "wrong": [
+          "jam",
+          "tea"
+        ]
+      }
+    },
+    {
+      "word": "pepper",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A crisp hollow vegetable in red, yellow, or green.",
+      "visualKey": "pepper",
+      "visualOnly": true,
+      "clozeSentence": "She sliced a sweet red ___ into strips for the stir-fry.",
+      "clozeDistractors": [
+        "grape",
+        "melon"
+      ]
+    },
+    {
+      "word": "lettuce",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A leafy green vegetable used as the base of most salads.",
+      "visualKey": "lettuce",
+      "visualOnly": true,
+      "clozeSentence": "Wash the crisp green ___ leaves before making the sandwich.",
+      "clozeDistractors": [
+        "orange",
+        "banana"
+      ]
+    },
+    {
+      "word": "mushroom",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A soft umbrella-shaped fungus eaten as a vegetable.",
+      "visualKey": "mushroom",
+      "visualOnly": true,
+      "clozeSentence": "They added sliced ___s to the creamy pasta sauce.",
+      "clozeDistractors": [
+        "lemon",
+        "watermelon"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'mushroom'",
+        "correct": [
+          "soup",
+          "risotto"
+        ],
+        "wrong": [
+          "juice",
+          "jam"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "id": "food_fruits_veg_2",
+  "title": "Fruits & Vegetables 2",
+  "subtitle": "Expanded berries, citrus, and kitchen vegetables",
+  "level": "A2–B1",
+  "illustration": "food_drink",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "avocado",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A creamy green fruit with a large round seed inside.",
+      "visualKey": "avocado",
+      "visualOnly": true,
+      "clozeSentence": "She mashed ripe ___ onto toasted sourdough bread.",
+      "clozeDistractors": [
+        "radish",
+        "celery"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'avocado'",
+        "correct": [
+          "toast",
+          "salad"
+        ],
+        "wrong": [
+          "soup",
+          "jam"
+        ]
+      }
+    },
+    {
+      "word": "blueberry",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tiny round dark-blue sweet berry.",
+      "visualKey": "blueberry",
+      "visualOnly": true,
+      "clozeSentence": "He stirred fresh ___ies into the pancake batter.",
+      "clozeDistractors": [
+        "eggplant",
+        "garlic"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'blueberry'",
+        "correct": [
+          "muffin",
+          "pancake"
+        ],
+        "wrong": [
+          "steak",
+          "soup"
+        ]
+      }
+    },
+    {
+      "word": "raspberry",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A soft red tart-sweet berry made of tiny clusters.",
+      "visualKey": "raspberry",
+      "visualOnly": true,
+      "clozeSentence": "The chef garnished the cheesecake with bright ___ies.",
+      "clozeDistractors": [
+        "cabbage",
+        "pumpkin"
+      ],
+      "oddOneOut": {
+        "words": [
+          "raspberry",
+          "blueberry",
+          "blackberry",
+          "garlic"
+        ],
+        "odd": "garlic",
+        "reason": "'Garlic' is a pungent bulb vegetable, not a berry."
+      }
+    },
+    {
+      "word": "blackberry",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A dark purple-black juicy berry that grows on thorny bushes.",
+      "visualKey": "blackberry",
+      "visualOnly": true,
+      "clozeSentence": "We picked wild ___ies along the forest trail.",
+      "clozeDistractors": [
+        "celery",
+        "zucchini"
+      ]
+    },
+    {
+      "word": "pomegranate",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A thick-skinned red fruit packed with ruby-red juicy seeds.",
+      "visualKey": "pomegranate",
+      "visualOnly": true,
+      "clozeSentence": "Sprinkle shiny ___ seeds over the roasted salad.",
+      "clozeDistractors": [
+        "cauliflower",
+        "beetroot"
+      ]
+    },
+    {
+      "word": "fig",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A soft tear-shaped purple fruit with sweet pink flesh.",
+      "visualKey": "fig",
+      "visualOnly": true,
+      "clozeSentence": "Honey and fresh ___s pair wonderfully with soft cheese.",
+      "clozeDistractors": [
+        "spinach",
+        "pea"
+      ]
+    },
+    {
+      "word": "plum",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A smooth purple or red stone fruit with juicy sweet flesh.",
+      "visualKey": "plum",
+      "visualOnly": true,
+      "clozeSentence": "She baked a warm spiced ___ tart for guests.",
+      "clozeDistractors": [
+        "garlic",
+        "celery"
+      ]
+    },
+    {
+      "word": "apricot",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small velvety golden-orange stone fruit.",
+      "visualKey": "apricot",
+      "visualOnly": true,
+      "clozeSentence": "Dried ___s make a sweet energy snack for hikes.",
+      "clozeDistractors": [
+        "eggplant",
+        "cabbage"
+      ]
+    },
+    {
+      "word": "coconut",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A hard brown tropical shell filled with white flesh and clear water.",
+      "visualKey": "coconut",
+      "visualOnly": true,
+      "clozeSentence": "They shredded fresh ___ over the tropical curry.",
+      "clozeDistractors": [
+        "radish",
+        "beetroot"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'coconut'",
+        "correct": [
+          "milk",
+          "oil"
+        ],
+        "wrong": [
+          "gravy",
+          "cheese"
+        ]
+      }
+    },
+    {
+      "word": "lime",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small bright green citrus fruit with sharp sour juice.",
+      "visualKey": "lime",
+      "visualOnly": true,
+      "clozeSentence": "Squeeze fresh ___ over the tacos just before eating.",
+      "clozeDistractors": [
+        "pumpkin",
+        "fig"
+      ],
+      "oddOneOut": {
+        "words": [
+          "lime",
+          "grapefruit",
+          "lemon",
+          "eggplant"
+        ],
+        "odd": "eggplant",
+        "reason": "'Eggplant' is a vegetable, while the others are citrus fruits."
+      }
+    },
+    {
+      "word": "grapefruit",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large tangy citrus fruit with pink or ruby flesh.",
+      "visualKey": "grapefruit",
+      "visualOnly": true,
+      "clozeSentence": "He eats half a pink ___ every morning for breakfast.",
+      "clozeDistractors": [
+        "spinach",
+        "pea"
+      ]
+    },
+    {
+      "word": "eggplant",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A glossy dark-purple vegetable with spongy white flesh.",
+      "visualKey": "eggplant",
+      "visualOnly": true,
+      "clozeSentence": "Grilled ___ absorbs olive oil and garlic flavor beautifully.",
+      "clozeDistractors": [
+        "blueberry",
+        "apricot"
+      ]
+    },
+    {
+      "word": "garlic",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A strong-smelling white bulb divided into small cloves.",
+      "visualKey": "garlic",
+      "visualOnly": true,
+      "clozeSentence": "Roasting whole ___ makes it soft and mildly sweet.",
+      "clozeDistractors": [
+        "plum",
+        "coconut"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'garlic'",
+        "correct": [
+          "clove",
+          "bread"
+        ],
+        "wrong": [
+          "smoothie",
+          "pie"
+        ]
+      }
+    },
+    {
+      "word": "spinach",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Dark green tender leaves rich in iron.",
+      "visualKey": "spinach",
+      "visualOnly": true,
+      "clozeSentence": "She tossed fresh baby ___ leaves into the warm omelet.",
+      "clozeDistractors": [
+        "raspberry",
+        "fig"
+      ]
+    },
+    {
+      "word": "cabbage",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A round tightly packed head of crisp green or purple leaves.",
+      "visualKey": "cabbage",
+      "visualOnly": true,
+      "clozeSentence": "Finely shredded ___ is the main ingredient in coleslaw.",
+      "clozeDistractors": [
+        "pomegranate",
+        "lime"
+      ]
+    },
+    {
+      "word": "cauliflower",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A compact white head of vegetable florets surrounded by leaves.",
+      "visualKey": "cauliflower",
+      "visualOnly": true,
+      "clozeSentence": "Roasted ___ turns golden and nutty in the oven.",
+      "clozeDistractors": [
+        "blackberry",
+        "apricot"
+      ]
+    },
+    {
+      "word": "pumpkin",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large round ridged orange squash used in soups and pies.",
+      "visualKey": "pumpkin",
+      "visualOnly": true,
+      "clozeSentence": "Creamy spiced ___ soup is a classic autumn dish.",
+      "clozeDistractors": [
+        "blueberry",
+        "lime"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'pumpkin'",
+        "correct": [
+          "pie",
+          "soup"
+        ],
+        "wrong": [
+          "juice",
+          "sushi"
+        ]
+      }
+    },
+    {
+      "word": "zucchini",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A slender dark-green summer squash with tender flesh.",
+      "visualKey": "zucchini",
+      "visualOnly": true,
+      "clozeSentence": "Slice the ___ thinly before grilling it with herbs.",
+      "clozeDistractors": [
+        "plum",
+        "coconut"
+      ]
+    },
+    {
+      "word": "radish",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small crisp pink-red root vegetable with a peppery bite.",
+      "visualKey": "radish",
+      "visualOnly": true,
+      "clozeSentence": "Thin pink ___ slices add crunch to a green salad.",
+      "clozeDistractors": [
+        "fig",
+        "grapefruit"
+      ]
+    },
+    {
+      "word": "celery",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Long pale-green crunchy stalks with leafy tops.",
+      "visualKey": "celery",
+      "visualOnly": true,
+      "clozeSentence": "Chopped ___ gives chicken soup a fresh aromatic base.",
+      "clozeDistractors": [
+        "raspberry",
+        "avocado"
+      ]
+    },
+    {
+      "word": "pea",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tiny sweet round green seed growing inside a pod.",
+      "visualKey": "pea",
+      "visualOnly": true,
+      "clozeSentence": "Green ___s popped out when she opened the fresh pod.",
+      "clozeDistractors": [
+        "coconut",
+        "pomegranate"
+      ]
+    },
+    {
+      "word": "beetroot",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A deep purple-red earthy root vegetable.",
+      "visualKey": "beetroot",
+      "visualOnly": true,
+      "clozeSentence": "Roasted ___ adds vibrant magenta color to the dish.",
+      "clozeDistractors": [
+        "apricot",
+        "lime"
+      ]
+    }
+  ]
+}

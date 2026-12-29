@@ -1,0 +1,296 @@
+{
+  "id": "food_meals_snacks_1",
+  "title": "Meals, Dishes & Snacks 1",
+  "subtitle": "Core everyday meals, staples, and treats",
+  "level": "A1–A2",
+  "illustration": "food_drink",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "bread",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Baked staple food made from flour and water.",
+      "visualKey": "bread",
+      "visualOnly": true,
+      "clozeSentence": "The bakery smelled of warm freshly baked ___.",
+      "clozeDistractors": [
+        "soup",
+        "ice cream"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'bread'",
+        "correct": [
+          "loaf of",
+          "slice of"
+        ],
+        "wrong": [
+          "bowl of",
+          "cup of"
+        ]
+      }
+    },
+    {
+      "word": "cheese",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Savory dairy food made from pressed milk curds.",
+      "visualKey": "cheese",
+      "visualOnly": true,
+      "clozeSentence": "He melted cheddar ___ over the warm toast.",
+      "clozeDistractors": [
+        "popcorn",
+        "donut"
+      ]
+    },
+    {
+      "word": "egg",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Oval food laid by hens, often boiled or fried for breakfast.",
+      "visualKey": "egg",
+      "visualOnly": true,
+      "clozeSentence": "She fried a sunny-side-up ___ in the skillet.",
+      "clozeDistractors": [
+        "cake",
+        "chocolate"
+      ]
+    },
+    {
+      "word": "butter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Soft creamy yellow spread made from churned cream.",
+      "visualKey": "butter",
+      "visualOnly": true,
+      "clozeSentence": "Spread a thin layer of ___ onto the warm bread.",
+      "clozeDistractors": [
+        "pizza",
+        "salad"
+      ]
+    },
+    {
+      "word": "sandwich",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Fillings like cheese and vegetables placed between slices of bread.",
+      "visualKey": "sandwich",
+      "visualOnly": true,
+      "clozeSentence": "He packed a crisp lettuce and tomato ___ for work.",
+      "clozeDistractors": [
+        "soup",
+        "pancake"
+      ]
+    },
+    {
+      "word": "pizza",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Baked flatbread topped with tomato sauce and melted cheese.",
+      "visualKey": "pizza",
+      "visualOnly": true,
+      "clozeSentence": "We ordered a hot pepperoni ___ for movie night.",
+      "clozeDistractors": [
+        "cereal",
+        "butter"
+      ]
+    },
+    {
+      "word": "burger",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Grilled patty served inside a round bun with lettuce and cheese.",
+      "visualKey": "burger",
+      "visualOnly": true,
+      "clozeSentence": "The juicy grilled ___ came with crispy golden fries.",
+      "clozeDistractors": [
+        "cake",
+        "rice"
+      ]
+    },
+    {
+      "word": "pasta",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Italian noodles served with rich sauces.",
+      "visualKey": "pasta",
+      "visualOnly": true,
+      "clozeSentence": "They cooked fresh ___ with garlic tomato sauce.",
+      "clozeDistractors": [
+        "donut",
+        "popcorn"
+      ]
+    },
+    {
+      "word": "soup",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Warm liquid dish simmered with vegetables or meat.",
+      "visualKey": "soup",
+      "visualOnly": true,
+      "clozeSentence": "A steaming bowl of tomato ___ is comforting on cold days.",
+      "clozeDistractors": [
+        "cookie",
+        "chocolate"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'soup'",
+        "correct": [
+          "bowl of",
+          "hot"
+        ],
+        "wrong": [
+          "slice of",
+          "crispy"
+        ]
+      }
+    },
+    {
+      "word": "salad",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Cold dish of fresh mixed greens and chopped vegetables.",
+      "visualKey": "salad",
+      "visualOnly": true,
+      "clozeSentence": "She tossed a colorful green ___ with olive oil.",
+      "clozeDistractors": [
+        "steak",
+        "donut"
+      ]
+    },
+    {
+      "word": "rice",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Small white or brown grains steamed as a staple side dish.",
+      "visualKey": "rice",
+      "visualOnly": true,
+      "clozeSentence": "Steamed white ___ pairs perfectly with stir-fried vegetables.",
+      "clozeDistractors": [
+        "ice cream",
+        "cookie"
+      ]
+    },
+    {
+      "word": "cake",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sweet baked dessert decorated with frosting.",
+      "visualKey": "cake",
+      "visualOnly": true,
+      "clozeSentence": "Everyone sang before cutting the birthday ___.",
+      "clozeDistractors": [
+        "steak",
+        "soup"
+      ]
+    },
+    {
+      "word": "cookie",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Small sweet baked flat treat, often with chocolate chips.",
+      "visualKey": "cookie",
+      "visualOnly": true,
+      "clozeSentence": "She grabbed a warm chocolate-chip ___ from the tray.",
+      "clozeDistractors": [
+        "fish",
+        "salad"
+      ]
+    },
+    {
+      "word": "chocolate",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Rich sweet treat made from roasted cacao beans.",
+      "visualKey": "chocolate",
+      "visualOnly": true,
+      "clozeSentence": "He broke off a square of dark ___ after dinner.",
+      "clozeDistractors": [
+        "soup",
+        "rice"
+      ]
+    },
+    {
+      "word": "ice cream",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Frozen creamy sweet dessert served in scoops or cones.",
+      "visualKey": "ice_cream",
+      "visualOnly": true,
+      "clozeSentence": "A vanilla and berry ___ cone melts fast in July.",
+      "clozeDistractors": [
+        "steak",
+        "bread"
+      ]
+    },
+    {
+      "word": "pancake",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Flat golden breakfast cake cooked on a griddle.",
+      "visualKey": "pancake",
+      "visualOnly": true,
+      "clozeSentence": "They stacked warm ___s with butter and maple syrup.",
+      "clozeDistractors": [
+        "steak",
+        "fish"
+      ]
+    },
+    {
+      "word": "donut",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sweet fried ring-shaped pastry topped with glaze.",
+      "visualKey": "donut",
+      "visualOnly": true,
+      "clozeSentence": "She picked a pink glazed ___ with sprinkles.",
+      "clozeDistractors": [
+        "salad",
+        "rice"
+      ]
+    },
+    {
+      "word": "fries",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Crispy golden strips of deep-fried potato.",
+      "visualKey": "fries",
+      "visualOnly": true,
+      "clozeSentence": "He dipped salty hot ___ into ketchup.",
+      "clozeDistractors": [
+        "soup",
+        "cake"
+      ]
+    },
+    {
+      "word": "steak",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Thick tender slice of grilled beef.",
+      "visualKey": "steak",
+      "visualOnly": true,
+      "clozeSentence": "The chef grilled the ___ to medium rare.",
+      "clozeDistractors": [
+        "ice cream",
+        "pancake"
+      ]
+    },
+    {
+      "word": "chicken",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Popular poultry meat roasted, grilled, or fried.",
+      "visualKey": "chicken",
+      "visualOnly": true,
+      "clozeSentence": "Crispy roast ___ was the centerpiece of Sunday dinner.",
+      "clozeDistractors": [
+        "donut",
+        "chocolate"
+      ]
+    },
+    {
+      "word": "fish",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Tender seafood baked or grilled with lemon.",
+      "visualKey": "fish",
+      "visualOnly": true,
+      "clozeSentence": "Grilled ___ with herbs is light and healthy.",
+      "clozeDistractors": [
+        "cookie",
+        "popcorn"
+      ]
+    },
+    {
+      "word": "popcorn",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Puffed crunchy corn kernels eaten as a movie snack.",
+      "visualKey": "popcorn",
+      "visualOnly": true,
+      "clozeSentence": "We shared a big striped bucket of buttered ___ at the cinema.",
+      "clozeDistractors": [
+        "soup",
+        "steak"
+      ]
+    }
+  ]
+}

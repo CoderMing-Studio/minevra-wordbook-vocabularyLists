@@ -1,0 +1,1394 @@
+{
+  "version": 2,
+  "sections": [
+    {
+      "id": "daily_life_human",
+      "title": "1. Daily Life & People",
+      "categories": [
+        {
+          "id": "food_drink",
+          "title": "Food & Drink",
+          "subtitle": "Fruits, drinks, meals, cooking tools & global flavors",
+          "illustration": "food_drink",
+          "accentHex": "#FF7A59",
+          "topics": [
+            {
+              "id": "food_fruits_veg_1",
+              "title": "Fruits & Vegetables 1",
+              "level": "A0–A1",
+              "wordCount": 24,
+              "visualMode": true,
+              "ready": true,
+              "file": "courses/topics/food_fruits_veg_1.json"
+            },
+            {
+              "id": "food_fruits_veg_2",
+              "title": "Fruits & Vegetables 2",
+              "level": "A2–B1",
+              "wordCount": 22,
+              "visualMode": true,
+              "ready": true,
+              "file": "courses/topics/food_fruits_veg_2.json"
+            },
+            {
+              "id": "food_drinks",
+              "title": "Drinks & Beverages",
+              "level": "A0–A2",
+              "wordCount": 18,
+              "visualMode": true,
+              "ready": true,
+              "file": "courses/topics/food_drinks.json"
+            },
+            {
+              "id": "food_meals_snacks_1",
+              "title": "Meals, Dishes & Snacks 1",
+              "level": "A1–A2",
+              "wordCount": 22,
+              "visualMode": true,
+              "ready": true,
+              "file": "courses/topics/food_meals_snacks_1.json"
+            },
+            {
+              "id": "food_world_cuisine_2",
+              "title": "World Cuisine & Specialty Dishes 2",
+              "level": "B1–B2",
+              "wordCount": 20,
+              "visualMode": false,
+              "ready": true,
+              "file": "courses/topics/food_world_cuisine_2.json"
+            },
+            {
+              "id": "food_kitchen_cooking",
+              "title": "Kitchen Tools & Cooking Methods",
+              "level": "A2–B1",
+              "wordCount": 20,
+              "visualMode": true,
+              "ready": true,
+              "file": "courses/topics/food_kitchen_cooking.json"
+            },
+            {
+              "id": "food_tastes_flavors",
+              "title": "Tastes, Textures & Flavors",
+              "level": "B1–B2",
+              "wordCount": 20,
+              "visualMode": false,
+              "ready": true,
+              "file": "courses/topics/food_tastes_flavors.json"
+            },
+            {
+              "id": "food_herbs_spices",
+              "title": "Herbs, Spices & Culinary Terms",
+              "level": "B2–C2",
+              "wordCount": 20,
+              "visualMode": false,
+              "ready": true,
+              "file": "courses/topics/food_herbs_spices.json"
+            }
+          ]
+        },
+        {
+          "id": "emotions_moods",
+          "title": "Emotions & Moods",
+          "subtitle": "From basic feelings to nuanced psychological states",
+          "illustration": "emotions_moods",
+          "accentHex": "#F97316",
+          "topics": [
+            {
+              "id": "emotions_basic_1",
+              "title": "Basic Feelings 1",
+              "level": "A0–A1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/emotions_basic_1.json"
+            },
+            {
+              "id": "emotions_everyday_2",
+              "title": "Everyday Emotions & Reactions 2",
+              "level": "A2–B1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/emotions_everyday_2.json"
+            },
+            {
+              "id": "emotions_complex_3",
+              "title": "Complex & Nuanced Emotions 3",
+              "level": "B2–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/emotions_complex_3.json"
+            },
+            {
+              "id": "emotions_deep_4",
+              "title": "Deep Psychological States 4",
+              "level": "C1–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/emotions_deep_4.json"
+            }
+          ]
+        },
+        {
+          "id": "personality_character",
+          "title": "Personality & Character",
+          "subtitle": "Traits, behaviors, virtues & subtle flaws",
+          "illustration": "personality_character",
+          "accentHex": "#9333EA",
+          "topics": [
+            {
+              "id": "personality_basic_1",
+              "title": "Basic Personality Traits 1",
+              "level": "A1–A2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/personality_basic_1.json"
+            },
+            {
+              "id": "personality_behavior_2",
+              "title": "Describing Character & Behavior 2",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/personality_behavior_2.json"
+            },
+            {
+              "id": "personality_virtues_3",
+              "title": "Virtues, Flaws & Subtle Traits 3",
+              "level": "C1–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/personality_virtues_3.json"
+            }
+          ]
+        },
+        {
+          "id": "people_relationships",
+          "title": "People & Relationships",
+          "subtitle": "Family, appearance, friendship & life stages",
+          "illustration": "people_relationships",
+          "accentHex": "#F43F5E",
+          "topics": [
+            {
+              "id": "people_family",
+              "title": "Family & Relatives",
+              "level": "A0–A1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/people_family.json"
+            },
+            {
+              "id": "people_appearance_1",
+              "title": "Physical Appearance 1",
+              "level": "A1–A2",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/people_appearance_1.json"
+            },
+            {
+              "id": "people_appearance_2",
+              "title": "Detailed Appearance & Gestures 2",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/people_appearance_2.json"
+            },
+            {
+              "id": "people_friendship",
+              "title": "Friendship & Socializing",
+              "level": "A2–B1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/people_friendship.json"
+            },
+            {
+              "id": "people_dating_marriage",
+              "title": "Dating, Marriage & Family Life",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/people_dating_marriage.json"
+            },
+            {
+              "id": "people_conflict",
+              "title": "Interpersonal Dynamics & Conflict",
+              "level": "C1–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/people_conflict.json"
+            },
+            {
+              "id": "people_life_stages",
+              "title": "Life Stages & Events",
+              "level": "A2–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/people_life_stages.json"
+            }
+          ]
+        },
+        {
+          "id": "home_living",
+          "title": "Home & Living",
+          "subtitle": "Rooms, appliances, chores, architecture & DIY",
+          "illustration": "home_living",
+          "accentHex": "#3B6998",
+          "topics": [
+            {
+              "id": "home_rooms_1",
+              "title": "Rooms & Basic Furniture 1",
+              "level": "A0–A1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/home_rooms_1.json"
+            },
+            {
+              "id": "home_appliances_2",
+              "title": "Household Items & Appliances 2",
+              "level": "A1–A2",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/home_appliances_2.json"
+            },
+            {
+              "id": "home_routines",
+              "title": "Daily Routines & Chores",
+              "level": "A1–A2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/home_routines.json"
+            },
+            {
+              "id": "home_housing",
+              "title": "Housing, Renting & Maintenance",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/home_housing.json"
+            },
+            {
+              "id": "home_architecture",
+              "title": "Architecture & Interior Design",
+              "level": "B2–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/home_architecture.json"
+            },
+            {
+              "id": "home_tools_diy",
+              "title": "Tools & DIY",
+              "level": "A2–B2",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/home_tools_diy.json"
+            }
+          ]
+        },
+        {
+          "id": "clothes_shopping",
+          "title": "Clothes & Shopping",
+          "subtitle": "Wardrobe basics, fabrics, stores & fashion",
+          "illustration": "clothes_shopping",
+          "accentHex": "#EC4899",
+          "topics": [
+            {
+              "id": "clothes_basic_1",
+              "title": "Basic Clothes & Accessories 1",
+              "level": "A0–A1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/clothes_basic_1.json"
+            },
+            {
+              "id": "clothes_fabrics_2",
+              "title": "Fabrics, Patterns & Styles 2",
+              "level": "A2–B1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/clothes_fabrics_2.json"
+            },
+            {
+              "id": "clothes_shopping_stores",
+              "title": "Shopping, Prices & Stores",
+              "level": "A1–B1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/clothes_shopping_stores.json"
+            },
+            {
+              "id": "clothes_fashion",
+              "title": "Fashion Industry & Aesthetics",
+              "level": "B2–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/clothes_fashion.json"
+            }
+          ]
+        },
+        {
+          "id": "health_body",
+          "title": "Health & Body",
+          "subtitle": "Anatomy, symptoms, fitness, mental health & medicine",
+          "illustration": "health_body",
+          "accentHex": "#10B981",
+          "topics": [
+            {
+              "id": "health_body_parts_1",
+              "title": "Body Parts 1",
+              "level": "A0–A1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/health_body_parts_1.json"
+            },
+            {
+              "id": "health_organs_2",
+              "title": "Internal Organs & Anatomy 2",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/health_organs_2.json"
+            },
+            {
+              "id": "health_illnesses",
+              "title": "Common Illnesses & Symptoms",
+              "level": "A1–A2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/health_illnesses.json"
+            },
+            {
+              "id": "health_doctor",
+              "title": "At the Doctor & Treatments",
+              "level": "A2–B1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/health_doctor.json"
+            },
+            {
+              "id": "health_fitness",
+              "title": "Fitness, Nutrition & Sleep",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/health_fitness.json"
+            },
+            {
+              "id": "health_mental",
+              "title": "Mental Health & Therapy",
+              "level": "B2–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/health_mental.json"
+            },
+            {
+              "id": "health_clinical",
+              "title": "Clinical & Medical Terminology",
+              "level": "C1–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/health_clinical.json"
+            },
+            {
+              "id": "health_hygiene",
+              "title": "Personal Care & Hygiene",
+              "level": "A1–B1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/health_hygiene.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nature_city_basics",
+      "title": "2. Nature, City & Basics",
+      "categories": [
+        {
+          "id": "animals_wildlife",
+          "title": "Animals & Wildlife",
+          "subtitle": "Pets, wild creatures, sea life, birds & habitats",
+          "illustration": "animals_wildlife",
+          "accentHex": "#EA580C",
+          "topics": [
+            {
+              "id": "animals_pets_farm_1",
+              "title": "Pets & Farm Animals 1",
+              "level": "A0–A1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/animals_pets_farm_1.json"
+            },
+            {
+              "id": "animals_wild_sea_2",
+              "title": "Wild Animals & Sea Life 2",
+              "level": "A1–A2",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/animals_wild_sea_2.json"
+            },
+            {
+              "id": "animals_birds_insects_3",
+              "title": "Birds, Insects & Reptiles 3",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/animals_birds_insects_3.json"
+            },
+            {
+              "id": "animals_habitats",
+              "title": "Animal Behavior & Habitats",
+              "level": "B2–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/animals_habitats.json"
+            }
+          ]
+        },
+        {
+          "id": "nature_weather",
+          "title": "Nature, Weather & Environment",
+          "subtitle": "Weather, plants, geography, climate & ecology",
+          "illustration": "nature_weather",
+          "accentHex": "#0284C7",
+          "topics": [
+            {
+              "id": "nature_weather_1",
+              "title": "Weather & Seasons 1",
+              "level": "A0–A1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/nature_weather_1.json"
+            },
+            {
+              "id": "nature_extreme_2",
+              "title": "Extreme Weather & Climate 2",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/nature_extreme_2.json"
+            },
+            {
+              "id": "nature_plants_1",
+              "title": "Plants, Trees & Flowers 1",
+              "level": "A1–A2",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/nature_plants_1.json"
+            },
+            {
+              "id": "nature_botany_2",
+              "title": "Botany & Ecosystems 2",
+              "level": "B2–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/nature_botany_2.json"
+            },
+            {
+              "id": "nature_landscapes",
+              "title": "Landscapes & Geography",
+              "level": "A2–B1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/nature_landscapes.json"
+            },
+            {
+              "id": "nature_sustainability",
+              "title": "Pollution, Energy & Sustainability",
+              "level": "B1–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/nature_sustainability.json"
+            },
+            {
+              "id": "nature_ecology",
+              "title": "Environmental Policy & Ecology",
+              "level": "C1–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/nature_ecology.json"
+            },
+            {
+              "id": "nature_disasters",
+              "title": "Accidents, Emergencies & Natural Disasters",
+              "level": "A2–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/nature_disasters.json"
+            }
+          ]
+        },
+        {
+          "id": "city_travel",
+          "title": "City, Travel & Transport",
+          "subtitle": "Vehicles, city places, flights, tourism & urban life",
+          "illustration": "city_travel",
+          "accentHex": "#5B4BDB",
+          "topics": [
+            {
+              "id": "city_vehicles_1",
+              "title": "Vehicles & Transport 1",
+              "level": "A0–A1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/city_vehicles_1.json"
+            },
+            {
+              "id": "city_places_1",
+              "title": "Places in the City 1",
+              "level": "A0–A1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/city_places_1.json"
+            },
+            {
+              "id": "city_directions",
+              "title": "Directions & Getting Around",
+              "level": "A1–A2",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/city_directions.json"
+            },
+            {
+              "id": "city_airports",
+              "title": "Airports, Flights & Hotels",
+              "level": "A2–B1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/city_airports.json"
+            },
+            {
+              "id": "city_tourism",
+              "title": "Tourism & Sightseeing",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/city_tourism.json"
+            },
+            {
+              "id": "city_urban",
+              "title": "Urban Life & Infrastructure",
+              "level": "B2–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/city_urban.json"
+            }
+          ]
+        },
+        {
+          "id": "colors_shapes",
+          "title": "Colors, Shapes, Time & Materials",
+          "subtitle": "Visual basics, time, measurements & textures",
+          "illustration": "colors_shapes",
+          "accentHex": "#3B82F6",
+          "topics": [
+            {
+              "id": "basics_time",
+              "title": "Numbers, Dates & Telling Time",
+              "level": "A0–A1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/basics_time.json"
+            },
+            {
+              "id": "basics_colors_shapes_1",
+              "title": "Basic Colors & Shapes 1",
+              "level": "A0–A1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/basics_colors_shapes_1.json"
+            },
+            {
+              "id": "basics_shades_2",
+              "title": "Nuanced Shades & Visuals 2",
+              "level": "B1–C1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/basics_shades_2.json"
+            },
+            {
+              "id": "basics_measurements",
+              "title": "Sizes, Weights & Measurements",
+              "level": "A1–A2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/basics_measurements.json"
+            },
+            {
+              "id": "basics_materials_1",
+              "title": "Materials & Textures 1",
+              "level": "A2–B1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/basics_materials_1.json"
+            },
+            {
+              "id": "basics_properties_2",
+              "title": "Surfaces & Physical Properties 2",
+              "level": "B2–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/basics_properties_2.json"
+            }
+          ]
+        },
+        {
+          "id": "actions_senses",
+          "title": "Actions, Movement & Senses",
+          "subtitle": "Everyday verbs, movement, senses & expression",
+          "illustration": "actions_senses",
+          "accentHex": "#06B6D4",
+          "topics": [
+            {
+              "id": "actions_everyday_1",
+              "title": "Everyday Actions 1",
+              "level": "A0–A1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/actions_everyday_1.json"
+            },
+            {
+              "id": "actions_moving_2",
+              "title": "Ways of Moving & Walking 2",
+              "level": "A2–B1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/actions_moving_2.json"
+            },
+            {
+              "id": "actions_precise_3",
+              "title": "Precise Action Verbs 3",
+              "level": "B2–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/actions_precise_3.json"
+            },
+            {
+              "id": "actions_senses",
+              "title": "The Five Senses & Perception",
+              "level": "A2–B2",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/actions_senses.json"
+            },
+            {
+              "id": "actions_speaking",
+              "title": "Ways of Speaking & Looking",
+              "level": "B1–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/actions_speaking.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "education_work_science",
+      "title": "3. Education, Work & Science",
+      "categories": [
+        {
+          "id": "education_academia",
+          "title": "Education & Academia",
+          "subtitle": "School supplies, subjects, campus & research",
+          "illustration": "education_academia",
+          "accentHex": "#2563EB",
+          "topics": [
+            {
+              "id": "edu_classroom",
+              "title": "Classroom & School Supplies",
+              "level": "A0–A1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/edu_classroom.json"
+            },
+            {
+              "id": "edu_subjects",
+              "title": "School Subjects & Exams",
+              "level": "A1–A2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/edu_subjects.json"
+            },
+            {
+              "id": "edu_university",
+              "title": "University & Campus Life",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/edu_university.json"
+            },
+            {
+              "id": "edu_research",
+              "title": "Research, Essays & Presentations",
+              "level": "B2–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/edu_research.json"
+            },
+            {
+              "id": "edu_discourse",
+              "title": "Academic Discourse & Analysis",
+              "level": "C1–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/edu_discourse.json"
+            }
+          ]
+        },
+        {
+          "id": "work_career",
+          "title": "Work, Career & Business",
+          "subtitle": "Professions, office teamwork, startups & leadership",
+          "illustration": "work_career",
+          "accentHex": "#475569",
+          "topics": [
+            {
+              "id": "work_jobs_1",
+              "title": "Common Jobs & Professions 1",
+              "level": "A0–A1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/work_jobs_1.json"
+            },
+            {
+              "id": "work_careers_2",
+              "title": "Specialized Careers 2",
+              "level": "A2–B1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/work_careers_2.json"
+            },
+            {
+              "id": "work_office",
+              "title": "Office Life & Teamwork",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/work_office.json"
+            },
+            {
+              "id": "work_hunting",
+              "title": "Job Hunting, CVs & Interviews",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/work_hunting.json"
+            },
+            {
+              "id": "work_industry",
+              "title": "Agriculture, Industry & Manufacturing",
+              "level": "B1–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/work_industry.json"
+            },
+            {
+              "id": "work_marketing",
+              "title": "Management, Marketing & Startups",
+              "level": "B2–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/work_marketing.json"
+            },
+            {
+              "id": "work_leadership",
+              "title": "Corporate Strategy & Leadership",
+              "level": "C1–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/work_leadership.json"
+            }
+          ]
+        },
+        {
+          "id": "money_economics",
+          "title": "Money & Economics",
+          "subtitle": "Paying, banking, investing & global markets",
+          "illustration": "money_economics",
+          "accentHex": "#059669",
+          "topics": [
+            {
+              "id": "money_buying",
+              "title": "Money, Buying & Paying",
+              "level": "A0–A1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/money_buying.json"
+            },
+            {
+              "id": "money_banking",
+              "title": "Banking & Personal Finance",
+              "level": "A2–B1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/money_banking.json"
+            },
+            {
+              "id": "money_investing",
+              "title": "Investing, Stocks & Markets",
+              "level": "B2–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/money_investing.json"
+            },
+            {
+              "id": "money_macro",
+              "title": "Macroeconomics & Global Trade",
+              "level": "C1–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/money_macro.json"
+            }
+          ]
+        },
+        {
+          "id": "tech_digital",
+          "title": "Technology & Digital World",
+          "subtitle": "Gadgets, social media, software, AI & security",
+          "illustration": "tech_digital",
+          "accentHex": "#312E81",
+          "topics": [
+            {
+              "id": "tech_devices_1",
+              "title": "Everyday Devices & Gadgets 1",
+              "level": "A1–A2",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/tech_devices_1.json"
+            },
+            {
+              "id": "tech_internet_2",
+              "title": "Internet, Apps & Social Media 2",
+              "level": "A2–B1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/tech_internet_2.json"
+            },
+            {
+              "id": "tech_software_3",
+              "title": "Software, Coding & Hardware 3",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/tech_software_3.json"
+            },
+            {
+              "id": "tech_ai_4",
+              "title": "AI, Cybersecurity & Tech Ethics 4",
+              "level": "B2–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/tech_ai_4.json"
+            },
+            {
+              "id": "tech_communication",
+              "title": "Phone, Email & Communication",
+              "level": "A2–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/tech_communication.json"
+            }
+          ]
+        },
+        {
+          "id": "science_space",
+          "title": "Science & Space",
+          "subtitle": "Planets, physics, chemistry, astronomy & theories",
+          "illustration": "science_space",
+          "accentHex": "#4C1D95",
+          "topics": [
+            {
+              "id": "science_planets_1",
+              "title": "Basic Science & Planets 1",
+              "level": "A2–B1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/science_planets_1.json"
+            },
+            {
+              "id": "science_physics_2",
+              "title": "Physics, Chemistry & Math Core 2",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/science_physics_2.json"
+            },
+            {
+              "id": "science_space_3",
+              "title": "Space Exploration & Astronomy 3",
+              "level": "B2–C1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/science_space_3.json"
+            },
+            {
+              "id": "science_method_4",
+              "title": "Scientific Method, Data & Theories 4",
+              "level": "B2–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/science_method_4.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture_society_abstract",
+      "title": "4. Culture, Society & Ideas",
+      "categories": [
+        {
+          "id": "sports_hobbies",
+          "title": "Sports & Hobbies",
+          "subtitle": "Free time, sports equipment, training & adventures",
+          "illustration": "sports_hobbies",
+          "accentHex": "#22C55E",
+          "topics": [
+            {
+              "id": "sports_hobbies_free",
+              "title": "Hobbies & Free Time",
+              "level": "A1–A2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/sports_hobbies_free.json"
+            },
+            {
+              "id": "sports_popular_1",
+              "title": "Popular Sports & Equipment 1",
+              "level": "A1–A2",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/sports_popular_1.json"
+            },
+            {
+              "id": "sports_competitive_2",
+              "title": "Competitive Sports & Training 2",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/sports_competitive_2.json"
+            },
+            {
+              "id": "sports_outdoor",
+              "title": "Outdoor Adventures & Games",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/sports_outdoor.json"
+            }
+          ]
+        },
+        {
+          "id": "arts_media",
+          "title": "Arts, Media & Entertainment",
+          "subtitle": "Movies, music, instruments, books & journalism",
+          "illustration": "arts_media",
+          "accentHex": "#7E22CE",
+          "topics": [
+            {
+              "id": "arts_movies_1",
+              "title": "Movies, TV & Music 1",
+              "level": "A1–A2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/arts_movies_1.json"
+            },
+            {
+              "id": "arts_genres_2",
+              "title": "Film, Music & Genres 2",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/arts_genres_2.json"
+            },
+            {
+              "id": "arts_instruments",
+              "title": "Musical Instruments",
+              "level": "A1–B1",
+              "wordCount": 0,
+              "visualMode": true,
+              "ready": false,
+              "file": "courses/topics/arts_instruments.json"
+            },
+            {
+              "id": "arts_books",
+              "title": "Books, Reading & Storytelling",
+              "level": "B1–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/arts_books.json"
+            },
+            {
+              "id": "arts_performing",
+              "title": "Visual & Performing Arts",
+              "level": "B2–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/arts_performing.json"
+            },
+            {
+              "id": "arts_journalism",
+              "title": "News, Journalism & Media Literacy",
+              "level": "B2–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/arts_journalism.json"
+            },
+            {
+              "id": "arts_literary",
+              "title": "Literary Devices & Art Criticism",
+              "level": "C1–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/arts_literary.json"
+            }
+          ]
+        },
+        {
+          "id": "society_law",
+          "title": "Society, Law & Politics",
+          "subtitle": "Culture, community, justice, history & diplomacy",
+          "illustration": "society_law",
+          "accentHex": "#D97706",
+          "topics": [
+            {
+              "id": "society_holidays",
+              "title": "Holidays, Culture & Traditions",
+              "level": "A2–B1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/society_holidays.json"
+            },
+            {
+              "id": "society_issues",
+              "title": "Social Issues & Community",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/society_issues.json"
+            },
+            {
+              "id": "society_crime",
+              "title": "Crime, Police & Safety",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/society_crime.json"
+            },
+            {
+              "id": "society_law_courts",
+              "title": "Law, Courts & Justice",
+              "level": "B2–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/society_law_courts.json"
+            },
+            {
+              "id": "society_politics",
+              "title": "Politics, Elections & Government",
+              "level": "B2–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/society_politics.json"
+            },
+            {
+              "id": "society_geopolitics",
+              "title": "Geopolitics, Rights & Diplomacy",
+              "level": "C1–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/society_geopolitics.json"
+            },
+            {
+              "id": "society_history",
+              "title": "History & Civilization",
+              "level": "B1–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/society_history.json"
+            },
+            {
+              "id": "society_religion",
+              "title": "Religion & Beliefs",
+              "level": "B1–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/society_religion.json"
+            },
+            {
+              "id": "society_war_peace",
+              "title": "War, Military & Peace",
+              "level": "B2–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/society_war_peace.json"
+            }
+          ]
+        },
+        {
+          "id": "thinking_philosophy",
+          "title": "Thinking, Debate & Philosophy",
+          "subtitle": "Opinions, logic, rhetoric, ethics & reasoning",
+          "illustration": "thinking_philosophy",
+          "accentHex": "#6366F1",
+          "topics": [
+            {
+              "id": "think_opinions",
+              "title": "Opinions, Agreeing & Disagreeing",
+              "level": "A2–B1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/think_opinions.json"
+            },
+            {
+              "id": "think_problem_solving",
+              "title": "Cause, Effect & Problem Solving",
+              "level": "B1–B2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/think_problem_solving.json"
+            },
+            {
+              "id": "think_logic",
+              "title": "Logic, Evidence & Critical Thinking",
+              "level": "B2–C1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/think_logic.json"
+            },
+            {
+              "id": "think_rhetoric",
+              "title": "Rhetoric, Persuasion & Debate",
+              "level": "C1–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/think_rhetoric.json"
+            },
+            {
+              "id": "think_ethics",
+              "title": "Ethics, Morality & Philosophy",
+              "level": "C1–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/think_ethics.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "language_foundations",
+      "title": "5. Language Foundations",
+      "categories": [
+        {
+          "id": "everyday_basics",
+          "title": "Everyday Language Basics",
+          "subtitle": "Greetings, countries, nationalities & opposites",
+          "illustration": "everyday_basics",
+          "accentHex": "#0EA5E9",
+          "topics": [
+            {
+              "id": "lang_greetings",
+              "title": "Greetings & Everyday Expressions",
+              "level": "A0–A2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/lang_greetings.json"
+            },
+            {
+              "id": "lang_countries",
+              "title": "Personal Information, Countries & Nationalities",
+              "level": "A0–A2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/lang_countries.json"
+            },
+            {
+              "id": "lang_opposites",
+              "title": "Basic Adjectives & Opposites",
+              "level": "A0–A2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/lang_opposites.json"
+            }
+          ]
+        },
+        {
+          "id": "grammar_connectors",
+          "title": "Grammar Words & Connectors",
+          "subtitle": "Function words and cohesive linking expressions",
+          "illustration": "grammar_connectors",
+          "accentHex": "#4338CA",
+          "topics": [
+            {
+              "id": "lang_function_words",
+              "title": "Function Words",
+              "level": "A0–B1",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/lang_function_words.json"
+            },
+            {
+              "id": "lang_linking_words",
+              "title": "Linking Words",
+              "level": "B1–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/lang_linking_words.json"
+            }
+          ]
+        },
+        {
+          "id": "phrases_expressions",
+          "title": "Phrases & Expressions",
+          "subtitle": "Phrasal verbs, idioms & natural collocations",
+          "illustration": "phrases_expressions",
+          "accentHex": "#EA580C",
+          "topics": [
+            {
+              "id": "lang_phrasal_verbs",
+              "title": "Phrasal Verbs",
+              "level": "A2–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/lang_phrasal_verbs.json"
+            },
+            {
+              "id": "lang_idioms",
+              "title": "Idioms",
+              "level": "B1–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/lang_idioms.json"
+            },
+            {
+              "id": "lang_collocations",
+              "title": "Collocations",
+              "level": "A2–C2",
+              "wordCount": 0,
+              "visualMode": false,
+              "ready": false,
+              "file": "courses/topics/lang_collocations.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

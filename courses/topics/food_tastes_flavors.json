@@ -1,0 +1,354 @@
+{
+  "id": "food_tastes_flavors",
+  "title": "Tastes, Textures & Flavors",
+  "subtitle": "Describe how food tastes and feels with precision",
+  "level": "B1–B2",
+  "illustration": "food_drink",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "sweet",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having the pleasant sugary taste of honey or ripe fruit.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ripe summer peaches are naturally ___ and fragrant.",
+      "clozeDistractors": [
+        "salty",
+        "bitter"
+      ],
+      "wordFormation": {
+        "root": "SWEET",
+        "sentence": "Honey adds natural ___ without refined sugar.",
+        "answer": "sweetness"
+      }
+    },
+    {
+      "word": "sour",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having a sharp acidic taste like lemon or vinegar.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Biting straight into a raw lemon tastes intensely ___.",
+      "clozeDistractors": [
+        "creamy",
+        "smoky"
+      ],
+      "oddOneOut": {
+        "words": [
+          "sour",
+          "tangy",
+          "zesty",
+          "sweet"
+        ],
+        "odd": "sweet",
+        "reason": "'Sweet' tastes sugary, while the others describe sharp citrus acidity."
+      }
+    },
+    {
+      "word": "salty",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Containing or tasting strongly of salt.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sea-salt pretzels are crisp and ___.",
+      "clozeDistractors": [
+        "sweet",
+        "creamy"
+      ],
+      "wordFormation": {
+        "root": "SALT",
+        "sentence": "The soup was slightly too ___.",
+        "answer": "salty"
+      }
+    },
+    {
+      "word": "bitter",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having a sharp, un-sweet taste like dark cocoa or strong espresso.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Unsweetened dark chocolate has a deep ___ finish.",
+      "clozeDistractors": [
+        "sweet",
+        "juicy"
+      ],
+      "wordFormation": {
+        "root": "BITTER",
+        "sentence": "A pinch of sugar balanced the ___ of the coffee.",
+        "answer": "bitterness"
+      }
+    },
+    {
+      "word": "spicy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Flavored with hot chili peppers that create a warming sensation.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "This Thai curry is quite ___ — grab some cold water!",
+      "clozeDistractors": [
+        "bland",
+        "soggy"
+      ],
+      "shades": [
+        "mild",
+        "warm",
+        "spicy",
+        "fiery"
+      ]
+    },
+    {
+      "word": "savory",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Rich, salty, or umami in flavor rather than sweet.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She prefers a ___ breakfast with eggs and cheese over sweet pastries.",
+      "clozeDistractors": [
+        "sugary",
+        "bland"
+      ],
+      "oddOneOut": {
+        "words": [
+          "savory",
+          "umami",
+          "rich",
+          "sugary"
+        ],
+        "odd": "sugary",
+        "reason": "'Sugary' is sweet, while the others describe hearty non-sweet flavors."
+      }
+    },
+    {
+      "word": "crispy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Pleasantly thin, firm, and breaking with a light snap when bitten.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The roast potatoes came out golden and ___ on the edges.",
+      "clozeDistractors": [
+        "soggy",
+        "creamy"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'crispy'",
+        "correct": [
+          "fries",
+          "crust"
+        ],
+        "wrong": [
+          "soup",
+          "yogurt"
+        ]
+      }
+    },
+    {
+      "word": "crunchy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Making a loud firm cracking sound when you chew it.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Fresh carrots and roasted almonds add a ___ texture.",
+      "clozeDistractors": [
+        "soggy",
+        "creamy"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'crunchy'",
+        "correct": [
+          "almonds",
+          "carrots"
+        ],
+        "wrong": [
+          "pudding",
+          "broth"
+        ]
+      }
+    },
+    {
+      "word": "creamy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Smooth, soft, and rich like fresh cream or melted butter.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Slow stirring gave the mushroom soup a ___ texture.",
+      "clozeDistractors": [
+        "crunchy",
+        "stale"
+      ],
+      "wordFormation": {
+        "root": "CREAM",
+        "sentence": "Add milk to improve the ___ of the sauce.",
+        "answer": "creaminess"
+      }
+    },
+    {
+      "word": "tender",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Soft and easy to cut or chew.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Slow cooking made the braised beef remarkably ___.",
+      "clozeDistractors": [
+        "chewy",
+        "stale"
+      ],
+      "oddOneOut": {
+        "words": [
+          "tender",
+          "soft",
+          "delicate",
+          "tough"
+        ],
+        "odd": "tough",
+        "reason": "'Tough' means hard to chew, the opposite of tender."
+      }
+    },
+    {
+      "word": "chewy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Needing extra chewing; pleasantly soft and dense like warm cookies or tough meat.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Fresh bagels have a golden crust and a ___ center.",
+      "clozeDistractors": [
+        "crispy",
+        "juicy"
+      ]
+    },
+    {
+      "word": "juicy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Full of fresh natural liquid and bursting with flavor.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ripe summer watermelon was cool and ___.",
+      "clozeDistractors": [
+        "dry",
+        "stale"
+      ],
+      "wordFormation": {
+        "root": "JUICE",
+        "sentence": "Peaches are at peak ___ in August.",
+        "answer": "juiciness"
+      }
+    },
+    {
+      "word": "bland",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Lacking strong flavor or seasoning; dull in taste.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Without herbs or salt, the plain boiled rice tasted ___.",
+      "clozeDistractors": [
+        "spicy",
+        "zesty"
+      ],
+      "shades": [
+        "bland",
+        "mild",
+        "flavorful",
+        "intense"
+      ]
+    },
+    {
+      "word": "tangy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having a lively, slightly sharp and refreshing taste.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Greek yogurt has a clean, ___ flavor that balances sweet berries.",
+      "clozeDistractors": [
+        "bland",
+        "smoky"
+      ]
+    },
+    {
+      "word": "zesty",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Bright, fresh, and lively in flavor, often with citrus peel.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Grated lemon peel gave the dressing a ___ kick.",
+      "clozeDistractors": [
+        "stale",
+        "soggy"
+      ]
+    },
+    {
+      "word": "smoky",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having the rich roasted aroma and taste of wood smoke.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Paprika and charcoal grilling gave the dish a ___ flavor.",
+      "clozeDistractors": [
+        "zesty",
+        "sweet"
+      ]
+    },
+    {
+      "word": "rich",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Full of heavy, deep, indulgent ingredients like cream, butter, or dark chocolate.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "One small slice of that ___ fudge cake is plenty.",
+      "clozeDistractors": [
+        "bland",
+        "watery"
+      ]
+    },
+    {
+      "word": "stale",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "No longer fresh; dry and hard from sitting out too long.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Bread left uncovered overnight quickly turns ___.",
+      "clozeDistractors": [
+        "juicy",
+        "fresh"
+      ],
+      "oddOneOut": {
+        "words": [
+          "fresh",
+          "ripe",
+          "juicy",
+          "stale"
+        ],
+        "odd": "stale",
+        "reason": "'Stale' means old and dried out, unlike the others."
+      }
+    },
+    {
+      "word": "ripe",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Fully grown, sweet, and ready to be eaten.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Wait until the avocado feels slightly soft and ___.",
+      "clozeDistractors": [
+        "stale",
+        "soggy"
+      ],
+      "wordFormation": {
+        "root": "RIPE",
+        "sentence": "Bananas ___ quickly next to apples.",
+        "answer": "ripen"
+      }
+    },
+    {
+      "word": "soggy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Unpleasantly wet, soft, and limp instead of crisp.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Leave the lid cracked so the hot fries don't get ___.",
+      "clozeDistractors": [
+        "crispy",
+        "crunchy"
+      ]
+    }
+  ]
+}

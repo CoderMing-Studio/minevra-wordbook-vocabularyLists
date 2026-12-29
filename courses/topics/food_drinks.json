@@ -1,0 +1,280 @@
+{
+  "id": "food_drinks",
+  "title": "Drinks & Beverages",
+  "subtitle": "Hot, cold, and refreshing everyday beverages",
+  "level": "A0–A2",
+  "illustration": "food_drink",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "water",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Clear natural liquid essential for life.",
+      "visualKey": "water",
+      "visualOnly": true,
+      "clozeSentence": "Always carry a bottle of cold ___ during your workout.",
+      "clozeDistractors": [
+        "espresso",
+        "milkshake"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'water'",
+        "correct": [
+          "glass of",
+          "bottle of"
+        ],
+        "wrong": [
+          "slice of",
+          "loaf of"
+        ]
+      }
+    },
+    {
+      "word": "milk",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "White nutritious dairy drink.",
+      "visualKey": "milk",
+      "visualOnly": true,
+      "clozeSentence": "She poured cold ___ over her bowl of oats.",
+      "clozeDistractors": [
+        "soda",
+        "espresso"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'milk'",
+        "correct": [
+          "carton of",
+          "warm"
+        ],
+        "wrong": [
+          "fried",
+          "crispy"
+        ]
+      }
+    },
+    {
+      "word": "coffee",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Dark roasted hot drink that helps you wake up.",
+      "visualKey": "coffee",
+      "visualOnly": true,
+      "clozeSentence": "He brews a strong mug of black ___ every morning.",
+      "clozeDistractors": [
+        "lemonade",
+        "water"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'coffee'",
+        "correct": [
+          "beans",
+          "shop"
+        ],
+        "wrong": [
+          "peel",
+          "slice"
+        ]
+      }
+    },
+    {
+      "word": "tea",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Warm aromatic drink made by steeping dried leaves in hot water.",
+      "visualKey": "tea",
+      "visualOnly": true,
+      "clozeSentence": "Would you like a cup of hot ___ with honey?",
+      "clozeDistractors": [
+        "milkshake",
+        "soda"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'tea'",
+        "correct": [
+          "bag",
+          "kettle"
+        ],
+        "wrong": [
+          "straw",
+          "cone"
+        ]
+      }
+    },
+    {
+      "word": "orange juice",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Fresh sweet citrus drink pressed from oranges.",
+      "visualKey": "orange_juice",
+      "visualOnly": true,
+      "clozeSentence": "A chilled glass of ___ goes great with breakfast.",
+      "clozeDistractors": [
+        "espresso",
+        "hot chocolate"
+      ]
+    },
+    {
+      "word": "lemonade",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sweet and tangy chilled drink made from lemons and sugar.",
+      "visualKey": "lemonade",
+      "visualOnly": true,
+      "clozeSentence": "They sold ice-cold ___ on a sunny afternoon.",
+      "clozeDistractors": [
+        "cappuccino",
+        "cocoa"
+      ]
+    },
+    {
+      "word": "smoothie",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Thick cold drink made by blending fruit and yogurt or milk.",
+      "visualKey": "smoothie",
+      "visualOnly": true,
+      "clozeSentence": "She blended berries and banana into a purple ___.",
+      "clozeDistractors": [
+        "espresso",
+        "sparkling water"
+      ]
+    },
+    {
+      "word": "hot chocolate",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Rich warm sweet chocolate drink topped with marshmallows.",
+      "visualKey": "hot_chocolate",
+      "visualOnly": true,
+      "clozeSentence": "After sledding in the snow, everyone drank ___.",
+      "clozeDistractors": [
+        "lemonade",
+        "iced tea"
+      ]
+    },
+    {
+      "word": "soda",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sweet fizzy carbonated soft drink in a can or bottle.",
+      "visualKey": "soda",
+      "visualOnly": true,
+      "clozeSentence": "He opened a cold can of fizzy ___ with his burger.",
+      "clozeDistractors": [
+        "herbal tea",
+        "milk"
+      ]
+    },
+    {
+      "word": "milkshake",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Cold thick sweet drink blended from milk and ice cream.",
+      "visualKey": "milkshake",
+      "visualOnly": true,
+      "clozeSentence": "The diner serves a classic strawberry ___ with whipped cream.",
+      "clozeDistractors": [
+        "espresso",
+        "water"
+      ]
+    },
+    {
+      "word": "iced tea",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Chilled brewed tea served over ice with lemon.",
+      "visualKey": "iced_tea",
+      "visualOnly": true,
+      "clozeSentence": "She ordered a tall glass of ___ on the patio.",
+      "clozeDistractors": [
+        "hot chocolate",
+        "cocoa"
+      ]
+    },
+    {
+      "word": "espresso",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Small concentrated shot of strong Italian coffee.",
+      "visualKey": "espresso",
+      "visualOnly": true,
+      "clozeSentence": "He drank a quick single ___ after lunch.",
+      "clozeDistractors": [
+        "lemonade",
+        "smoothie"
+      ],
+      "oddOneOut": {
+        "words": [
+          "espresso",
+          "cappuccino",
+          "coffee",
+          "lemonade"
+        ],
+        "odd": "lemonade",
+        "reason": "'Lemonade' is a citrus drink, while the others are coffee drinks."
+      }
+    },
+    {
+      "word": "cappuccino",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Espresso topped with steamed milk and thick velvety foam.",
+      "visualKey": "cappuccino",
+      "visualOnly": true,
+      "clozeSentence": "The barista drew a leaf pattern in the ___ foam.",
+      "clozeDistractors": [
+        "soda",
+        "apple juice"
+      ]
+    },
+    {
+      "word": "apple juice",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Clear golden sweet drink pressed from apples.",
+      "visualKey": "apple_juice",
+      "visualOnly": true,
+      "clozeSentence": "Kids often choose sweet ___ at breakfast.",
+      "clozeDistractors": [
+        "espresso",
+        "coffee"
+      ]
+    },
+    {
+      "word": "sparkling water",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Refreshing carbonated water with lively bubbles.",
+      "visualKey": "sparkling_water",
+      "visualOnly": true,
+      "clozeSentence": "Would you prefer still or ___ with your meal?",
+      "clozeDistractors": [
+        "milkshake",
+        "cocoa"
+      ]
+    },
+    {
+      "word": "herbal tea",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Caffeine-free warm infusion made from herbs and flowers.",
+      "visualKey": "herbal_tea",
+      "visualOnly": true,
+      "clozeSentence": "A mug of chamomile ___ helps me relax before sleep.",
+      "clozeDistractors": [
+        "soda",
+        "espresso"
+      ]
+    },
+    {
+      "word": "coconut water",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Naturally sweet clear liquid inside a young green coconut.",
+      "visualKey": "coconut_water",
+      "visualOnly": true,
+      "clozeSentence": "Athletes love ___ for natural hydration.",
+      "clozeDistractors": [
+        "hot chocolate",
+        "cappuccino"
+      ]
+    },
+    {
+      "word": "cocoa",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Warm comforting drink made from cocoa powder and hot milk.",
+      "visualKey": "cocoa",
+      "visualOnly": true,
+      "clozeSentence": "She curled up by the fireplace with a mug of ___.",
+      "clozeDistractors": [
+        "sparkling water",
+        "iced tea"
+      ]
+    }
+  ]
+}

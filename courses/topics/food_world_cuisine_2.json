@@ -1,0 +1,250 @@
+{
+  "id": "food_world_cuisine_2",
+  "title": "World Cuisine & Specialty Dishes 2",
+  "subtitle": "Iconic global dishes and culinary specialties",
+  "level": "B1–B2",
+  "illustration": "food_drink",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "sushi",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Japanese dish of seasoned vinegared rice rolled with fish or vegetables.",
+      "visualKey": "sushi",
+      "visualOnly": false,
+      "clozeSentence": "They ordered fresh salmon ___ with soy sauce and ginger.",
+      "clozeDistractors": [
+        "croissant",
+        "fondue"
+      ]
+    },
+    {
+      "word": "ramen",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Japanese noodle soup served in rich savory broth with toppings.",
+      "visualKey": "ramen",
+      "visualOnly": false,
+      "clozeSentence": "A steaming bowl of ___ topped with soft egg warmed us up.",
+      "clozeDistractors": [
+        "taco",
+        "baklava"
+      ]
+    },
+    {
+      "word": "taco",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Mexican folded tortilla filled with seasoned meat, salsa, and greens.",
+      "visualKey": "taco",
+      "visualOnly": false,
+      "clozeSentence": "Squeeze fresh lime over the crispy street ___.",
+      "clozeDistractors": [
+        "risotto",
+        "croissant"
+      ]
+    },
+    {
+      "word": "croissant",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Flaky crescent-shaped French pastry made with layered butter dough.",
+      "visualKey": "croissant",
+      "visualOnly": false,
+      "clozeSentence": "She enjoyed a flaky warm ___ with her morning espresso.",
+      "clozeDistractors": [
+        "curry",
+        "samosa"
+      ]
+    },
+    {
+      "word": "dumpling",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Small savory pocket of dough wrapped around meat or vegetable filling.",
+      "visualKey": "dumpling",
+      "visualOnly": false,
+      "clozeSentence": "Steamed ___s taste amazing dipped in ginger soy sauce.",
+      "clozeDistractors": [
+        "paella",
+        "churro"
+      ]
+    },
+    {
+      "word": "kebab",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Seasoned pieces of meat and vegetables grilled on a skewer.",
+      "visualKey": "kebab",
+      "visualOnly": false,
+      "clozeSentence": "The smoky lamb ___ was served with warm flatbread.",
+      "clozeDistractors": [
+        "risotto",
+        "tempura"
+      ]
+    },
+    {
+      "word": "paella",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Traditional Spanish saffron rice dish cooked with seafood or chicken in a wide pan.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "In Valencia, we shared an authentic seafood ___ right from the pan.",
+      "clozeDistractors": [
+        "hummus",
+        "gnocchi"
+      ]
+    },
+    {
+      "word": "risotto",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Creamy northern Italian rice dish cooked slowly by stirring in warm broth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Stirring slowly gives mushroom ___ its velvety texture.",
+      "clozeDistractors": [
+        "taco",
+        "kebab"
+      ]
+    },
+    {
+      "word": "baklava",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sweet layered pastry filled with chopped nuts and soaked in honey syrup.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Crispy pistachio ___ pairs wonderfully with strong Turkish tea.",
+      "clozeDistractors": [
+        "ramen",
+        "pho"
+      ]
+    },
+    {
+      "word": "curry",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Rich spiced sauce dish originating from South Asia, served with rice or naan.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The fragrant coconut chickpea ___ simmered for an hour.",
+      "clozeDistractors": [
+        "croissant",
+        "churro"
+      ]
+    },
+    {
+      "word": "hummus",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Smooth Middle Eastern dip made from blended chickpeas, tahini, and lemon.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We dipped warm pita triangles into creamy garlic ___.",
+      "clozeDistractors": [
+        "tempura",
+        "lasagna"
+      ]
+    },
+    {
+      "word": "falafel",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Crispy deep-fried balls made from spiced ground chickpeas and herbs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Crunchy herb ___ inside a pita wrap is a popular street food.",
+      "clozeDistractors": [
+        "risotto",
+        "fondue"
+      ]
+    },
+    {
+      "word": "lasagna",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Baked Italian dish built with wide pasta sheets, rich sauce, and melted cheese.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Bubbling golden ___ came straight out of the oven.",
+      "clozeDistractors": [
+        "sushi",
+        "pho"
+      ]
+    },
+    {
+      "word": "gnocchi",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Soft pillowy Italian dumplings traditionally made from potato and flour.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Pan-seared potato ___ tossed in sage butter melted in the mouth.",
+      "clozeDistractors": [
+        "kebab",
+        "samosa"
+      ]
+    },
+    {
+      "word": "tapas",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Small Spanish savory dishes shared around the table.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We ordered five different ___ so everyone could taste everything.",
+      "clozeDistractors": [
+        "ramen",
+        "baklava"
+      ]
+    },
+    {
+      "word": "pho",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Aromatic Vietnamese soup with rice noodles, tender herbs, and spiced broth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Star anise and fresh basil give ___ its unforgettable aroma.",
+      "clozeDistractors": [
+        "paella",
+        "croissant"
+      ]
+    },
+    {
+      "word": "tempura",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Japanese seafood or vegetables coated in an ultra-light crispy batter.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Crispy shrimp ___ should be eaten immediately while hot.",
+      "clozeDistractors": [
+        "hummus",
+        "lasagna"
+      ]
+    },
+    {
+      "word": "fondue",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Swiss communal pot of melted cheese or chocolate for dipping bites.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "After skiing, we gathered around a bubbling pot of Swiss cheese ___.",
+      "clozeDistractors": [
+        "taco",
+        "sushi"
+      ]
+    },
+    {
+      "word": "churro",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Crispy Spanish fried dough stick dusted with cinnamon sugar.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Dip the warm cinnamon ___ into thick dark chocolate.",
+      "clozeDistractors": [
+        "falafel",
+        "pho"
+      ]
+    },
+    {
+      "word": "samosa",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Crispy triangular South Asian pastry filled with spiced potatoes and peas.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Golden spiced ___s were served with fresh mint chutney.",
+      "clozeDistractors": [
+        "gnocchi",
+        "croissant"
+      ]
+    }
+  ]
+}

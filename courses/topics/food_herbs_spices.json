@@ -1,0 +1,297 @@
+{
+  "id": "food_herbs_spices",
+  "title": "Herbs, Spices & Culinary Terms",
+  "subtitle": "Aromatic kitchen herbs, spices, and chef techniques",
+  "level": "B2–C2",
+  "illustration": "food_drink",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "cinnamon",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Warm sweet-woody brown spice made from dried tree bark.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sprinkle ground ___ over baked apples and oatmeal.",
+      "clozeDistractors": [
+        "parsley",
+        "marinade"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'cinnamon'",
+        "correct": [
+          "roll",
+          "stick"
+        ],
+        "wrong": [
+          "salad",
+          "broth"
+        ]
+      }
+    },
+    {
+      "word": "ginger",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Aromatic spicy root used fresh in stir-fries or dried in baking.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Fresh grated ___ gives lemon tea a warming kick.",
+      "clozeDistractors": [
+        "basil",
+        "garnish"
+      ]
+    },
+    {
+      "word": "basil",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Fragrant sweet green herb essential to Italian pesto and tomato sauces.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Tear fresh ___ leaves over the hot margherita pizza.",
+      "clozeDistractors": [
+        "saffron",
+        "simmer"
+      ]
+    },
+    {
+      "word": "mint",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Cool, refreshing green herb used in tea, salads, and desserts.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Add crushed ___ leaves to cold summer lemonade.",
+      "clozeDistractors": [
+        "cumin",
+        "saute"
+      ]
+    },
+    {
+      "word": "oregano",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Earthy Mediterranean herb commonly sprinkled on pizza and grilled dishes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Dried ___ and olive oil transformed the roasted tomatoes.",
+      "clozeDistractors": [
+        "vanilla",
+        "ferment"
+      ]
+    },
+    {
+      "word": "thyme",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Small woody herb with subtle savory aroma used in roasts and soups.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Tuck a few sprigs of fresh ___ into the roasting pan.",
+      "clozeDistractors": [
+        "saffron",
+        "caramelize"
+      ]
+    },
+    {
+      "word": "rosemary",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Pine-like fragrant needle-leaf herb ideal for roasted potatoes and bread.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sea salt and ___ made the focaccia smell incredible.",
+      "clozeDistractors": [
+        "vanilla",
+        "garnish"
+      ]
+    },
+    {
+      "word": "parsley",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Bright green leafy herb used fresh to add clean flavor and color.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Finely chopped ___ brightened the garlic butter sauce.",
+      "clozeDistractors": [
+        "cinnamon",
+        "ferment"
+      ]
+    },
+    {
+      "word": "turmeric",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Vibrant golden-yellow earthy spice widely used in curries.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Half a teaspoon of ___ turns rice a rich golden color.",
+      "clozeDistractors": [
+        "mint",
+        "simmer"
+      ]
+    },
+    {
+      "word": "paprika",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Bright red powder made from dried sweet or smoked peppers.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Smoked ___ gives roasted chickpeas a deep warm color.",
+      "clozeDistractors": [
+        "vanilla",
+        "saute"
+      ]
+    },
+    {
+      "word": "cumin",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Warm nutty-earthy spice common in Middle Eastern, Indian, and Mexican dishes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Toasted ___ seeds released an incredible aroma in the pan.",
+      "clozeDistractors": [
+        "mint",
+        "garnish"
+      ]
+    },
+    {
+      "word": "saffron",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Precious crimson spice threads prized for floral aroma and golden color.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Authentic paella gets its golden glow from a pinch of ___.",
+      "clozeDistractors": [
+        "oregano",
+        "ferment"
+      ]
+    },
+    {
+      "word": "vanilla",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sweet creamy aromatic bean extract widely used in baking and ice cream.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Real ___ bean pods leave tiny fragrant specks in custard.",
+      "clozeDistractors": [
+        "cumin",
+        "marinade"
+      ]
+    },
+    {
+      "word": "marinade",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Seasoned liquid mixture used to soak food before cooking to add flavor.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Let the chicken rest in the lemon-herb ___ for two hours.",
+      "clozeDistractors": [
+        "saffron",
+        "parsley"
+      ],
+      "wordFormation": {
+        "root": "MARINADE",
+        "sentence": "___ the tofu overnight for maximum flavor.",
+        "answer": "marinate"
+      }
+    },
+    {
+      "word": "simmer",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To cook liquid gently just below the boiling point with tiny bubbles.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Lower the heat and let the tomato sauce ___ for thirty minutes.",
+      "clozeDistractors": [
+        "garnish",
+        "ferment"
+      ],
+      "shades": [
+        "warm",
+        "simmer",
+        "boil"
+      ]
+    },
+    {
+      "word": "saute",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To cook chopped food quickly in a little hot oil while tossing or stirring.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___ the garlic and spinach for two minutes until bright green.",
+      "clozeDistractors": [
+        "ferment",
+        "marinate"
+      ]
+    },
+    {
+      "word": "garnish",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To decorate a finished dish with herbs or accents before serving.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___ each bowl of soup with fresh parsley and a swirl of cream.",
+      "clozeDistractors": [
+        "simmer",
+        "ferment"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'garnish'",
+        "correct": [
+          "with herbs",
+          "a dish"
+        ],
+        "wrong": [
+          "water",
+          "an oven"
+        ]
+      }
+    },
+    {
+      "word": "ferment",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To allow natural microbes to break down sugars, creating tangy foods like yogurt or kimchi.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cabbage needs several days to ___ into tangy sauerkraut.",
+      "clozeDistractors": [
+        "saute",
+        "garnish"
+      ],
+      "wordFormation": {
+        "root": "FERMENT",
+        "sentence": "Sourdough relies on slow natural ___.",
+        "answer": "fermentation"
+      }
+    },
+    {
+      "word": "caramelize",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To heat natural sugars slowly until they turn golden brown and deeply sweet.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cook the sliced onions on low heat until they ___ completely.",
+      "clozeDistractors": [
+        "ferment",
+        "garnish"
+      ],
+      "wordFormation": {
+        "root": "CARAMEL",
+        "sentence": "___ onions add rich sweetness to burgers.",
+        "answer": "caramelized"
+      }
+    },
+    {
+      "word": "seasoning",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Salt, pepper, herbs, and spices added to enhance the flavor of food.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Taste the broth and adjust the ___ before serving.",
+      "clozeDistractors": [
+        "saffron",
+        "simmer"
+      ],
+      "wordFormation": {
+        "root": "SEASON",
+        "sentence": "Remember to ___ the vegetables generously with salt.",
+        "answer": "season"
+      }
+    }
+  ]
+}
