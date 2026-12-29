@@ -1,0 +1,265 @@
+{
+  "id": "society_issues",
+  "title": "Social Issues & Community",
+  "subtitle": "Volunteering, equality, housing, welfare, and civic care",
+  "level": "B1–B2",
+  "illustration": "society_law",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "community",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "People living together who share spaces, care, and mutual support.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A thriving local ___ looks after its elders and youth alike.",
+      "clozeDistractors": [
+        "charity",
+        "equality"
+      ]
+    },
+    {
+      "word": "volunteer",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To freely offer your time and skills to help others without pay.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "College students ___ every Saturday to tutor neighborhood kids.",
+      "clozeDistractors": [
+        "homelessness",
+        "discrimination"
+      ]
+    },
+    {
+      "word": "charity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An organization raising funds and supplies for people in need.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The winter coat drive benefited a local children's ___.",
+      "clozeDistractors": [
+        "discrimination",
+        "advocate"
+      ]
+    },
+    {
+      "word": "equality",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Fairness ensuring every person enjoys the same rights and respect.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Access to great public schools strengthens social ___.",
+      "clozeDistractors": [
+        "affordable",
+        "inequality"
+      ],
+      "wordFormation": {
+        "root": "EQUAL",
+        "sentence": "Communities thrive when opportunity and ___ grow together.",
+        "answer": "equality"
+      }
+    },
+    {
+      "word": "poverty",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Severe lack of sufficient income for safe housing, food, and care.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Clean water and education are proven keys to reducing ___.",
+      "clozeDistractors": [
+        "solidarity",
+        "equality"
+      ]
+    },
+    {
+      "word": "homelessness",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The urgent hardship of lacking safe permanent shelter.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Supportive housing programs help cities end chronic ___.",
+      "clozeDistractors": [
+        "civic",
+        "inclusion"
+      ]
+    },
+    {
+      "word": "healthcare",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Accessible medical prevention and treatment serving the public.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Mobile rural clinics bring vital ___ to distant villages.",
+      "clozeDistractors": [
+        "community",
+        "solidarity"
+      ]
+    },
+    {
+      "word": "literacy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The essential ability to read, write, and navigate information.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Neighborhood book boxes promote joyful early childhood ___.",
+      "clozeDistractors": [
+        "equality",
+        "grassroots"
+      ]
+    },
+    {
+      "word": "discrimination",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Unfair treatment of someone based on background, age, or identity.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Clear workplace laws forbid hiring ___ of any kind.",
+      "clozeDistractors": [
+        "healthcare",
+        "poverty"
+      ]
+    },
+    {
+      "word": "inclusion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Designing spaces and groups so every person genuinely belongs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Step-free subway entrances turn accessibility into daily ___.",
+      "clozeDistractors": [
+        "welfare",
+        "advocate"
+      ],
+      "wordFormation": {
+        "root": "INCLUDE",
+        "sentence": "Thoughtful ramp design promotes everyday ___.",
+        "answer": "inclusion"
+      }
+    },
+    {
+      "word": "welfare",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The overall health, safety, and economic well-being of citizens.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Community centers play a quiet huge role in senior ___.",
+      "clozeDistractors": [
+        "advocate",
+        "minority"
+      ]
+    },
+    {
+      "word": "affordable",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Reasonably priced so ordinary families can pay without strain.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cities urgently need more ___ transit-friendly apartments.",
+      "clozeDistractors": [
+        "empower",
+        "community"
+      ]
+    },
+    {
+      "word": "donation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Money, food, or goods given generously to support a good cause.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every book ___ stocked the rural elementary library.",
+      "clozeDistractors": [
+        "grassroots",
+        "homelessness"
+      ],
+      "wordFormation": {
+        "root": "DONATE",
+        "sentence": "Thank you for your kind winter blanket ___.",
+        "answer": "donation"
+      }
+    },
+    {
+      "word": "advocate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To speak up publicly in support of a fair cause or group.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Parents united to ___ for safer bike lanes near schools.",
+      "clozeDistractors": [
+        "charity",
+        "welfare"
+      ]
+    },
+    {
+      "word": "solidarity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Unity and mutual support standing together during hard times.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Neighbors showed heartwarming ___ after the heavy snowstorm.",
+      "clozeDistractors": [
+        "homelessness",
+        "empower"
+      ]
+    },
+    {
+      "word": "minority",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A smaller distinct cultural or social group within a broader society.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Public libraries preserve endangered ___ languages with pride.",
+      "clozeDistractors": [
+        "discrimination",
+        "volunteer"
+      ]
+    },
+    {
+      "word": "empower",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To give people practical tools, voice, and confidence to thrive.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Micro-grants ___ women artisans to grow cooperative studios.",
+      "clozeDistractors": [
+        "affordable",
+        "healthcare"
+      ]
+    },
+    {
+      "word": "civic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Relating to active, caring citizenship within a town or nation.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Joining clean-park weekends builds genuine ___ pride.",
+      "clozeDistractors": [
+        "solidarity",
+        "affordable"
+      ]
+    },
+    {
+      "word": "inequality",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A wide unfair gap in wealth, health, or access to opportunity.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Targeted scholarships help bridge regional educational ___.",
+      "clozeDistractors": [
+        "civic",
+        "empower"
+      ]
+    },
+    {
+      "word": "grassroots",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Organized directly from the bottom up by everyday local citizens.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A ___ tree-planting group cooled five downtown streets.",
+      "clozeDistractors": [
+        "volunteer",
+        "charity"
+      ]
+    }
+  ]
+}

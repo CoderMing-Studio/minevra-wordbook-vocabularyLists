@@ -1,0 +1,265 @@
+{
+  "id": "arts_literary",
+  "title": "Literary Devices & Art Criticism",
+  "subtitle": "Metaphor, irony, allegory, symbolism, and analytical craft",
+  "level": "C1–C2",
+  "illustration": "arts_media",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "metaphor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An imaginative comparison calling one thing directly another without 'like'.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "'Time is a quiet sculptor' is an evocative ___.",
+      "clozeDistractors": [
+        "irony",
+        "allegory"
+      ],
+      "oddOneOut": {
+        "words": [
+          "metaphor",
+          "simile",
+          "irony",
+          "margin"
+        ],
+        "odd": "margin",
+        "reason": "'Margin' is blank page space, not a literary device."
+      }
+    },
+    {
+      "word": "simile",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A vivid comparison linking two different things using 'like' or 'as'.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "'Her laugh rang bright as wind chimes' is a sparkling ___.",
+      "clozeDistractors": [
+        "foreshadow",
+        "motif"
+      ]
+    },
+    {
+      "word": "irony",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sharp contrast between surface expectation and underlying reality.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Dramatic ___ builds tension when readers know a secret the hero misses.",
+      "clozeDistractors": [
+        "motif",
+        "subtext"
+      ],
+      "wordFormation": {
+        "root": "IRONY",
+        "sentence": "It felt deeply ___ that the firehouse alarm failed first.",
+        "answer": "ironic"
+      }
+    },
+    {
+      "word": "allegory",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An extended narrative whose characters symbolize deeper moral or social truths.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Orwell crafted 'Animal Farm' as a razor-sharp political ___.",
+      "clozeDistractors": [
+        "oxymoron",
+        "evocative"
+      ]
+    },
+    {
+      "word": "symbolism",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Using recurring objects, colors, or weather to evoke abstract themes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The author's delicate ___ turned a cracked compass into lost faith.",
+      "clozeDistractors": [
+        "catharsis",
+        "allegory"
+      ]
+    },
+    {
+      "word": "foreshadow",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To plant subtle early clues hinting at dramatic events to come.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The shattered teacup quietly seemed to ___ the impending parting.",
+      "clozeDistractors": [
+        "archetype",
+        "juxtaposition"
+      ]
+    },
+    {
+      "word": "satire",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Witty humor and exaggeration exposing folly or social hypocrisy.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sharp ___ makes readers laugh first and reflect deeply afterward.",
+      "clozeDistractors": [
+        "metaphor",
+        "catharsis"
+      ]
+    },
+    {
+      "word": "allusion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A brief indirect nod to a famous myth, work, or historical moment.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her poem's subtle ___ to Icarus hinted at reckless ambition.",
+      "clozeDistractors": [
+        "allegory",
+        "poignant"
+      ]
+    },
+    {
+      "word": "motif",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A recurring image, phrase, or sound weaving unity through a work.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Locked doors serve as a haunting ___ throughout the gothic tale.",
+      "clozeDistractors": [
+        "satire",
+        "symbolism"
+      ]
+    },
+    {
+      "word": "juxtaposition",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Placing contrasting images close together to heighten emotional resonance.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The sudden ___ of quiet snowfall and sirens pierced the scene.",
+      "clozeDistractors": [
+        "hyperbole",
+        "subtext"
+      ]
+    },
+    {
+      "word": "hyperbole",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Deliberate playful overstatement used purely for comic or dramatic punch.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "'I've told you a million times' is everyday conversational ___.",
+      "clozeDistractors": [
+        "subtext",
+        "tone"
+      ]
+    },
+    {
+      "word": "oxymoron",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A concise phrase pairing two directly opposing words for striking effect.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "'Deafening silence' remains English's most celebrated ___.",
+      "clozeDistractors": [
+        "ambivalence",
+        "metaphor"
+      ]
+    },
+    {
+      "word": "personification",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Giving human feelings or actions to nature, objects, or ideas.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "'The stubborn autumn wind rattled the shutters' uses vivid ___.",
+      "clozeDistractors": [
+        "poignant",
+        "foreshadow"
+      ]
+    },
+    {
+      "word": "subtext",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The unspoken emotional tension simmering beneath polite dialogue.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Masterful playwrights convey heartbreak through quiet ___.",
+      "clozeDistractors": [
+        "irony",
+        "hyperbole"
+      ]
+    },
+    {
+      "word": "catharsis",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A deeply cleansing emotional release experienced through great art.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The tragedy's tender final act brought viewers genuine ___.",
+      "clozeDistractors": [
+        "foreshadow",
+        "ambivalence"
+      ]
+    },
+    {
+      "word": "tone",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The author's unmistakable emotional attitude radiating from word choice.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A wry, affectionate ___ makes the travel essays endlessly readable.",
+      "clozeDistractors": [
+        "motif",
+        "simile"
+      ]
+    },
+    {
+      "word": "ambivalence",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Holding mixed, simultaneous conflicting emotions toward someone or something.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The protagonist felt honest ___ about leaving her quiet hometown.",
+      "clozeDistractors": [
+        "oxymoron",
+        "satire"
+      ]
+    },
+    {
+      "word": "archetype",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A universal timeless character pattern found across world mythology.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The reluctant mentor is a beloved storytelling ___.",
+      "clozeDistractors": [
+        "catharsis",
+        "oxymoron"
+      ]
+    },
+    {
+      "word": "evocative",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Powerfully awakening vivid sensory memories, moods, or images.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her ___ prose lets you practically smell wet cobblestones after rain.",
+      "clozeDistractors": [
+        "archetype",
+        "ambivalence"
+      ]
+    },
+    {
+      "word": "poignant",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Deeply touching in a quiet, tender, bittersweet way.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The elderly composer's final unfinished lullaby felt profoundly ___.",
+      "clozeDistractors": [
+        "simile",
+        "irony"
+      ]
+    }
+  ]
+}

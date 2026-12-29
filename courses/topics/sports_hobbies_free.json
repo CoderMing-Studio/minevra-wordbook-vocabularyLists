@@ -1,0 +1,261 @@
+{
+  "id": "sports_hobbies_free",
+  "title": "Hobbies & Free Time",
+  "subtitle": "Relaxing pastimes, crafts, collections, and weekend fun",
+  "level": "A1–A2",
+  "illustration": "sports_hobbies",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "painting",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Creating colorful pictures on paper or canvas with brushes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sunday afternoon watercolor ___ helps her unwind completely.",
+      "clozeDistractors": [
+        "photography",
+        "gardening"
+      ]
+    },
+    {
+      "word": "drawing",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sketching shapes, portraits, or scenes with pencils or pens.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He keeps a small ___ pad in his coat pocket everywhere.",
+      "clozeDistractors": [
+        "pottery",
+        "baking"
+      ]
+    },
+    {
+      "word": "photography",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The creative hobby of capturing moments with a camera.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Street ___ taught her to notice golden evening light.",
+      "clozeDistractors": [
+        "baking",
+        "singing"
+      ]
+    },
+    {
+      "word": "gardening",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Growing herbs, flowers, and vegetables in a yard or balcony.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Balcony ___ fills their tiny flat with fresh basil.",
+      "clozeDistractors": [
+        "fishing",
+        "calligraphy"
+      ]
+    },
+    {
+      "word": "knitting",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Looping warm yarn with needles to make scarves or sweaters.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Grandma loves ___ colorful striped mittens every winter.",
+      "clozeDistractors": [
+        "gaming",
+        "gardening"
+      ]
+    },
+    {
+      "word": "pottery",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Shaping and firing soft clay into bowls, mugs, and vases.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She signed up for a Thursday evening wheel-throwing ___ class.",
+      "clozeDistractors": [
+        "woodworking",
+        "collecting"
+      ]
+    },
+    {
+      "word": "chess",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A classic strategic board game played on sixty-four squares.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Two retirees played a quiet match of ___ in the park.",
+      "clozeDistractors": [
+        "painting",
+        "gaming"
+      ],
+      "collocations": {
+        "prompt": "Which verb pairs with 'chess'?",
+        "correct": [
+          "play",
+          "study"
+        ],
+        "wrong": [
+          "bake",
+          "swim"
+        ]
+      }
+    },
+    {
+      "word": "puzzle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A playful brainteaser or interlocking jigsaw picture.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The whole family gathered to finish a thousand-piece ___.",
+      "clozeDistractors": [
+        "gardening",
+        "leisure"
+      ]
+    },
+    {
+      "word": "baking",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Making warm bread, cookies, or pastries in an oven for fun.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cinnamon bread ___ filled the entire house with sweet aromas.",
+      "clozeDistractors": [
+        "chess",
+        "knitting"
+      ]
+    },
+    {
+      "word": "collecting",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Gathering rare items like stamps, coins, or vintage postcards.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He has loved ___ old railway maps since childhood.",
+      "clozeDistractors": [
+        "origami",
+        "singing"
+      ]
+    },
+    {
+      "word": "origami",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The traditional Japanese craft of folding paper into sculptures.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She folded twenty bright paper cranes practicing ___.",
+      "clozeDistractors": [
+        "singing",
+        "journaling"
+      ]
+    },
+    {
+      "word": "fishing",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Relaxing by water with a rod and line to catch fish.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Early morning lake ___ is mostly about peaceful silence.",
+      "clozeDistractors": [
+        "birdwatching",
+        "painting"
+      ]
+    },
+    {
+      "word": "dancing",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Moving rhythmically to music for joy, art, or fitness.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Salsa ___ classes are a lively way to meet new friends.",
+      "clozeDistractors": [
+        "leisure",
+        "pottery"
+      ]
+    },
+    {
+      "word": "singing",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Making melodies with your voice alone or in a choir.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Community choir ___ lifts everyone's spirits on rainy nights.",
+      "clozeDistractors": [
+        "photography",
+        "origami"
+      ]
+    },
+    {
+      "word": "gaming",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Playing interactive video or tabletop games with friends.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Friday board ___ nights are our favorite house tradition.",
+      "clozeDistractors": [
+        "pottery",
+        "birdwatching"
+      ]
+    },
+    {
+      "word": "journaling",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Writing daily thoughts, sketches, or reflections in a notebook.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ten minutes of evening ___ clears a busy mind.",
+      "clozeDistractors": [
+        "baking",
+        "drawing"
+      ]
+    },
+    {
+      "word": "birdwatching",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Quietly observing and identifying wild birds with binoculars.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Spring wetlands are paradise for patient ___ enthusiasts.",
+      "clozeDistractors": [
+        "fishing",
+        "chess"
+      ]
+    },
+    {
+      "word": "woodworking",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Carving and joining timber to build handmade boxes or furniture.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "His weekend ___ bench smells faintly of cedar shavings.",
+      "clozeDistractors": [
+        "gaming",
+        "fishing"
+      ]
+    },
+    {
+      "word": "calligraphy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The graceful art of expressive decorative handwriting.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She addressed every wedding envelope in ink ___.",
+      "clozeDistractors": [
+        "woodworking",
+        "birdwatching"
+      ]
+    },
+    {
+      "word": "leisure",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Unstructured free time enjoyed away from work or chores.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Reading novels by the sea is pure ___.",
+      "clozeDistractors": [
+        "drawing",
+        "photography"
+      ]
+    }
+  ]
+}

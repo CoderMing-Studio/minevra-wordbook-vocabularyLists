@@ -1,0 +1,260 @@
+{
+  "id": "society_history",
+  "title": "History & Civilization",
+  "subtitle": "Empires, archaeology, revolutions, artifacts, and historical eras",
+  "level": "B1–C1",
+  "illustration": "society_law",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "civilization",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An advanced human society with cities, writing, laws, and art.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ancient Mesopotamia birthed humanity's earliest urban ___.",
+      "clozeDistractors": [
+        "archaeology",
+        "artifact"
+      ]
+    },
+    {
+      "word": "empire",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A vast realm uniting diverse provinces under one central ruler.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Stone highways knit together every corner of the Roman ___.",
+      "clozeDistractors": [
+        "dynasty",
+        "colony"
+      ]
+    },
+    {
+      "word": "archaeology",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Uncovering past human life by excavating ancient tools and ruins.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Careful ___ at Göbekli Tepe rewrote prehistory completely.",
+      "clozeDistractors": [
+        "colony",
+        "industrial"
+      ],
+      "wordFormation": {
+        "root": "ARCHAEOLOGY",
+        "sentence": "An ___ gently brushed dust from a painted amphora.",
+        "answer": "archaeologist"
+      }
+    },
+    {
+      "word": "artifact",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A human-made historical object preserved from an earlier age.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every tiny bronze ___ was cataloged before museum display.",
+      "clozeDistractors": [
+        "excavate",
+        "century"
+      ]
+    },
+    {
+      "word": "monument",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A grand enduring structure honoring history, memory, or architecture.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Golden sunrise illuminated the ancient marble ___.",
+      "clozeDistractors": [
+        "archive",
+        "artifact"
+      ]
+    },
+    {
+      "word": "dynasty",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A long succession of rulers belonging to the same royal family.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Porcelain artistry reached dazzling heights under that ___.",
+      "clozeDistractors": [
+        "legacy",
+        "chronicle"
+      ]
+    },
+    {
+      "word": "revolution",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sweeping rapid transformation in politics, science, or industry.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The printing press sparked an unstoppable literacy ___.",
+      "clozeDistractors": [
+        "civilization",
+        "archive"
+      ]
+    },
+    {
+      "word": "renaissance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A vibrant cultural rebirth reviving art, science, and curiosity.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Florentine workshops flourished throughout the Italian ___.",
+      "clozeDistractors": [
+        "artifact",
+        "antiquity"
+      ]
+    },
+    {
+      "word": "colony",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A distant territory settled or controlled by another nation.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ancient Greek sailors founded a bustling trading ___ along the coast.",
+      "clozeDistractors": [
+        "revolution",
+        "monument"
+      ]
+    },
+    {
+      "word": "chronicle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A detailed written record of historical events arranged in order.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Medieval travelers left lively ___s of Silk Road bazaars.",
+      "clozeDistractors": [
+        "era",
+        "industrial"
+      ]
+    },
+    {
+      "word": "era",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A distinct major period of history defined by notable changes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The bronze ___ transformed agriculture and toolmaking alike.",
+      "clozeDistractors": [
+        "industrial",
+        "decipher"
+      ]
+    },
+    {
+      "word": "excavate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To carefully unearth buried ruins and ancient layers of soil.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Teams spent five summers working to ___ the sunken harbor.",
+      "clozeDistractors": [
+        "nomad",
+        "civilization"
+      ],
+      "wordFormation": {
+        "root": "EXCAVATE",
+        "sentence": "Careful ___ revealed mosaics beneath the vineyard.",
+        "answer": "excavation"
+      }
+    },
+    {
+      "word": "medieval",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Belonging to the European Middle Ages between Rome and the Renaissance.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cobblestone alleys still wind inside the ___ stone walls.",
+      "clozeDistractors": [
+        "antiquity",
+        "dynasty"
+      ]
+    },
+    {
+      "word": "industrial",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Marked by mechanized factories, steam power, and urban growth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ transition shifted millions from villages into rail towns.",
+      "clozeDistractors": [
+        "archaeology",
+        "era"
+      ]
+    },
+    {
+      "word": "archive",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A climate-controlled collection safeguarding rare documents and letters.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Historians located original ship logs inside the harbor ___.",
+      "clozeDistractors": [
+        "dynasty",
+        "nomad"
+      ]
+    },
+    {
+      "word": "decipher",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To crack the meaning of an ancient forgotten script or code.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The Rosetta Stone enabled scholars to ___ Egyptian hieroglyphs.",
+      "clozeDistractors": [
+        "colony",
+        "empire"
+      ]
+    },
+    {
+      "word": "nomad",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A member of a people moving seasonally across pastures without fixed towns.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Central Asian ___s engineered portable felt yurts built for wind.",
+      "clozeDistractors": [
+        "excavate",
+        "revolution"
+      ]
+    },
+    {
+      "word": "legacy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Enduring cultural, scientific, or moral gifts handed down by the past.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Their public gardens remain a joyful green ___ for the city.",
+      "clozeDistractors": [
+        "archive",
+        "excavate"
+      ]
+    },
+    {
+      "word": "century",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A continuous historical span of one hundred years.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Astronomy leaped forward unimaginably over the past ___.",
+      "clozeDistractors": [
+        "legacy",
+        "nomad"
+      ]
+    },
+    {
+      "word": "antiquity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The distant classical ancient past before the Middle Ages.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Marble theaters from classical ___ still host summer concerts.",
+      "clozeDistractors": [
+        "empire",
+        "archaeology"
+      ]
+    }
+  ]
+}

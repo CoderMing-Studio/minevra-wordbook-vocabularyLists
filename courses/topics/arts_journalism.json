@@ -1,0 +1,271 @@
+{
+  "id": "arts_journalism",
+  "title": "News, Journalism & Media Literacy",
+  "subtitle": "Reporting, sources, fact-checking, editorial ethics, and press",
+  "level": "B2–C1",
+  "illustration": "arts_media",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "headline",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The bold top title summarizing a news article at a glance.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Read past a dramatic ___ before sharing an article with friends.",
+      "clozeDistractors": [
+        "editorial",
+        "source"
+      ]
+    },
+    {
+      "word": "correspondent",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A reporter stationed in a region or beat filing firsthand dispatches.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Their science ___ reported live from the Antarctic research camp.",
+      "clozeDistractors": [
+        "misinformation",
+        "bias"
+      ]
+    },
+    {
+      "word": "editorial",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An opinion column clearly expressing a publication's viewpoint.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Quality newspapers strictly separate news reporting from ___ pages.",
+      "clozeDistractors": [
+        "bias",
+        "broadcast"
+      ]
+    },
+    {
+      "word": "source",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person, official record, or witness providing verifiable facts.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Responsible reporters confirm claims with at least two independent ___s.",
+      "clozeDistractors": [
+        "scoop",
+        "eyewitness"
+      ],
+      "collocations": {
+        "prompt": "Which adjectives pair with 'source'?",
+        "correct": [
+          "reliable",
+          "anonymous"
+        ],
+        "wrong": [
+          "crunchy",
+          "striped"
+        ]
+      }
+    },
+    {
+      "word": "fact-check",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To verify quoted statistics and claims carefully against primary records.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Editors rigorously ___ every number prior to press time.",
+      "clozeDistractors": [
+        "columnist",
+        "source"
+      ]
+    },
+    {
+      "word": "misinformation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Inaccurate or false claims shared widely without rigorous verification.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Media literacy classes teach students how to spot ___ calmly.",
+      "clozeDistractors": [
+        "credibility",
+        "investigative"
+      ]
+    },
+    {
+      "word": "clickbait",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sensational exaggerated headlines designed purely to bait clicks.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Skip obvious ___ and look for transparent primary reporting.",
+      "clozeDistractors": [
+        "headline",
+        "columnist"
+      ]
+    },
+    {
+      "word": "objective",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Fair, balanced, and guided by facts rather than personal prejudice.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Striving for ___ coverage requires hearing multiple perspectives.",
+      "clozeDistractors": [
+        "source",
+        "byline"
+      ],
+      "wordFormation": {
+        "root": "OBJECTIVE",
+        "sentence": "Clear sourcing strengthens journalistic ___.",
+        "answer": "objectivity"
+      }
+    },
+    {
+      "word": "bias",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Slanted framing favoring one perspective unfairly over others.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Comparing two international outlets reveals subtle editorial ___.",
+      "clozeDistractors": [
+        "clickbait",
+        "fact-check"
+      ]
+    },
+    {
+      "word": "investigative",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Deep, patient reporting uncovering hidden wrongdoing or public truths.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An ___ series exposed illegal river dumping after six months of study.",
+      "clozeDistractors": [
+        "press release",
+        "broadcast"
+      ]
+    },
+    {
+      "word": "press release",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An official statement issued by an organization to announce news.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Journalists dig deeper rather than simply reprinting a company's ___.",
+      "clozeDistractors": [
+        "broadcast",
+        "propaganda"
+      ]
+    },
+    {
+      "word": "scoop",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An important original news story broken exclusively before rivals.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Patience at city council hearings earned the young reporter a major ___.",
+      "clozeDistractors": [
+        "censorship",
+        "headline"
+      ]
+    },
+    {
+      "word": "retraction",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A formal published correction withdrawing an earlier factual error.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Trustworthy outlets issue prompt transparent ___s whenever mistakes occur.",
+      "clozeDistractors": [
+        "byline",
+        "misinformation"
+      ]
+    },
+    {
+      "word": "broadcast",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To transmit live news or audio widely via radio, TV, or stream.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Public radio continued to ___ storm shelter updates throughout the night.",
+      "clozeDistractors": [
+        "editorial",
+        "press release"
+      ]
+    },
+    {
+      "word": "columnist",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A regular writer contributing recurring analytical essays.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The urban-design ___ writes charming Sunday essays on walkable streets.",
+      "clozeDistractors": [
+        "misinformation",
+        "censorship"
+      ]
+    },
+    {
+      "word": "propaganda",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Deliberately one-sided messaging crafted to manipulate public belief.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Studying history helps citizens recognize classic wartime ___.",
+      "clozeDistractors": [
+        "bias",
+        "correspondent"
+      ]
+    },
+    {
+      "word": "censorship",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Official suppression or blocking of books, reporting, or speech.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Independent archives preserve vital journalism against sudden ___.",
+      "clozeDistractors": [
+        "scoop",
+        "clickbait"
+      ]
+    },
+    {
+      "word": "credibility",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Earned public trust built through accuracy, fairness, and honesty.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A single fabricated quote can shatter a magazine's ___.",
+      "clozeDistractors": [
+        "columnist",
+        "scoop"
+      ],
+      "wordFormation": {
+        "root": "CREDIBLE",
+        "sentence": "Decades of careful reporting built unmatched ___.",
+        "answer": "credibility"
+      }
+    },
+    {
+      "word": "eyewitness",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Someone who directly saw an event happen with their own eyes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Three ___es confirmed the exact minute the lighthouse lamp flickered.",
+      "clozeDistractors": [
+        "credibility",
+        "censorship"
+      ]
+    },
+    {
+      "word": "byline",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The printed line crediting the journalist who authored an article.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Seeing her first front-page ___ felt like a dream come true.",
+      "clozeDistractors": [
+        "correspondent",
+        "editorial"
+      ]
+    }
+  ]
+}

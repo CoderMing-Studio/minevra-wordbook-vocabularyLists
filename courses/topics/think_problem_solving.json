@@ -1,0 +1,276 @@
+{
+  "id": "think_problem_solving",
+  "title": "Cause, Effect & Problem Solving",
+  "subtitle": "Root causes, solutions, trade-offs, troubleshooting, and outcomes",
+  "level": "B1–B2",
+  "illustration": "thinking_philosophy",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "cause",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The underlying factor that directly produces an event or problem.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Moisture inside the cable proved to be the root ___ of the static.",
+      "clozeDistractors": [
+        "solution",
+        "obstacle"
+      ]
+    },
+    {
+      "word": "consequence",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A direct result or ripple effect following a choice or action.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Skipping sleep carries the immediate ___ of foggy focus.",
+      "clozeDistractors": [
+        "alternative",
+        "outcome"
+      ],
+      "collocations": {
+        "prompt": "Which adjectives pair with 'consequence'?",
+        "correct": [
+          "unintended",
+          "serious"
+        ],
+        "wrong": [
+          "crispy",
+          "striped"
+        ]
+      }
+    },
+    {
+      "word": "solution",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A practical answer or fix resolving a tricky difficulty.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Preloading audio turned out to be the cleanest ___.",
+      "clozeDistractors": [
+        "outcome",
+        "prioritize"
+      ]
+    },
+    {
+      "word": "obstacle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A stubborn barrier standing in the way of smooth progress.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every tricky ___ became an invitation to design smarter.",
+      "clozeDistractors": [
+        "workaround",
+        "feasible"
+      ]
+    },
+    {
+      "word": "troubleshoot",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To systematically isolate and solve a technical or practical snag.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Step-by-step checklists help engineers ___ faults rapidly.",
+      "clozeDistractors": [
+        "prevent",
+        "obstacle"
+      ]
+    },
+    {
+      "word": "alternative",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Another viable option available when your first plan won't work.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Taking the coastal ferry is a scenic ___ to highway traffic.",
+      "clozeDistractors": [
+        "evaluate",
+        "factor"
+      ]
+    },
+    {
+      "word": "trade-off",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A balanced compromise where gaining one benefit costs another.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every battery design balances weight against capacity as a ___.",
+      "clozeDistractors": [
+        "cause",
+        "prevent"
+      ]
+    },
+    {
+      "word": "trigger",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To set off a chain reaction or sudden response.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Pollen spikes in April often ___ seasonal sneezes.",
+      "clozeDistractors": [
+        "obstacle",
+        "overcome"
+      ]
+    },
+    {
+      "word": "outcome",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The final measurable result of a process or decision.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Focusing on steady habits guarantees a far better ___.",
+      "clozeDistractors": [
+        "trade-off",
+        "troubleshoot"
+      ]
+    },
+    {
+      "word": "factor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "One contributing element influencing a larger situation.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sunlight angle is a huge ___ when photographing portraits.",
+      "clozeDistractors": [
+        "resolve",
+        "prioritize"
+      ]
+    },
+    {
+      "word": "resolve",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To settle a disagreement or fix a problem completely.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "One frank ten-minute chat managed to ___ the whole misunderstanding.",
+      "clozeDistractors": [
+        "prioritize",
+        "impact"
+      ],
+      "wordFormation": {
+        "root": "RESOLVE",
+        "sentence": "We celebrated the peaceful ___ of the bug.",
+        "answer": "resolution"
+      }
+    },
+    {
+      "word": "workaround",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A clever temporary fix bypassing a flaw until the true cure arrives.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Exporting to PDF served as a handy ___ while the printer updated.",
+      "clozeDistractors": [
+        "implement",
+        "cause"
+      ]
+    },
+    {
+      "word": "bottleneck",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A narrow choke point slowing down an entire workflow.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Manual approval was the single ___ delaying weekly shipments.",
+      "clozeDistractors": [
+        "overcome",
+        "alternative"
+      ]
+    },
+    {
+      "word": "prioritize",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To rank tasks thoughtfully so the most vital work happens first.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Learn to ___ high-impact work before answering minor pings.",
+      "clozeDistractors": [
+        "solution",
+        "resolve"
+      ]
+    },
+    {
+      "word": "prevent",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To take smart early measures stopping trouble before it begins.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Washing hands warmly helps ___ winter colds.",
+      "clozeDistractors": [
+        "alternative",
+        "implement"
+      ]
+    },
+    {
+      "word": "impact",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A noticeable strong effect made on people or systems.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Planting courtyard trees had an immediate cooling ___.",
+      "clozeDistractors": [
+        "outcome",
+        "consequence"
+      ]
+    },
+    {
+      "word": "implement",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To put a thoughtfully designed plan into real working action.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "It took just two sprints to ___ the new spaced-repetition engine.",
+      "clozeDistractors": [
+        "workaround",
+        "trade-off"
+      ],
+      "wordFormation": {
+        "root": "IMPLEMENT",
+        "sentence": "Clean ___ matched the design blueprint pixel for pixel.",
+        "answer": "implementation"
+      }
+    },
+    {
+      "word": "evaluate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To judge results objectively against clear criteria.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "After one month, let's ___ whether the new routine saves time.",
+      "clozeDistractors": [
+        "prevent",
+        "workaround"
+      ],
+      "wordFormation": {
+        "root": "EVALUATE",
+        "sentence": "Honest ___ guides every next improvement.",
+        "answer": "evaluation"
+      }
+    },
+    {
+      "word": "feasible",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Practically achievable with available time, tools, and budget.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Solar micro-grids are completely ___ for remote mountain cabins.",
+      "clozeDistractors": [
+        "evaluate",
+        "implement"
+      ]
+    },
+    {
+      "word": "overcome",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To push past a daunting challenge through grit and creativity.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Consistent daily practice helped her ___ stage fright.",
+      "clozeDistractors": [
+        "consequence",
+        "solution"
+      ]
+    }
+  ]
+}

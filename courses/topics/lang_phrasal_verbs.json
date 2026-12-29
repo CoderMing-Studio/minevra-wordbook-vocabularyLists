@@ -1,0 +1,250 @@
+{
+  "id": "lang_phrasal_verbs",
+  "title": "Phrasal Verbs",
+  "subtitle": "High-frequency everyday verb + particle combinations used by native speakers",
+  "level": "A2–C2",
+  "illustration": "phrases_expressions",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "figure out",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To solve a puzzle or finally understand how something works.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Give me five minutes and I'll ___ why the lamp flickers.",
+      "clozeDistractors": [
+        "carry on",
+        "look forward to"
+      ]
+    },
+    {
+      "word": "give up",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To stop trying and quit a difficult effort or habit.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Never ___ right before a tough grammar rule finally clicks!",
+      "clozeDistractors": [
+        "put off",
+        "turn down"
+      ]
+    },
+    {
+      "word": "carry on",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To keep going steadily despite a brief interruption.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "After a quick tea break, the musicians decided to ___ rehearsing.",
+      "clozeDistractors": [
+        "turn down",
+        "look into"
+      ]
+    },
+    {
+      "word": "look forward to",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To feel excited and happy anticipating a future event.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "I really ___ visiting Istanbul's bookshops next autumn.",
+      "clozeDistractors": [
+        "break down",
+        "get over"
+      ]
+    },
+    {
+      "word": "run out of",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To finish your entire supply of something with none left.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We're about to ___ coffee beans—let's grab a bag downtown.",
+      "clozeDistractors": [
+        "take off",
+        "look forward to"
+      ]
+    },
+    {
+      "word": "put off",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To delay or postpone an unpleasant task until later.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Don't ___ studying until the night before your finals.",
+      "clozeDistractors": [
+        "hang out",
+        "set up"
+      ]
+    },
+    {
+      "word": "come across",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To discover something interesting completely by happy chance.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "While tidying the attic, she managed to ___ grandpa's old compass.",
+      "clozeDistractors": [
+        "figure out",
+        "take off"
+      ]
+    },
+    {
+      "word": "bring up",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To raise a topic in conversation—or to raise a child.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Let's ___ the sound-effect improvement during Friday's review.",
+      "clozeDistractors": [
+        "look forward to",
+        "keep up with"
+      ]
+    },
+    {
+      "word": "turn down",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To politely decline an offer, or to lower volume/heat.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He had to ___ the extra freelance job to finish his thesis.",
+      "clozeDistractors": [
+        "come across",
+        "run out of"
+      ]
+    },
+    {
+      "word": "set up",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To arrange, install, or launch a system, tent, or business.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "It took ten minutes to ___ our campsite before twilight.",
+      "clozeDistractors": [
+        "get along",
+        "look into"
+      ]
+    },
+    {
+      "word": "get along",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To enjoy a friendly harmonious relationship with someone.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Despite opposite hobbies, both roommates ___ wonderfully.",
+      "clozeDistractors": [
+        "look into",
+        "work out"
+      ]
+    },
+    {
+      "word": "break down",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To stop working mechanically—or to split a big task into tiny steps.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Let's ___ the massive vocabulary project into five clean phases.",
+      "clozeDistractors": [
+        "point out",
+        "figure out"
+      ]
+    },
+    {
+      "word": "catch up",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To reconnect warmly with a friend or reach the same progress level.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Let's meet for coffee Saturday to ___ on all your travel stories!",
+      "clozeDistractors": [
+        "keep up with",
+        "put off"
+      ]
+    },
+    {
+      "word": "look into",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To investigate or research a question or bug carefully.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The engineer promised to ___ the subtle animation lag right away.",
+      "clozeDistractors": [
+        "carry on",
+        "get along"
+      ]
+    },
+    {
+      "word": "take off",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To leave the ground in flight—or suddenly succeed rapidly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Their cozy neighborhood bakery really began to ___ last spring.",
+      "clozeDistractors": [
+        "put off",
+        "point out"
+      ]
+    },
+    {
+      "word": "work out",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To exercise physically—or to turn out happily in the end.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Don't worry; with honest teamwork, everything will ___ smoothly.",
+      "clozeDistractors": [
+        "turn down",
+        "give up"
+      ]
+    },
+    {
+      "word": "point out",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To draw someone's attention helpfully to an important detail.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Thank you for taking time to ___ that tiny spelling slip.",
+      "clozeDistractors": [
+        "break down",
+        "come across"
+      ]
+    },
+    {
+      "word": "hang out",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To relax and spend unhurried casual time with friends.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Teens love to ___ by the sunny waterfront steps after class.",
+      "clozeDistractors": [
+        "take off",
+        "break down"
+      ]
+    },
+    {
+      "word": "get over",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To recover emotionally or physically from a setback or cold.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Hot ginger soup helped her ___ the winter flu swiftly.",
+      "clozeDistractors": [
+        "hang out",
+        "point out"
+      ]
+    },
+    {
+      "word": "keep up with",
+      "partOfSpeech": "phrasal verb",
+      "simpleDefinition": "To stay level with rapid progress, pace, or current news.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Reading ten minutes daily helps you ___ modern science effortlessly.",
+      "clozeDistractors": [
+        "give up",
+        "carry on"
+      ]
+    }
+  ]
+}

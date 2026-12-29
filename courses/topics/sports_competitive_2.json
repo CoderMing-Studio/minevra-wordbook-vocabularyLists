@@ -1,0 +1,260 @@
+{
+  "id": "sports_competitive_2",
+  "title": "Competitive Sports & Training 2",
+  "subtitle": "Tournaments, coaching, stamina, tactics, and fair play",
+  "level": "B1–B2",
+  "illustration": "sports_hobbies",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "athlete",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A trained competitor excelling in physical sports.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every Olympic ___ balances intense drills with deep recovery.",
+      "clozeDistractors": [
+        "referee",
+        "tournament"
+      ],
+      "wordFormation": {
+        "root": "ATHLETE",
+        "sentence": "Her remarkable ___ shone on the track.",
+        "answer": "athleticism"
+      }
+    },
+    {
+      "word": "coach",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An experienced mentor guiding tactics, skill, and mindset.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ redesigned the defense during halftime.",
+      "clozeDistractors": [
+        "warm-up",
+        "champion"
+      ]
+    },
+    {
+      "word": "referee",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An impartial match official enforcing the rules of play.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ consulted video replay before awarding a penalty.",
+      "clozeDistractors": [
+        "champion",
+        "scoreboard"
+      ]
+    },
+    {
+      "word": "tournament",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A multi-round championship series crowning an overall winner.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sixteen regional clubs qualified for the spring ___.",
+      "clozeDistractors": [
+        "tactic",
+        "halftime"
+      ]
+    },
+    {
+      "word": "stamina",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sustained physical endurance during long demanding exertion.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Distance swimming builds extraordinary lung ___.",
+      "clozeDistractors": [
+        "qualifier",
+        "tournament"
+      ]
+    },
+    {
+      "word": "warm-up",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Gentle stretching and light drills preparing muscles before play.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Never skip a ten-minute ___ before sprinting hard.",
+      "clozeDistractors": [
+        "rebound",
+        "underdog"
+      ]
+    },
+    {
+      "word": "penalty",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A rule-enforced punishment or free shot after a foul.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The goalkeeper guessed right and blocked the decisive ___.",
+      "clozeDistractors": [
+        "athlete",
+        "qualifier"
+      ]
+    },
+    {
+      "word": "foul",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An illegal physical contact or rule violation during a match.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Careful footwork helps defenders block shots without a ___.",
+      "clozeDistractors": [
+        "tournament",
+        "podium"
+      ]
+    },
+    {
+      "word": "champion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The undefeated winner holding the top title of a competition.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The defending ___ shook her challenger's hand warmly.",
+      "clozeDistractors": [
+        "penalty",
+        "stamina"
+      ]
+    },
+    {
+      "word": "underdog",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A competitor expected to lose who may deliver a surprise upset.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Fans always love cheering for a fearless ___.",
+      "clozeDistractors": [
+        "rival",
+        "scoreboard"
+      ]
+    },
+    {
+      "word": "rival",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A fierce longtime opponent competing for the same honors.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Respect between top ___s raises the entire sport's level.",
+      "clozeDistractors": [
+        "scoreboard",
+        "sportsmanship"
+      ],
+      "wordFormation": {
+        "root": "RIVAL",
+        "sentence": "Their friendly city ___ dates back eighty years.",
+        "answer": "rivalry"
+      }
+    },
+    {
+      "word": "tactic",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A deliberate game plan tailored to outsmart a specific opponent.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Pressing high up the pitch was a bold second-half ___.",
+      "clozeDistractors": [
+        "sprint",
+        "athlete"
+      ]
+    },
+    {
+      "word": "substitute",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A reserve player entering the game to replace a tired teammate.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A fresh ___ scored the winning header two minutes after entering.",
+      "clozeDistractors": [
+        "podium",
+        "warm-up"
+      ]
+    },
+    {
+      "word": "scoreboard",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A bright stadium display tracking points, fouls, and remaining time.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The glowing ___ showed just four seconds left in overtime.",
+      "clozeDistractors": [
+        "referee",
+        "rival"
+      ]
+    },
+    {
+      "word": "qualifier",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An earlier match deciding which teams advance to the main event.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Winning Saturday's ___ secured their ticket to the finals.",
+      "clozeDistractors": [
+        "warm-up",
+        "sprint"
+      ]
+    },
+    {
+      "word": "sportsmanship",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Honest, gracious, respectful conduct toward teammates and opponents.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Helping an injured opponent off the court shows true ___.",
+      "clozeDistractors": [
+        "champion",
+        "coach"
+      ]
+    },
+    {
+      "word": "sprint",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To run at full explosive speed over a short distance.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She saved energy to ___ past everyone on the final bend.",
+      "clozeDistractors": [
+        "tactic",
+        "penalty"
+      ]
+    },
+    {
+      "word": "rebound",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Grabbing a missed shot bouncing off the basketball backboard.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Controlling every defensive ___ sealed their victory.",
+      "clozeDistractors": [
+        "qualifier",
+        "tactic"
+      ]
+    },
+    {
+      "word": "halftime",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The scheduled rest interval separating the two halves of a match.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Players hydrated and reviewed video clips during ___.",
+      "clozeDistractors": [
+        "rebound",
+        "sprint"
+      ]
+    },
+    {
+      "word": "podium",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The tiered winners' stand honoring gold, silver, and bronze medalists.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Tears of pride fell as she stepped onto the top ___.",
+      "clozeDistractors": [
+        "coach",
+        "referee"
+      ]
+    }
+  ]
+}

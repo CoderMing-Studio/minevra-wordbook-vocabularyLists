@@ -1,0 +1,260 @@
+{
+  "id": "lang_linking_words",
+  "title": "Linking Words",
+  "subtitle": "Sophisticated discourse markers connecting ideas seamlessly in essays and speech",
+  "level": "B1–C2",
+  "illustration": "grammar_connectors",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "however",
+      "partOfSpeech": "adverb",
+      "simpleDefinition": "Introduces a crisp contrast or unexpected qualification.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The trail looked steep; ___, the ridge view repaid every step.",
+      "clozeDistractors": [
+        "furthermore",
+        "nevertheless"
+      ]
+    },
+    {
+      "word": "moreover",
+      "partOfSpeech": "adverb",
+      "simpleDefinition": "Adds a further strong supporting point building on the previous one.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cycling saves money; ___, it boosts morning mood dramatically.",
+      "clozeDistractors": [
+        "consequently",
+        "meanwhile"
+      ],
+      "oddOneOut": {
+        "words": [
+          "moreover",
+          "furthermore",
+          "additionally",
+          "however"
+        ],
+        "odd": "however",
+        "reason": "'However' signals contrast, while the other three add supporting points."
+      }
+    },
+    {
+      "word": "furthermore",
+      "partOfSpeech": "adverb",
+      "simpleDefinition": "Adds another formal weighty point strengthening an argument.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The library is free; ___, it offers quiet study rooms all weekend.",
+      "clozeDistractors": [
+        "meanwhile",
+        "provided that"
+      ]
+    },
+    {
+      "word": "nevertheless",
+      "partOfSpeech": "adverb",
+      "simpleDefinition": "Signals strong resilience: in spite of that earlier obstacle.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The first prototype failed; ___, the engineers kept refining calmly.",
+      "clozeDistractors": [
+        "conversely",
+        "in brief"
+      ]
+    },
+    {
+      "word": "therefore",
+      "partOfSpeech": "adverb",
+      "simpleDefinition": "Introduces a logical inevitable conclusion following from prior facts.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every sensor agreed; ___, the crew cleared launch immediately.",
+      "clozeDistractors": [
+        "in contrast",
+        "nevertheless"
+      ]
+    },
+    {
+      "word": "consequently",
+      "partOfSpeech": "adverb",
+      "simpleDefinition": "Shows a direct cause-and-effect outcome resulting from an event.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Frost arrived early; ___, the cherry harvest was smaller.",
+      "clozeDistractors": [
+        "on the other hand",
+        "otherwise"
+      ]
+    },
+    {
+      "word": "whereas",
+      "partOfSpeech": "conjunction",
+      "simpleDefinition": "Highlights a neat direct contrast between two parallel facts.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Coffee energizes mornings, ___ chamomile calms late evenings.",
+      "clozeDistractors": [
+        "however",
+        "in contrast"
+      ]
+    },
+    {
+      "word": "nonetheless",
+      "partOfSpeech": "adverb",
+      "simpleDefinition": "Even so—acknowledging a counterpoint while holding your main view.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The flight was long; ___, seeing Kyoto in blossom was priceless.",
+      "clozeDistractors": [
+        "nevertheless",
+        "ultimately"
+      ]
+    },
+    {
+      "word": "meanwhile",
+      "partOfSpeech": "adverb",
+      "simpleDefinition": "At the exact same moment while another event unfolds elsewhere.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He chopped fresh herbs; ___, the soup simmered gently.",
+      "clozeDistractors": [
+        "whereas",
+        "therefore"
+      ]
+    },
+    {
+      "word": "otherwise",
+      "partOfSpeech": "adverb",
+      "simpleDefinition": "Shows what will happen if a condition is NOT met.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Back up your project tonight; ___, a sudden crash could erase hours.",
+      "clozeDistractors": [
+        "likewise",
+        "provided that"
+      ]
+    },
+    {
+      "word": "likewise",
+      "partOfSpeech": "adverb",
+      "simpleDefinition": "In the very same parallel way; similarly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Warm water dissolves salt faster; ___, stirring speeds up sugar.",
+      "clozeDistractors": [
+        "provided that",
+        "as a result"
+      ]
+    },
+    {
+      "word": "conversely",
+      "partOfSpeech": "adverb",
+      "simpleDefinition": "Introduces the exact opposite flip side of a previous claim.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Warm air rises swiftly; ___, chilly dense air sinks into valleys.",
+      "clozeDistractors": [
+        "in addition",
+        "however"
+      ]
+    },
+    {
+      "word": "namely",
+      "partOfSpeech": "adverb",
+      "simpleDefinition": "Used right before naming the exact specific items just mentioned.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Two planets have no moons, ___ Mercury and Venus.",
+      "clozeDistractors": [
+        "ultimately",
+        "consequently"
+      ]
+    },
+    {
+      "word": "provided that",
+      "partOfSpeech": "conjunction",
+      "simpleDefinition": "On the clear specific condition that something holds true.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "You may borrow my camera ___ you keep the lens cap on.",
+      "clozeDistractors": [
+        "furthermore",
+        "likewise"
+      ]
+    },
+    {
+      "word": "in contrast",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "Clearly spotlights sharp differences between two subjects.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Northern fjords stay cool; ___, southern coasts bask in dry heat.",
+      "clozeDistractors": [
+        "consequently",
+        "in addition"
+      ]
+    },
+    {
+      "word": "as a result",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "Connects a clear cause directly to its visible outcome.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She practiced ten words daily; ___, novels felt effortless by spring.",
+      "clozeDistractors": [
+        "meanwhile",
+        "moreover"
+      ]
+    },
+    {
+      "word": "in addition",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "Smoothly introduces extra helpful information.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The pass covers trains; ___, it unlocks free city ferries.",
+      "clozeDistractors": [
+        "conversely",
+        "whereas"
+      ]
+    },
+    {
+      "word": "on the other hand",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "Weighs a balanced second side of a decision or debate.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "City life is vibrant; ___, village mornings are wonderfully serene.",
+      "clozeDistractors": [
+        "in contrast",
+        "conversely"
+      ]
+    },
+    {
+      "word": "in brief",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "Signals a tight, crisp one-line wrap-up of longer remarks.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___, steady curiosity matters more than memorizing endlessly.",
+      "clozeDistractors": [
+        "on the other hand",
+        "in addition"
+      ]
+    },
+    {
+      "word": "ultimately",
+      "partOfSpeech": "adverb",
+      "simpleDefinition": "At the very deepest level, when everything is weighed together.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___, great tools disappear quietly so learners stay in flow.",
+      "clozeDistractors": [
+        "moreover",
+        "furthermore"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": "think_ethics",
+  "title": "Ethics, Morality & Philosophy",
+  "subtitle": "Virtue, justice, duty, conscience, and timeless philosophical thought",
+  "level": "C1–C2",
+  "illustration": "thinking_philosophy",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "integrity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Unwavering honesty and moral consistency even when nobody watches.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Quiet ___ builds a reputation money can never buy.",
+      "clozeDistractors": [
+        "virtue",
+        "conscience"
+      ]
+    },
+    {
+      "word": "dilemma",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A difficult moral crossroads where two valued principles collide.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Autonomous cars face a classic ethical ___ during sudden hazards.",
+      "clozeDistractors": [
+        "utilitarian",
+        "stoic"
+      ]
+    },
+    {
+      "word": "virtue",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A cultivated admirable trait like courage, patience, or kindness.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Aristotle taught that every ___ grows through daily habit.",
+      "clozeDistractors": [
+        "stoic",
+        "accountable"
+      ]
+    },
+    {
+      "word": "conscience",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The inner moral compass guiding right from wrong.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Listening calmly to his ___ stopped him from cutting corners.",
+      "clozeDistractors": [
+        "existential",
+        "moral"
+      ]
+    },
+    {
+      "word": "altruism",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Selfless concern and generosity dedicated to others' happiness.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Anonymous blood donation is a pure everyday example of ___.",
+      "clozeDistractors": [
+        "humility",
+        "conscience"
+      ],
+      "oddOneOut": {
+        "words": [
+          "altruism",
+          "generosity",
+          "empathy",
+          "greed"
+        ],
+        "odd": "greed",
+        "reason": "'Greed' is selfish grabbing, the opposite of the other three virtues."
+      }
+    },
+    {
+      "word": "utilitarian",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Judging actions by whether they produce the greatest good for the most people.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A ___ approach weighs overall community well-being carefully.",
+      "clozeDistractors": [
+        "epistemology",
+        "pragmatic"
+      ]
+    },
+    {
+      "word": "autonomy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An individual's moral right to make informed free choices.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Informed medical consent honors every patient's personal ___.",
+      "clozeDistractors": [
+        "integrity",
+        "humility"
+      ]
+    },
+    {
+      "word": "empathy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Stepping warmly into another person's shoes to understand their feelings.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Deep ___ turns strangers into caring neighbors.",
+      "clozeDistractors": [
+        "conscience",
+        "wisdom"
+      ]
+    },
+    {
+      "word": "stoic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Calm, resilient, and composed while enduring hardship without complaint.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ancient ___ thinkers focused purely on what lies within our control.",
+      "clozeDistractors": [
+        "autonomy",
+        "altruism"
+      ]
+    },
+    {
+      "word": "pragmatic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Focused sensibly on practical real-world outcomes over rigid dogma.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A ___ reformer builds workable progress step by step.",
+      "clozeDistractors": [
+        "dogma",
+        "accountable"
+      ]
+    },
+    {
+      "word": "dogma",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Rigid unquestioned doctrine held immune from evidence or critique.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Healthy inquiry replaces stubborn ___ with open curiosity.",
+      "clozeDistractors": [
+        "accountable",
+        "equitable"
+      ]
+    },
+    {
+      "word": "existential",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Concerning ultimate human meaning, freedom, and existence.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Stargazing on a desert night sparks joyful ___ wonder.",
+      "clozeDistractors": [
+        "transcend",
+        "integrity"
+      ]
+    },
+    {
+      "word": "reciprocity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Mutual fairness: treating others with the care you hope to receive.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Trust flourishes in neighborhoods built on quiet ___.",
+      "clozeDistractors": [
+        "wisdom",
+        "utilitarian"
+      ]
+    },
+    {
+      "word": "accountable",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Willingly answerable for the foreseeable effects of your choices.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Wise leaders hold themselves ___ before judging anyone else.",
+      "clozeDistractors": [
+        "virtue",
+        "dogma"
+      ]
+    },
+    {
+      "word": "humility",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Honest grounded awareness of how much you still have to learn.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "True mastery always walks hand in hand with ___.",
+      "clozeDistractors": [
+        "utilitarian",
+        "transcend"
+      ]
+    },
+    {
+      "word": "equitable",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Fair and just in accounting for each person's real starting needs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An ___ scholarship formula considers family hardship as well as scores.",
+      "clozeDistractors": [
+        "stoic",
+        "dilemma"
+      ]
+    },
+    {
+      "word": "transcend",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To rise beyond narrow self-interest or ordinary boundaries.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Great music can ___ language, border, and century effortlessly.",
+      "clozeDistractors": [
+        "existential",
+        "autonomy"
+      ]
+    },
+    {
+      "word": "epistemology",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The branch of philosophy exploring how we truly know what we know.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Courses in ___ examine belief, evidence, and justified truth.",
+      "clozeDistractors": [
+        "humility",
+        "existential"
+      ]
+    },
+    {
+      "word": "moral",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Relating to enduring principles of right, dignity, and ethical duty.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Caring for future generations is a shared ___ responsibility.",
+      "clozeDistractors": [
+        "epistemology",
+        "transcend"
+      ]
+    },
+    {
+      "word": "wisdom",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Deep seasoned judgment uniting knowledge, empathy, and foresight.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Knowledge knows how to speak; ___ also knows when to listen.",
+      "clozeDistractors": [
+        "dilemma",
+        "virtue"
+      ]
+    }
+  ]
+}

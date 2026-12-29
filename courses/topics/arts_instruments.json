@@ -1,0 +1,250 @@
+{
+  "id": "arts_instruments",
+  "title": "Musical Instruments",
+  "subtitle": "Strings, brass, woodwinds, percussion, and keyboards",
+  "level": "A1–B1",
+  "illustration": "arts_media",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "piano",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A grand keyboard instrument whose felt hammers strike taut strings.",
+      "visualKey": "piano",
+      "visualOnly": true,
+      "clozeSentence": "Soft moonlight poured across the grand ___ keys.",
+      "clozeDistractors": [
+        "violin",
+        "drum"
+      ]
+    },
+    {
+      "word": "guitar",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A versatile six-stringed wooden instrument strummed or plucked.",
+      "visualKey": "guitar",
+      "visualOnly": true,
+      "clozeSentence": "He brought his acoustic ___ to play folk tunes by the sea.",
+      "clozeDistractors": [
+        "trumpet",
+        "harp"
+      ]
+    },
+    {
+      "word": "violin",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A compact high-pitched wooden string instrument played with a bow.",
+      "visualKey": "violin",
+      "visualOnly": true,
+      "clozeSentence": "Her expressive ___ solo soared cleanly above the orchestra.",
+      "clozeDistractors": [
+        "harp",
+        "trombone"
+      ]
+    },
+    {
+      "word": "drum",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A hollow percussion shell struck with sticks or hands for rhythm.",
+      "visualKey": "drum",
+      "visualOnly": true,
+      "clozeSentence": "A crisp snare ___ roll kicked off the marching parade.",
+      "clozeDistractors": [
+        "ukulele",
+        "electric guitar"
+      ]
+    },
+    {
+      "word": "flute",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A slender silver woodwind played sideways by blowing across an edge.",
+      "visualKey": "flute",
+      "visualOnly": true,
+      "clozeSentence": "Airy notes from the silver ___ imitated morning birdsong.",
+      "clozeDistractors": [
+        "tambourine",
+        "drum"
+      ]
+    },
+    {
+      "word": "trumpet",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A bright three-valved brass horn celebrated in jazz and fanfares.",
+      "visualKey": "trumpet",
+      "visualOnly": true,
+      "clozeSentence": "A golden ___ fanfare welcomed the symphony's opening movement.",
+      "clozeDistractors": [
+        "harmonica",
+        "accordion"
+      ]
+    },
+    {
+      "word": "saxophone",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A curved brass reed instrument famed for its soulful warm voice.",
+      "visualKey": "saxophone",
+      "visualOnly": true,
+      "clozeSentence": "Velvet ___ phrases echoed down the evening boulevard.",
+      "clozeDistractors": [
+        "piano",
+        "tambourine"
+      ]
+    },
+    {
+      "word": "cello",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A deep resonant bowed string instrument rested upright on the floor.",
+      "visualKey": "cello",
+      "visualOnly": true,
+      "clozeSentence": "The warm velvety tone of the ___ anchored the string quartet.",
+      "clozeDistractors": [
+        "drum",
+        "maracas"
+      ]
+    },
+    {
+      "word": "harp",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tall arched frame of shimmering strings plucked gracefully by hand.",
+      "visualKey": "harp",
+      "visualOnly": true,
+      "clozeSentence": "Rippling chords from the concert ___ sounded like cascading water.",
+      "clozeDistractors": [
+        "saxophone",
+        "flute"
+      ]
+    },
+    {
+      "word": "accordion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A handheld bellows instrument pairing piano keys with bass buttons.",
+      "visualKey": "accordion",
+      "visualOnly": true,
+      "clozeSentence": "An old street ___ filled the sunlit plaza with Parisian waltzes.",
+      "clozeDistractors": [
+        "banjo",
+        "trombone"
+      ]
+    },
+    {
+      "word": "banjo",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A bright twangy stringed instrument with a round drumhead body.",
+      "visualKey": "banjo",
+      "visualOnly": true,
+      "clozeSentence": "Lively ___ picking set everyone tapping their boots.",
+      "clozeDistractors": [
+        "trombone",
+        "xylophone"
+      ]
+    },
+    {
+      "word": "ukulele",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A cheerful small four-stringed guitar originating from Hawaii.",
+      "visualKey": "ukulele",
+      "visualOnly": true,
+      "clozeSentence": "Simple chords make the ___ a joyful first instrument to learn.",
+      "clozeDistractors": [
+        "cymbals",
+        "piano"
+      ]
+    },
+    {
+      "word": "clarinet",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sleek dark single-reed woodwind spanning mellow lows to bright highs.",
+      "visualKey": "clarinet",
+      "visualOnly": true,
+      "clozeSentence": "The liquid opening glissando on ___ stole the entire concert.",
+      "clozeDistractors": [
+        "maracas",
+        "trumpet"
+      ]
+    },
+    {
+      "word": "trombone",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A rich brass horn whose telescoping slide smoothly shifts pitch.",
+      "visualKey": "trombone",
+      "visualOnly": true,
+      "clozeSentence": "Deep resonant ___ chords powered the big-band chorus.",
+      "clozeDistractors": [
+        "violin",
+        "banjo"
+      ]
+    },
+    {
+      "word": "tambourine",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A circular hand frame fitted with bright metallic jingles.",
+      "visualKey": "tambourine",
+      "visualOnly": true,
+      "clozeSentence": "Shake the ___ gently on the offbeat to lift the chorus.",
+      "clozeDistractors": [
+        "trumpet",
+        "cymbals"
+      ]
+    },
+    {
+      "word": "xylophone",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Tuned rainbow bars struck with mallets for sparkling percussive notes.",
+      "visualKey": "xylophone",
+      "visualOnly": true,
+      "clozeSentence": "Playful mallet runs danced swiftly across the wooden ___.",
+      "clozeDistractors": [
+        "harp",
+        "guitar"
+      ]
+    },
+    {
+      "word": "cymbals",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Twin gleaming brass discs crashed together for dramatic shimmer.",
+      "visualKey": "cymbals",
+      "visualOnly": true,
+      "clozeSentence": "A dramatic clash of brass ___ punctuated the orchestral climax.",
+      "clozeDistractors": [
+        "ukulele",
+        "saxophone"
+      ]
+    },
+    {
+      "word": "harmonica",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A pocket-sized reed instrument played simply by breathing in and out.",
+      "visualKey": "harmonica",
+      "visualOnly": true,
+      "clozeSentence": "He pulled a silver blues ___ from his jacket beside the trail.",
+      "clozeDistractors": [
+        "tambourine",
+        "ukulele"
+      ]
+    },
+    {
+      "word": "electric guitar",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A solid-body amplified guitar famous in rock, blues, and indie music.",
+      "visualKey": "electric_guitar",
+      "visualOnly": true,
+      "clozeSentence": "Clean reverb gave the red ___ a dreamy atmospheric shimmer.",
+      "clozeDistractors": [
+        "harmonica",
+        "cymbals"
+      ]
+    },
+    {
+      "word": "maracas",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Paired hollow rattle shakers filled with beads for Latin rhythms.",
+      "visualKey": "maracas",
+      "visualOnly": true,
+      "clozeSentence": "Vibrant painted ___ kept a crisp dance pulse all night.",
+      "clozeDistractors": [
+        "guitar",
+        "violin"
+      ]
+    }
+  ]
+}

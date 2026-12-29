@@ -1,0 +1,250 @@
+{
+  "id": "society_religion",
+  "title": "Religion & Beliefs",
+  "subtitle": "Faiths, sacred spaces, spiritual values, and mutual respect",
+  "level": "B1–C1",
+  "illustration": "society_law",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "faith",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Deep spiritual trust, conviction, and devotion in a belief system.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Quiet ___ offered the community strength during hard winters.",
+      "clozeDistractors": [
+        "church",
+        "synagogue"
+      ]
+    },
+    {
+      "word": "mosque",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An Islamic house of prayer, calm reflection, and community gathering.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sunlight streamed through colored glass inside the historic ___.",
+      "clozeDistractors": [
+        "prayer",
+        "pilgrimage"
+      ]
+    },
+    {
+      "word": "church",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A Christian house of worship, song, and fellowship.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Stone bells echoed softly from the hillside ___ at dusk.",
+      "clozeDistractors": [
+        "pilgrimage",
+        "meditation"
+      ]
+    },
+    {
+      "word": "synagogue",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A Jewish house of worship, study, and communal gathering.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Warm candlelight brightened Friday evening prayers at the ___.",
+      "clozeDistractors": [
+        "charity",
+        "shrine"
+      ]
+    },
+    {
+      "word": "temple",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sacred architectural sanctuary devoted to worship or meditation.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Incense and wind chimes drifted peacefully across the mountain ___.",
+      "clozeDistractors": [
+        "tolerance",
+        "synagogue"
+      ]
+    },
+    {
+      "word": "prayer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Spoken or silent words of gratitude, reflection, or hope.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Many travelers pause for a quiet moment of morning ___.",
+      "clozeDistractors": [
+        "blessing",
+        "spirituality"
+      ]
+    },
+    {
+      "word": "sacred",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Held deeply holy, revered, and worthy of utmost respect.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ancient olive groves around the shrine were regarded as ___.",
+      "clozeDistractors": [
+        "faith",
+        "tolerance"
+      ]
+    },
+    {
+      "word": "scripture",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Foundational holy texts cherished within a religious tradition.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Scholars studied centuries-old illuminated pages of ___.",
+      "clozeDistractors": [
+        "synagogue",
+        "harmony"
+      ]
+    },
+    {
+      "word": "pilgrimage",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A meaningful spiritual journey traveled to a revered holy site.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Walkers from dozens of nations met peacefully along the ___ route.",
+      "clozeDistractors": [
+        "sacred",
+        "temple"
+      ]
+    },
+    {
+      "word": "spirituality",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A personal search for deeper meaning, inner peace, and connection.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Quiet time in nature nurtures her sense of grounded ___.",
+      "clozeDistractors": [
+        "compassion",
+        "meditation"
+      ]
+    },
+    {
+      "word": "compassion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Deep active kindness and empathy relieving others' pain.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every major world tradition places ___ at the heart of virtue.",
+      "clozeDistractors": [
+        "meditation",
+        "secular"
+      ]
+    },
+    {
+      "word": "charity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Generous selfless giving to uplift neighbors facing hardship.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sharing festive meals openly with strangers embodies true ___.",
+      "clozeDistractors": [
+        "devotion",
+        "faith"
+      ]
+    },
+    {
+      "word": "fasting",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Voluntarily abstaining from food or drink for spiritual reflection.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Families gather warmly at sunset to break their day of ___.",
+      "clozeDistractors": [
+        "harmony",
+        "prayer"
+      ]
+    },
+    {
+      "word": "meditation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Calm mindful stillness training focus, breath, and inner clarity.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ten minutes of silent ___ grounded him before work.",
+      "clozeDistractors": [
+        "church",
+        "compassion"
+      ]
+    },
+    {
+      "word": "tolerance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Respectful open coexistence among people holding differing beliefs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Historic trading ports flourished through genuine religious ___.",
+      "clozeDistractors": [
+        "prayer",
+        "devotion"
+      ]
+    },
+    {
+      "word": "secular",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Civil and public rather than tied to any specific religious institution.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A fair ___ state protects freedom of conscience for everyone.",
+      "clozeDistractors": [
+        "pilgrimage",
+        "mosque"
+      ]
+    },
+    {
+      "word": "devotion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Wholehearted steady love, reverence, and commitment.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her quiet ___ to caring for orphans inspired the entire town.",
+      "clozeDistractors": [
+        "charity",
+        "sacred"
+      ]
+    },
+    {
+      "word": "blessing",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A heartfelt wish for protection, peace, and good fortune.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Grandparents offered a tender ___ before the couple departed.",
+      "clozeDistractors": [
+        "tolerance",
+        "charity"
+      ]
+    },
+    {
+      "word": "shrine",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small quiet memorial or holy spot honoring a revered figure.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Stone lanterns lined the forest steps leading up to the ___.",
+      "clozeDistractors": [
+        "blessing",
+        "devotion"
+      ]
+    },
+    {
+      "word": "harmony",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Peaceful respectful living together despite differences.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Neighbors of three faiths celebrated holidays together in ___.",
+      "clozeDistractors": [
+        "mosque",
+        "church"
+      ]
+    }
+  ]
+}

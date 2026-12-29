@@ -1,0 +1,250 @@
+{
+  "id": "lang_greetings",
+  "title": "Greetings & Everyday Expressions",
+  "subtitle": "Polite hellos, gratitude, apologies, and warm daily phrases",
+  "level": "A0–A2",
+  "illustration": "everyday_basics",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "hello",
+      "partOfSpeech": "exclamation",
+      "simpleDefinition": "A warm universal greeting used whenever meeting someone.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___! It is so wonderful to see you again.",
+      "clozeDistractors": [
+        "please",
+        "thank you"
+      ]
+    },
+    {
+      "word": "goodbye",
+      "partOfSpeech": "exclamation",
+      "simpleDefinition": "A friendly farewell spoken when parting ways.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They waved warmly and shouted ___ from the train window.",
+      "clozeDistractors": [
+        "excuse me",
+        "good evening"
+      ]
+    },
+    {
+      "word": "please",
+      "partOfSpeech": "adverb",
+      "simpleDefinition": "A polite courteous word added when making any request.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Could you pass the salt, ___?",
+      "clozeDistractors": [
+        "good evening",
+        "congratulations"
+      ]
+    },
+    {
+      "word": "thank you",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "A warm expression showing genuine gratitude for kindness.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___ so much for helping me carry these heavy groceries!",
+      "clozeDistractors": [
+        "see you later",
+        "cheers"
+      ]
+    },
+    {
+      "word": "you're welcome",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "A gracious friendly response after someone thanks you.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "'Thanks for the umbrella!' — '___, anytime!'",
+      "clozeDistractors": [
+        "good luck",
+        "thank you"
+      ]
+    },
+    {
+      "word": "excuse me",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "A polite phrase to get attention or squeeze past gently.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___, could you tell me which platform goes to Izmir?",
+      "clozeDistractors": [
+        "pardon",
+        "good night"
+      ]
+    },
+    {
+      "word": "sorry",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "A sincere expression of regret after a mistake or inconvenience.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "I'm truly ___ I arrived five minutes late.",
+      "clozeDistractors": [
+        "hello",
+        "good luck"
+      ]
+    },
+    {
+      "word": "good morning",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "A cheerful greeting shared before midday.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___! Did you sleep well last night?",
+      "clozeDistractors": [
+        "thank you",
+        "how are you"
+      ]
+    },
+    {
+      "word": "good evening",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "A polite greeting spoken from late afternoon into night.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___, welcome to our neighborhood concert!",
+      "clozeDistractors": [
+        "sorry",
+        "you're welcome"
+      ]
+    },
+    {
+      "word": "good night",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "A gentle warm farewell wished right before sleeping.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sweet dreams and ___ everyone!",
+      "clozeDistractors": [
+        "nice to meet you",
+        "congratulations"
+      ]
+    },
+    {
+      "word": "nice to meet you",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "A polite warm phrase spoken when introduced to someone new.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "I'm Leyla—it's really ___!",
+      "clozeDistractors": [
+        "congratulations",
+        "no problem"
+      ]
+    },
+    {
+      "word": "see you later",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "A casual friendly goodbye expecting to meet again soon.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "I have to catch my bus now—___!",
+      "clozeDistractors": [
+        "of course",
+        "hello"
+      ]
+    },
+    {
+      "word": "take care",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "A caring warm farewell wishing someone safety and well-being.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Drive safely in the rain and ___!",
+      "clozeDistractors": [
+        "how are you",
+        "excuse me"
+      ]
+    },
+    {
+      "word": "congratulations",
+      "partOfSpeech": "exclamation",
+      "simpleDefinition": "Joyful praise celebrating someone's achievement or happy news.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___ on passing your driving test on the very first try!",
+      "clozeDistractors": [
+        "please",
+        "nice to meet you"
+      ]
+    },
+    {
+      "word": "good luck",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "An encouraging wish hoping someone succeeds at a challenge.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___ on your violin recital tomorrow evening!",
+      "clozeDistractors": [
+        "excuse me",
+        "of course"
+      ]
+    },
+    {
+      "word": "no problem",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "A relaxed reassurance saying a favor was totally easy.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "'Sorry for the extra question!' — '___ at all!'",
+      "clozeDistractors": [
+        "good evening",
+        "goodbye"
+      ]
+    },
+    {
+      "word": "of course",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "An enthusiastic clear 'yes' showing happy willingness.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "'May I borrow your pen?' — '___, go right ahead!'",
+      "clozeDistractors": [
+        "see you later",
+        "sorry"
+      ]
+    },
+    {
+      "word": "pardon",
+      "partOfSpeech": "exclamation",
+      "simpleDefinition": "A polite way to ask someone to repeat what they just said.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___? The passing tram made it hard to hear you.",
+      "clozeDistractors": [
+        "good luck",
+        "see you later"
+      ]
+    },
+    {
+      "word": "cheers",
+      "partOfSpeech": "exclamation",
+      "simpleDefinition": "A joyful toast spoken when clinking glasses—or casual thanks.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___ to a bright new year full of adventures!",
+      "clozeDistractors": [
+        "pardon",
+        "of course"
+      ]
+    },
+    {
+      "word": "how are you",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "A friendly everyday greeting asking about someone's well-being.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Hi Sam, ___ doing this fine Monday?",
+      "clozeDistractors": [
+        "goodbye",
+        "please"
+      ]
+    }
+  ]
+}

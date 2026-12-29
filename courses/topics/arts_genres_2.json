@@ -1,0 +1,255 @@
+{
+  "id": "arts_genres_2",
+  "title": "Film, Music & Genres 2",
+  "subtitle": "Cinematic genres, soundtracks, production craft, and musical styles",
+  "level": "B1–B2",
+  "illustration": "arts_media",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "documentary",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A nonfiction film exploring real people, history, or nature.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "That wildlife ___ filmed snow leopards for three winters.",
+      "clozeDistractors": [
+        "comedy",
+        "sci-fi"
+      ]
+    },
+    {
+      "word": "thriller",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A suspenseful gripping story packed with tension and twists.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A clever courtroom ___ kept viewers guessing until the final frame.",
+      "clozeDistractors": [
+        "soundtrack",
+        "premiere"
+      ]
+    },
+    {
+      "word": "comedy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A lighthearted film or play crafted to spark genuine laughter.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A witty screwball ___ is the best cure for a long week.",
+      "clozeDistractors": [
+        "premiere",
+        "symphony"
+      ]
+    },
+    {
+      "word": "sci-fi",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Science fiction exploring futuristic technology, space, or time.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Thoughtful ___ asks deep human questions through distant worlds.",
+      "clozeDistractors": [
+        "rehearsal",
+        "encore"
+      ]
+    },
+    {
+      "word": "animation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Storytelling brought to life through hand-drawn or 3D frames.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Studio Ghibli's lush hand-painted ___ feels timeless.",
+      "clozeDistractors": [
+        "jazz",
+        "sci-fi"
+      ]
+    },
+    {
+      "word": "soundtrack",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The complete musical score accompanying a movie or video game.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Strings and piano made the film's ___ deeply moving.",
+      "clozeDistractors": [
+        "harmony",
+        "sequel"
+      ]
+    },
+    {
+      "word": "cinematography",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The visual art of camera lighting, framing, and motion in film.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rich natural twilight gave the desert movie haunting ___.",
+      "clozeDistractors": [
+        "documentary",
+        "jazz"
+      ]
+    },
+    {
+      "word": "screenplay",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The full written script containing dialogue and scene actions.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her original ___ won top honors at the indie festival.",
+      "clozeDistractors": [
+        "sci-fi",
+        "box office"
+      ]
+    },
+    {
+      "word": "premiere",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The very first official public screening of a new film or play.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cast members walked past cheering crowds at Friday's ___.",
+      "clozeDistractors": [
+        "cinematography",
+        "animation"
+      ]
+    },
+    {
+      "word": "sequel",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A follow-up film or book continuing a previous story.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rarely does a ___ match the wonder of the original classic.",
+      "clozeDistractors": [
+        "cast",
+        "symphony"
+      ]
+    },
+    {
+      "word": "cast",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The complete ensemble of actors performing in a production.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Warm chemistry among the ___ made every dialogue sparkle.",
+      "clozeDistractors": [
+        "symphony",
+        "rhythm"
+      ]
+    },
+    {
+      "word": "rehearsal",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Practice sessions refining lines and timing before opening night.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "One final dress ___ smoothed out every costume change.",
+      "clozeDistractors": [
+        "melody",
+        "documentary"
+      ],
+      "wordFormation": {
+        "root": "REHEARSE",
+        "sentence": "Weeks of ___ paid off effortlessly onstage.",
+        "answer": "rehearsal"
+      }
+    },
+    {
+      "word": "acoustic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Played naturally without electric amplification or distortion.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An intimate ___ guitar session highlighted every subtle note.",
+      "clozeDistractors": [
+        "box office",
+        "soundtrack"
+      ]
+    },
+    {
+      "word": "symphony",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An expansive multi-movement musical composition for full orchestra.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Beethoven's Ninth ___ culminates in a triumphant choral finale.",
+      "clozeDistractors": [
+        "comedy",
+        "cast"
+      ]
+    },
+    {
+      "word": "jazz",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An expressive musical genre rich in swing rhythms and improvisation.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Saxophone solos floated from the cozy ___ cellar onto the street.",
+      "clozeDistractors": [
+        "soundtrack",
+        "melody"
+      ]
+    },
+    {
+      "word": "rhythm",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The steady recurring pulse and beat driving music forward.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Drummers lock into the bass line to build irresistible ___.",
+      "clozeDistractors": [
+        "premiere",
+        "thriller"
+      ]
+    },
+    {
+      "word": "melody",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The memorable sequence of musical notes you hum aloud.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A bittersweet violin ___ lingered long after the credits rolled.",
+      "clozeDistractors": [
+        "rehearsal",
+        "cinematography"
+      ]
+    },
+    {
+      "word": "harmony",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Multiple musical notes sounding smoothly together as rich chords.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Three-part vocal ___ gave the folk ballad goosebump warmth.",
+      "clozeDistractors": [
+        "jazz",
+        "rehearsal"
+      ]
+    },
+    {
+      "word": "encore",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An extra bonus song performed after enthusiastic audience cheers.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The violinist returned smiling for a playful solo ___.",
+      "clozeDistractors": [
+        "harmony",
+        "melody"
+      ]
+    },
+    {
+      "word": "box office",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Total cinema ticket sales measuring a film's commercial success.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Strong word of mouth carried the indie drama to ___ success.",
+      "clozeDistractors": [
+        "thriller",
+        "comedy"
+      ]
+    }
+  ]
+}

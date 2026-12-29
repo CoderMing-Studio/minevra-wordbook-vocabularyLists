@@ -1,0 +1,266 @@
+{
+  "id": "arts_performing",
+  "title": "Visual & Performing Arts",
+  "subtitle": "Galleries, sculpture, theater, choreography, and creative craft",
+  "level": "B2–C1",
+  "illustration": "arts_media",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "exhibition",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A curated public showcase displaying artworks in a gallery.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The museum's Impressionist ___ welcomed visitors from around the globe.",
+      "clozeDistractors": [
+        "sculpture",
+        "canvas"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'an exhibition'?",
+        "correct": [
+          "curate",
+          "visit"
+        ],
+        "wrong": [
+          "fry",
+          "iron"
+        ]
+      }
+    },
+    {
+      "word": "gallery",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A quiet sunlit room or venue displaying visual art.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A neighborhood ___ featured bold ceramic works by local students.",
+      "clozeDistractors": [
+        "mural",
+        "masterpiece"
+      ]
+    },
+    {
+      "word": "sculpture",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Three-dimensional artwork carved or cast from stone, wood, or bronze.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rainwater glistened across the sleek bronze park ___.",
+      "clozeDistractors": [
+        "masterpiece",
+        "improvisation"
+      ]
+    },
+    {
+      "word": "canvas",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Heavy woven fabric stretched taut over wood for oil or acrylic painting.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Bold cerulean brushstrokes swept diagonally across the wide ___.",
+      "clozeDistractors": [
+        "monologue",
+        "artisan"
+      ]
+    },
+    {
+      "word": "portrait",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An artistic painting or photograph capturing a person's likeness.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The luminous oil ___ seemed to follow viewers gently with its eyes.",
+      "clozeDistractors": [
+        "perspective",
+        "canvas"
+      ]
+    },
+    {
+      "word": "mural",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large vibrant artwork painted directly onto a public wall.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Community volunteers painted a blooming botanical ___ beside the school.",
+      "clozeDistractors": [
+        "ovation",
+        "choreography"
+      ]
+    },
+    {
+      "word": "palette",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An artist's mixing board—or the chosen range of colors in a work.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Earthy ochre and indigo defined the painter's signature ___.",
+      "clozeDistractors": [
+        "exhibition",
+        "perspective"
+      ]
+    },
+    {
+      "word": "curator",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A museum specialist selecting, researching, and arranging exhibitions.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ paired ancient textiles alongside modern digital projections.",
+      "clozeDistractors": [
+        "canvas",
+        "aesthetic"
+      ]
+    },
+    {
+      "word": "masterpiece",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An extraordinary work representing the highest summit of an artist's craft.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Restorers spent two years delicately cleaning the Renaissance ___.",
+      "clozeDistractors": [
+        "palette",
+        "portrait"
+      ]
+    },
+    {
+      "word": "choreography",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The planned sequence of steps and expressive motion in dance.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Fluid contemporary ___ transformed silence into pure storytelling.",
+      "clozeDistractors": [
+        "opera",
+        "improvisation"
+      ]
+    },
+    {
+      "word": "opera",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A grand dramatic theatrical art uniting orchestra, staging, and classical singing.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Unamplified voices soared effortlessly across the historic ___ hall.",
+      "clozeDistractors": [
+        "improvisation",
+        "abstract"
+      ]
+    },
+    {
+      "word": "monologue",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sustained solo speech delivered by one actor onstage.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A hush fell over the theater during her heartfelt closing ___.",
+      "clozeDistractors": [
+        "backstage",
+        "exhibition"
+      ]
+    },
+    {
+      "word": "ensemble",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A cohesive group of performers acting or playing in unity.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every member of the chamber ___ listened intently to one another.",
+      "clozeDistractors": [
+        "aesthetic",
+        "mural"
+      ]
+    },
+    {
+      "word": "improvisation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Creating music, comedy, or movement spontaneously in the moment.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Fearless ___ turns live theater into a one-night-only miracle.",
+      "clozeDistractors": [
+        "sculpture",
+        "opera"
+      ],
+      "wordFormation": {
+        "root": "IMPROVISE",
+        "sentence": "Great jazz thrives on playful ___.",
+        "answer": "improvisation"
+      }
+    },
+    {
+      "word": "perspective",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The geometric visual technique creating depth and distance on flat art.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Renaissance draftsmen mastered linear ___ with vanishing points.",
+      "clozeDistractors": [
+        "mural",
+        "backstage"
+      ]
+    },
+    {
+      "word": "abstract",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Expressing emotion via shape, color, and texture rather than realistic objects.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her ___ canvases radiate kinetic joy through sweeping crimson arcs.",
+      "clozeDistractors": [
+        "masterpiece",
+        "gallery"
+      ]
+    },
+    {
+      "word": "backstage",
+      "partOfSpeech": "adverb",
+      "simpleDefinition": "Behind the visible stage wings where costumes, lights, and cues run.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Stagehands moved whisper-quietly ___ between act transitions.",
+      "clozeDistractors": [
+        "monologue",
+        "palette"
+      ]
+    },
+    {
+      "word": "ovation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A prolonged standing round of cheers honoring an unforgettable performance.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The debuting conductor received a five-minute standing ___.",
+      "clozeDistractors": [
+        "perspective",
+        "monologue"
+      ]
+    },
+    {
+      "word": "artisan",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A highly skilled craftsperson making functional art carefully by hand.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Local glass ___s blew delicate cobalt lamps in tiny workshops.",
+      "clozeDistractors": [
+        "ovation",
+        "backstage"
+      ]
+    },
+    {
+      "word": "aesthetic",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A guiding sense of beauty, harmony, and visual taste.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Minimalist Nordic ___ favors warm timber and calm natural light.",
+      "clozeDistractors": [
+        "gallery",
+        "sculpture"
+      ]
+    }
+  ]
+}

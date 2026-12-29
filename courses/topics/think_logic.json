@@ -1,0 +1,270 @@
+{
+  "id": "think_logic",
+  "title": "Logic, Evidence & Critical Thinking",
+  "subtitle": "Reasoning, fallacies, assumptions, deduction, and clarity",
+  "level": "B2–C1",
+  "illustration": "thinking_philosophy",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "deduce",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To derive a certain specific conclusion from general principles.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "From muddy paw prints alone, she could ___ who stole the biscuit.",
+      "clozeDistractors": [
+        "fallacy",
+        "assumption"
+      ],
+      "wordFormation": {
+        "root": "DEDUCE",
+        "sentence": "Sherlock was famous for lightning-fast logical ___.",
+        "answer": "deduction"
+      }
+    },
+    {
+      "word": "premise",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A foundational statement from which a logical argument follows.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "If an argument's opening ___ is false, its conclusion collapses.",
+      "clozeDistractors": [
+        "contradict",
+        "infer"
+      ]
+    },
+    {
+      "word": "fallacy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A hidden flaw in reasoning that makes an argument invalid.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Attacking a speaker's shoes instead of their data is a classic ___.",
+      "clozeDistractors": [
+        "infer",
+        "implication"
+      ]
+    },
+    {
+      "word": "assumption",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An unstated belief quietly taken for granted without proof.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Always pause to test your hidden ___s before drawing conclusions.",
+      "clozeDistractors": [
+        "criteria",
+        "scrutiny"
+      ],
+      "wordFormation": {
+        "root": "ASSUME",
+        "sentence": "Questioning every ___ unlocked a simpler design.",
+        "answer": "assumption"
+      }
+    },
+    {
+      "word": "coherent",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Logically consistent, clear, and hanging together cleanly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She presented a remarkably ___ timeline backed by receipts.",
+      "clozeDistractors": [
+        "distinguish",
+        "assumption"
+      ]
+    },
+    {
+      "word": "contradict",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To state the exact opposite of another claim or verified fact.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "New weather logs directly ___ the traveler's tall tale.",
+      "clozeDistractors": [
+        "counterargument",
+        "verify"
+      ],
+      "wordFormation": {
+        "root": "CONTRADICT",
+        "sentence": "Spotting a subtle ___ saved the whole proof.",
+        "answer": "contradiction"
+      }
+    },
+    {
+      "word": "rational",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Guided by calm reason, evidence, and clear judgment.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Stepping back for five deep breaths restores ___ thinking.",
+      "clozeDistractors": [
+        "deduce",
+        "distinguish"
+      ]
+    },
+    {
+      "word": "objective",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Uncolored by wishful thinking, ego, or personal bias.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Blind taste tests guarantee genuinely ___ coffee ratings.",
+      "clozeDistractors": [
+        "assumption",
+        "lucid"
+      ]
+    },
+    {
+      "word": "infer",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To read logically between the lines using subtle clues.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "From her joyful humming, we could easily ___ she passed.",
+      "clozeDistractors": [
+        "rational",
+        "coherent"
+      ]
+    },
+    {
+      "word": "verify",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To double-check and prove accuracy against reliable records.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Always ___ surprising quotes before repeating them aloud.",
+      "clozeDistractors": [
+        "paradox",
+        "implication"
+      ],
+      "wordFormation": {
+        "root": "VERIFY",
+        "sentence": "Independent ___ makes science trustworthy.",
+        "answer": "verification"
+      }
+    },
+    {
+      "word": "paradox",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A seemingly self-contradictory puzzle revealing surprising truth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Slowing down to go faster feels like a classic ___.",
+      "clozeDistractors": [
+        "implication",
+        "generalize"
+      ]
+    },
+    {
+      "word": "criteria",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Clear agreed standards used to judge options fairly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Reliability and clarity were our top two design ___.",
+      "clozeDistractors": [
+        "inductive",
+        "deduce"
+      ]
+    },
+    {
+      "word": "plausible",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Believable and logically consistent with known facts.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her explanation for the missing key sounded entirely ___.",
+      "clozeDistractors": [
+        "lucid",
+        "contradict"
+      ]
+    },
+    {
+      "word": "implication",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A logical consequence or unspoken meaning flowing from a claim.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Think through the long-term ___s before changing the database schema.",
+      "clozeDistractors": [
+        "fallacy",
+        "paradox"
+      ]
+    },
+    {
+      "word": "distinguish",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To clearly tell apart two closely related ideas or things.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Critical readers ___ verified facts from persuasive opinions.",
+      "clozeDistractors": [
+        "contradict",
+        "inductive"
+      ]
+    },
+    {
+      "word": "generalize",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To apply a broad rule from just a tiny handful of examples.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Be careful not to ___ about a whole country from one rainy day.",
+      "clozeDistractors": [
+        "infer",
+        "premise"
+      ]
+    },
+    {
+      "word": "inductive",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Deriving general principles logically from many specific observations.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Field biologists use ___ reasoning to spot seasonal bird patterns.",
+      "clozeDistractors": [
+        "criteria",
+        "rational"
+      ]
+    },
+    {
+      "word": "counterargument",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A thoughtful opposing viewpoint testing the strength of your claim.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Addressing the strongest ___ makes your essay twice as persuasive.",
+      "clozeDistractors": [
+        "distinguish",
+        "criteria"
+      ]
+    },
+    {
+      "word": "scrutiny",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Close, thorough, skeptical examination leaving no stone unturned.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Honest claims welcome rigorous public ___.",
+      "clozeDistractors": [
+        "counterargument",
+        "inductive"
+      ]
+    },
+    {
+      "word": "lucid",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Crystal clear, effortlessly intelligible, and free of mental fog.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "His ___ explanation made quantum tunneling intuitive in five minutes.",
+      "clozeDistractors": [
+        "premise",
+        "fallacy"
+      ]
+    }
+  ]
+}

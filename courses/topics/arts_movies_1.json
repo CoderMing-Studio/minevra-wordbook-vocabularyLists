@@ -1,0 +1,261 @@
+{
+  "id": "arts_movies_1",
+  "title": "Movies, TV & Music 1",
+  "subtitle": "Screens, actors, songs, concerts, and everyday entertainment",
+  "level": "A1–A2",
+  "illustration": "arts_media",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "movie",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A full-length motion picture story shown in theaters or at home.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Let's watch a heartwarming animated ___ together tonight.",
+      "clozeDistractors": [
+        "director",
+        "episode"
+      ]
+    },
+    {
+      "word": "actor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A performer portraying a character on film, television, or stage.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The lead ___ practiced sign language for months before filming.",
+      "clozeDistractors": [
+        "song",
+        "concert"
+      ]
+    },
+    {
+      "word": "director",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The creative leader guiding actors, cameras, and a film's vision.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ filmed the entire sunset scene in one unbroken shot.",
+      "clozeDistractors": [
+        "concert",
+        "ticket"
+      ]
+    },
+    {
+      "word": "episode",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "One individual installment in a multi-part television series.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "That cliffhanger ___ left everyone talking the next morning.",
+      "clozeDistractors": [
+        "chorus",
+        "applause"
+      ]
+    },
+    {
+      "word": "season",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A full scheduled batch of linked episodes released together.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The documentary's second ___ explores deep polar oceans.",
+      "clozeDistractors": [
+        "trailer",
+        "episode"
+      ]
+    },
+    {
+      "word": "song",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A short musical piece combining melody and sung lyrics.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "That cheerful folk ___ instantly gets everyone humming.",
+      "clozeDistractors": [
+        "channel",
+        "album"
+      ]
+    },
+    {
+      "word": "singer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A vocalist performing songs live or in a recording studio.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The jazz ___'s warm voice filled the tiny candlelit club.",
+      "clozeDistractors": [
+        "movie",
+        "trailer"
+      ]
+    },
+    {
+      "word": "band",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A group of musicians performing songs together.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A lively brass ___ marched joyfully down the festival avenue.",
+      "clozeDistractors": [
+        "episode",
+        "celebrity"
+      ]
+    },
+    {
+      "word": "concert",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A live musical performance played before an audience.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Hearing a symphony ___ outdoors beneath summer stars is unforgettable.",
+      "clozeDistractors": [
+        "singer",
+        "season"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'a concert'?",
+        "correct": [
+          "attend",
+          "perform at"
+        ],
+        "wrong": [
+          "iron",
+          "chew"
+        ]
+      }
+    },
+    {
+      "word": "album",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A curated collection of musical tracks released together.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her debut acoustic ___ blends classical cello with folk tunes.",
+      "clozeDistractors": [
+        "lyrics",
+        "ticket"
+      ]
+    },
+    {
+      "word": "lyrics",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The written words sung along with a song's melody.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Reading foreign ___ is a fun way to pick up new idioms.",
+      "clozeDistractors": [
+        "ticket",
+        "subtitle"
+      ]
+    },
+    {
+      "word": "chorus",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The catchy repeated main refrain of a song.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The entire stadium sang the uplifting ___ word for word.",
+      "clozeDistractors": [
+        "popcorn",
+        "movie"
+      ]
+    },
+    {
+      "word": "stage",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The raised platform where actors or musicians perform.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Golden spotlights dimmed softly across the theater ___.",
+      "clozeDistractors": [
+        "celebrity",
+        "song"
+      ]
+    },
+    {
+      "word": "ticket",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A pass granting admission to a cinema, show, or concert.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Book your balcony ___ early before the premiere sells out.",
+      "clozeDistractors": [
+        "director",
+        "lyrics"
+      ]
+    },
+    {
+      "word": "trailer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A brief exciting preview clip advertising an upcoming movie.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The mystery film's ___ gave away zero plot spoilers.",
+      "clozeDistractors": [
+        "song",
+        "popcorn"
+      ]
+    },
+    {
+      "word": "subtitle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Translated captions displayed along the bottom of a screen.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Watching films with English ___s sharpens listening rapidly.",
+      "clozeDistractors": [
+        "concert",
+        "actor"
+      ]
+    },
+    {
+      "word": "popcorn",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Light puffed corn kernels loved as a classic movie snack.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The lobby smelled irresistibly of freshly buttered ___.",
+      "clozeDistractors": [
+        "chorus",
+        "singer"
+      ]
+    },
+    {
+      "word": "channel",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A television broadcast network or online video creator feed.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Our favorite astronomy ___ streams live telescope views weekly.",
+      "clozeDistractors": [
+        "trailer",
+        "chorus"
+      ]
+    },
+    {
+      "word": "applause",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Enthusiastic clapping thanking performers after a show.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Thunderous ___ brought the pianist back for two encores.",
+      "clozeDistractors": [
+        "channel",
+        "popcorn"
+      ]
+    },
+    {
+      "word": "celebrity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A widely recognized public figure in film, music, or sports.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Despite being a global ___, he still rides the local subway.",
+      "clozeDistractors": [
+        "actor",
+        "director"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": "lang_opposites",
+  "title": "Basic Adjectives & Opposites",
+  "subtitle": "Essential paired descriptive words for size, speed, mood, and quality",
+  "level": "A0–A2",
+  "illustration": "everyday_basics",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "ancient",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Extremely old, dating back many centuries.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Tourists marveled at the ___ stone theater still standing intact.",
+      "clozeDistractors": [
+        "bright",
+        "dim"
+      ],
+      "oddOneOut": {
+        "words": [
+          "ancient",
+          "old",
+          "antique",
+          "brand-new"
+        ],
+        "odd": "brand-new",
+        "reason": "'Brand-new' means freshly made, the opposite of ancient."
+      }
+    },
+    {
+      "word": "modern",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Up-to-date, contemporary, and built with current styles.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sleek glass bridges give the harbor a bright ___ silhouette.",
+      "clozeDistractors": [
+        "narrow",
+        "shallow"
+      ]
+    },
+    {
+      "word": "bright",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Filled with cheerful clear light or vivid color.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Pull open the curtains to let the ___ morning sunshine in.",
+      "clozeDistractors": [
+        "shallow",
+        "empty"
+      ]
+    },
+    {
+      "word": "dim",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Faintly lit and hard to see clearly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Reading tiny print in a ___ room tires your eyes quickly.",
+      "clozeDistractors": [
+        "lightweight",
+        "loud"
+      ]
+    },
+    {
+      "word": "wide",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Measuring a generous broad distance from side to side.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Shaded oak trees lined the ___ pedestrian boulevard.",
+      "clozeDistractors": [
+        "generous",
+        "dim"
+      ]
+    },
+    {
+      "word": "narrow",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Slender and tight with little space between edges.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Carefully steer your bicycle along the ___ cobblestone lane.",
+      "clozeDistractors": [
+        "sturdy",
+        "deep"
+      ]
+    },
+    {
+      "word": "smooth",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Completely even, silky, and free of rough bumps.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ocean waves polished the pebbles until every stone felt ___.",
+      "clozeDistractors": [
+        "ancient",
+        "generous"
+      ]
+    },
+    {
+      "word": "rough",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Uneven, coarse, or bumpy to the touch.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Pine bark feels ___ compared to silky birch bark.",
+      "clozeDistractors": [
+        "dim",
+        "silent"
+      ]
+    },
+    {
+      "word": "shallow",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Measuring only a small depth from surface to bottom.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Toddlers splashed safely in the warm ___ edge of the bay.",
+      "clozeDistractors": [
+        "smooth",
+        "wide"
+      ]
+    },
+    {
+      "word": "deep",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Extending far downward beneath the surface.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sapphire-blue water signaled the harbor channel grew suddenly ___.",
+      "clozeDistractors": [
+        "heavy",
+        "empty"
+      ]
+    },
+    {
+      "word": "heavy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having great weight and hard to lift easily.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Two neighbors teamed up to carry the ___ oak dresser.",
+      "clozeDistractors": [
+        "empty",
+        "stingy"
+      ]
+    },
+    {
+      "word": "lightweight",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Weighing very little and effortless to carry.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Pack a ___ rain jacket that folds neatly into your pocket.",
+      "clozeDistractors": [
+        "fragile",
+        "ancient"
+      ]
+    },
+    {
+      "word": "crowded",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Packed tightly with many people leaving little elbow room.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The night market grew delightfully lively and ___ by eight.",
+      "clozeDistractors": [
+        "silent",
+        "narrow"
+      ]
+    },
+    {
+      "word": "empty",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Containing nobody or nothing inside.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "At sunrise the golden beach stretched peacefully ___.",
+      "clozeDistractors": [
+        "bright",
+        "heavy"
+      ]
+    },
+    {
+      "word": "generous",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Warmly willing to share time, kindness, or gifts freely.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Our ___ host sent everyone home with jars of fig jam.",
+      "clozeDistractors": [
+        "narrow",
+        "fragile"
+      ]
+    },
+    {
+      "word": "stingy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Unwilling to share or spend even a tiny fair amount.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Don't be ___ with honest praise when teammates shine.",
+      "clozeDistractors": [
+        "shallow",
+        "modern"
+      ]
+    },
+    {
+      "word": "fragile",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Delicate and easily cracked or shattered if dropped.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Wrap each ___ teacup in soft paper before moving.",
+      "clozeDistractors": [
+        "lightweight",
+        "smooth"
+      ]
+    },
+    {
+      "word": "sturdy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Solidly built, tough, and able to withstand heavy use.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A ___ wooden workbench can serve a family for fifty years.",
+      "clozeDistractors": [
+        "generous",
+        "lightweight"
+      ]
+    },
+    {
+      "word": "loud",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Producing high strong sound volume.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cheerful ___ applause echoed through the auditorium.",
+      "clozeDistractors": [
+        "sturdy",
+        "fragile"
+      ]
+    },
+    {
+      "word": "silent",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Completely quiet with zero audible noise.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Fresh snowfall turned the pine forest magically ___.",
+      "clozeDistractors": [
+        "modern",
+        "bright"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "id": "arts_books",
+  "title": "Books, Reading & Storytelling",
+  "subtitle": "Novels, plots, characters, libraries, and publishing",
+  "level": "B1–C1",
+  "illustration": "arts_media",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "novel",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A full-length fictional prose narrative exploring lives and worlds.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She stayed awake past midnight finishing the mystery ___.",
+      "clozeDistractors": [
+        "chapter",
+        "plot"
+      ]
+    },
+    {
+      "word": "author",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The creative writer who composes a book, story, or poem.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ stayed after the talk to sign readers' worn paperbacks.",
+      "clozeDistractors": [
+        "narrator",
+        "poetry"
+      ]
+    },
+    {
+      "word": "chapter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A major numbered section dividing a book's narrative.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Just one more ___ turned into reading until two in the morning.",
+      "clozeDistractors": [
+        "poetry",
+        "manuscript"
+      ]
+    },
+    {
+      "word": "plot",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The connected sequence of events driving a story forward.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An unexpected twist in act two flipped the entire ___.",
+      "clozeDistractors": [
+        "bestseller",
+        "cliffhanger"
+      ]
+    },
+    {
+      "word": "protagonist",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The central main character whose journey anchors the story.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every reader rooted fiercely for the curious young ___.",
+      "clozeDistractors": [
+        "edition",
+        "plot"
+      ],
+      "oddOneOut": {
+        "words": [
+          "protagonist",
+          "hero",
+          "narrator",
+          "index"
+        ],
+        "odd": "index",
+        "reason": "'Index' is a reference listing at the back, not a story role."
+      }
+    },
+    {
+      "word": "narrator",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The voice telling and shaping how we perceive the story.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An unreliable ___ makes rereading the mystery twice as fun.",
+      "clozeDistractors": [
+        "epilogue",
+        "biography"
+      ],
+      "wordFormation": {
+        "root": "NARRATE",
+        "sentence": "Clear crisp ___ makes audiobooks effortless to follow.",
+        "answer": "narration"
+      }
+    },
+    {
+      "word": "setting",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The historical time, landscape, and atmosphere where a tale unfolds.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Foggy nineteenth-century harbor docks created a moody ___.",
+      "clozeDistractors": [
+        "novel",
+        "edition"
+      ]
+    },
+    {
+      "word": "dialogue",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Spoken conversation exchanged between characters on the page.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Natural sharp ___ reveals personality faster than long exposition.",
+      "clozeDistractors": [
+        "plot",
+        "page-turner"
+      ]
+    },
+    {
+      "word": "poetry",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Rhythmic compressed literary art using imagery, sound, and meter.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Reading one brief poem each morning builds a love for ___.",
+      "clozeDistractors": [
+        "setting",
+        "protagonist"
+      ]
+    },
+    {
+      "word": "biography",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The true documented life story of a person written by another.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "That scientist's ___ reads like an edge-of-your-seat thriller.",
+      "clozeDistractors": [
+        "memoir",
+        "manuscript"
+      ]
+    },
+    {
+      "word": "memoir",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A personal narrative written from the author's own lived memories.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her warm culinary ___ wove family recipes into childhood tales.",
+      "clozeDistractors": [
+        "manuscript",
+        "anthology"
+      ]
+    },
+    {
+      "word": "bestseller",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A widely loved book selling rapidly across bookstores.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Independent bookshop recommendations turned it into a surprise ___.",
+      "clozeDistractors": [
+        "prologue",
+        "novel"
+      ]
+    },
+    {
+      "word": "publisher",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A house that edits, designs, prints, and distributes books.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "After seven rejections, a passionate small ___ championed the manuscript.",
+      "clozeDistractors": [
+        "page-turner",
+        "narrator"
+      ]
+    },
+    {
+      "word": "manuscript",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An author's unpublished draft text submitted before printing.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She spent six winter months polishing her 90,000-word ___.",
+      "clozeDistractors": [
+        "chapter",
+        "memoir"
+      ]
+    },
+    {
+      "word": "edition",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A specific printed release or revised version of a book.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The anniversary hardcover ___ features newly painted maps.",
+      "clozeDistractors": [
+        "narrator",
+        "prologue"
+      ]
+    },
+    {
+      "word": "anthology",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A curated volume gathering stories or poems from many writers.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "This autumn ___ showcases young voices from twelve cities.",
+      "clozeDistractors": [
+        "poetry",
+        "author"
+      ]
+    },
+    {
+      "word": "prologue",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An introductory scene setting mood or backstory before chapter one.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A haunting two-page ___ foreshadowed the storm ahead.",
+      "clozeDistractors": [
+        "bestseller",
+        "setting"
+      ]
+    },
+    {
+      "word": "epilogue",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A brief closing section revealing characters' fates years later.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The tender ___ tied up every lingering question gracefully.",
+      "clozeDistractors": [
+        "edition",
+        "bestseller"
+      ]
+    },
+    {
+      "word": "cliffhanger",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A suspenseful ending cutting off right at a peak of tension.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Leaving chapter twelve on a ___ guarantees readers keep turning pages.",
+      "clozeDistractors": [
+        "epilogue",
+        "prologue"
+      ]
+    },
+    {
+      "word": "page-turner",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An irresistibly gripping book you simply cannot put down.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "His alpine rescue story was an absolute weekend ___.",
+      "clozeDistractors": [
+        "author",
+        "chapter"
+      ]
+    }
+  ]
+}

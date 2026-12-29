@@ -1,0 +1,271 @@
+{
+  "id": "society_law_courts",
+  "title": "Law, Courts & Justice",
+  "subtitle": "Judges, trials, rights, contracts, and the rule of law",
+  "level": "B2–C1",
+  "illustration": "society_law",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "judge",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An impartial judicial official presiding over courtroom proceedings.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ reminded both sides to keep arguments strictly relevant.",
+      "clozeDistractors": [
+        "verdict",
+        "trial"
+      ]
+    },
+    {
+      "word": "jury",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sworn panel of citizens weighing facts to reach a verdict.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Twelve members of the ___ deliberated carefully for two days.",
+      "clozeDistractors": [
+        "defense",
+        "appeal"
+      ]
+    },
+    {
+      "word": "verdict",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The formal final decision of guilt or innocence in a trial.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Silence fell across the courtroom before the ___ was read.",
+      "clozeDistractors": [
+        "appeal",
+        "precedent"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'a verdict'?",
+        "correct": [
+          "reach",
+          "deliver"
+        ],
+        "wrong": [
+          "bake",
+          "swim"
+        ]
+      }
+    },
+    {
+      "word": "trial",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A formal public court examination of evidence and testimony.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every accused citizen holds the right to a fair timely ___.",
+      "clozeDistractors": [
+        "lawsuit",
+        "perjury"
+      ]
+    },
+    {
+      "word": "prosecutor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The public attorney presenting criminal charges on society's behalf.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ outlined the timeline clearly using verified receipts.",
+      "clozeDistractors": [
+        "bail",
+        "trial"
+      ]
+    },
+    {
+      "word": "defense",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The legal team representing and protecting the accused person.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ attorney cross-examined the witness calmly.",
+      "clozeDistractors": [
+        "jurisdiction",
+        "constitution"
+      ]
+    },
+    {
+      "word": "testimony",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Formal spoken statements delivered under oath in court.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her calm eyewitness ___ clarified what truly happened at noon.",
+      "clozeDistractors": [
+        "judge",
+        "bail"
+      ]
+    },
+    {
+      "word": "sentence",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The official punishment ordered by a court after conviction.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Community service was chosen as a constructive first-time ___.",
+      "clozeDistractors": [
+        "trial",
+        "justice"
+      ]
+    },
+    {
+      "word": "appeal",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A formal request asking a higher court to review a ruling.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "New DNA findings prompted the supreme court to grant an ___.",
+      "clozeDistractors": [
+        "testimony",
+        "prosecutor"
+      ]
+    },
+    {
+      "word": "constitution",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A nation's supreme foundational law protecting citizens' rights.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Independent courts guard free expression under the ___.",
+      "clozeDistractors": [
+        "statute",
+        "precedent"
+      ],
+      "wordFormation": {
+        "root": "CONSTITUTION",
+        "sentence": "Judges ruled the abrupt curfew un___.",
+        "answer": "constitutional"
+      }
+    },
+    {
+      "word": "statute",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A formal written law enacted by a national or local legislature.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Consumer protection ___s guarantee clear two-year warranties.",
+      "clozeDistractors": [
+        "precedent",
+        "acquit"
+      ]
+    },
+    {
+      "word": "lawsuit",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A civil court claim filed to resolve a dispute or seek damages.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Both firms settled the patent ___ amicably through mediation.",
+      "clozeDistractors": [
+        "liability",
+        "judge"
+      ]
+    },
+    {
+      "word": "mediation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Guided voluntary negotiation helping disputing sides agree out of court.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Neighborhood ___ resolved the boundary fence issue peacefully.",
+      "clozeDistractors": [
+        "justice",
+        "defense"
+      ]
+    },
+    {
+      "word": "precedent",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An earlier court ruling guiding how similar future cases are decided.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "That landmark environmental decision set a lasting legal ___.",
+      "clozeDistractors": [
+        "verdict",
+        "statute"
+      ]
+    },
+    {
+      "word": "bail",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A refundable court deposit allowing release while awaiting trial.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Because he posed zero flight risk, the judge set modest ___.",
+      "clozeDistractors": [
+        "defense",
+        "liability"
+      ]
+    },
+    {
+      "word": "acquit",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To formally declare a defendant not guilty after trial.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Lack of credible proof led the court to ___ him completely.",
+      "clozeDistractors": [
+        "appeal",
+        "jury"
+      ],
+      "wordFormation": {
+        "root": "ACQUIT",
+        "sentence": "His family wept with relief upon hearing the ___.",
+        "answer": "acquittal"
+      }
+    },
+    {
+      "word": "liability",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Legal responsibility for harm, negligence, or broken contracts.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Clear safety signage helps define premises ___ fairly.",
+      "clozeDistractors": [
+        "lawsuit",
+        "testimony"
+      ]
+    },
+    {
+      "word": "jurisdiction",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The official geographic or legal authority of a specific court.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Maritime disputes fall under international admiralty ___.",
+      "clozeDistractors": [
+        "bail",
+        "lawsuit"
+      ]
+    },
+    {
+      "word": "perjury",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The serious offense of deliberately lying while under court oath.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Witnesses swear solemnly to tell the truth under penalty of ___.",
+      "clozeDistractors": [
+        "jurisdiction",
+        "liability"
+      ]
+    },
+    {
+      "word": "justice",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Fair, impartial, principled treatment upheld equally for all.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Equal access to counsel is the cornerstone of true ___.",
+      "clozeDistractors": [
+        "jury",
+        "verdict"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "id": "society_holidays",
+  "title": "Holidays, Culture & Traditions",
+  "subtitle": "Festivals, heritage, celebrations, and timeless customs",
+  "level": "A2–B1",
+  "illustration": "society_law",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "tradition",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A beloved custom passed down happily across generations.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Baking spiced bread on New Year's Eve is our family ___.",
+      "clozeDistractors": [
+        "custom",
+        "heritage"
+      ],
+      "wordFormation": {
+        "root": "TRADITION",
+        "sentence": "Folk dancers wore vibrant ___ costumes.",
+        "answer": "traditional"
+      }
+    },
+    {
+      "word": "festival",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A joyful public celebration honoring music, harvest, or culture.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Thousands of paper lanterns glowed across the autumn ___.",
+      "clozeDistractors": [
+        "parade",
+        "feast"
+      ]
+    },
+    {
+      "word": "custom",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A widely shared polite habit or social practice in a culture.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Offering warm tea immediately to guests is a cherished ___.",
+      "clozeDistractors": [
+        "feast",
+        "souvenir"
+      ]
+    },
+    {
+      "word": "heritage",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Valuable historic buildings, languages, and crafts inherited from ancestors.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Restoring wooden harbor homes protects coastal architectural ___.",
+      "clozeDistractors": [
+        "ritual",
+        "celebrate"
+      ]
+    },
+    {
+      "word": "ceremony",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A formal dignified public event marking an important milestone.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Candlelight filled the courtyard during the graduation ___.",
+      "clozeDistractors": [
+        "toast",
+        "heritage"
+      ]
+    },
+    {
+      "word": "parade",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A colorful festive procession of musicians and floats down a street.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Children waved tiny flags as the brass ___ marched past.",
+      "clozeDistractors": [
+        "ancestor",
+        "folklore"
+      ]
+    },
+    {
+      "word": "fireworks",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Brilliant bursts of colorful light sparkling across the night sky.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Midnight ___ reflected shimmering colors onto the calm bay.",
+      "clozeDistractors": [
+        "tradition",
+        "toast"
+      ]
+    },
+    {
+      "word": "hospitality",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Warm generous welcome extended cheerfully to travelers and guests.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Small mountain villages are famous for heartfelt ___.",
+      "clozeDistractors": [
+        "heritage",
+        "commemorate"
+      ]
+    },
+    {
+      "word": "feast",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A generous celebratory meal shared around a lively table.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Relatives gathered from four towns for the harvest ___.",
+      "clozeDistractors": [
+        "fireworks",
+        "ceremony"
+      ]
+    },
+    {
+      "word": "folklore",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Traditional spoken tales, legends, and proverbs of a community.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Wise clever foxes appear frequently in regional ___.",
+      "clozeDistractors": [
+        "costume",
+        "souvenir"
+      ]
+    },
+    {
+      "word": "costume",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Special festive or historic attire worn for performances or holidays.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Embroidered velvet ___s brightened the spring folk dance.",
+      "clozeDistractors": [
+        "souvenir",
+        "greeting"
+      ]
+    },
+    {
+      "word": "ritual",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A meaningful repeated act performed in a special calm way.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Grinding fresh coffee slowly is his peaceful Sunday morning ___.",
+      "clozeDistractors": [
+        "diversity",
+        "tradition"
+      ]
+    },
+    {
+      "word": "anniversary",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The yearly return of a memorable milestone date.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They planted an olive tree to celebrate their tenth ___.",
+      "clozeDistractors": [
+        "commemorate",
+        "parade"
+      ]
+    },
+    {
+      "word": "souvenir",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small meaningful keepsake brought home from a journey.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She bought a hand-painted ceramic tile as a Lisbon ___.",
+      "clozeDistractors": [
+        "custom",
+        "costume"
+      ]
+    },
+    {
+      "word": "toast",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Raising glasses together with warm words wishing good health.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The grandfather offered a joyful ___ to friendship and peace.",
+      "clozeDistractors": [
+        "parade",
+        "diversity"
+      ]
+    },
+    {
+      "word": "greeting",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Polite welcoming words or gestures shared upon meeting.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Learning a local ___ immediately brings warm smiles abroad.",
+      "clozeDistractors": [
+        "feast",
+        "festival"
+      ]
+    },
+    {
+      "word": "diversity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Rich variety of backgrounds, languages, and traditions living together.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Neighborhood street markets celebrate joyful culinary ___.",
+      "clozeDistractors": [
+        "ritual",
+        "fireworks"
+      ],
+      "wordFormation": {
+        "root": "DIVERSE",
+        "sentence": "Cultural ___ makes cities vibrant and creative.",
+        "answer": "diversity"
+      }
+    },
+    {
+      "word": "ancestor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A family forebear from earlier generations long before you.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Old sepia letters told how her ___s crossed the mountains.",
+      "clozeDistractors": [
+        "toast",
+        "ritual"
+      ]
+    },
+    {
+      "word": "celebrate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To honor a happy occasion together with joy and warmth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Friends gathered at the terrace cafe to ___ her new book.",
+      "clozeDistractors": [
+        "ancestor",
+        "diversity"
+      ],
+      "wordFormation": {
+        "root": "CELEBRATE",
+        "sentence": "Music echoed long into the evening ___.",
+        "answer": "celebration"
+      }
+    },
+    {
+      "word": "commemorate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To honor and remember an important person or historical day.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A quiet stone fountain was built to ___ local sailors.",
+      "clozeDistractors": [
+        "festival",
+        "custom"
+      ]
+    }
+  ]
+}

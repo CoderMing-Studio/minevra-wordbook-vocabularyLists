@@ -1,0 +1,250 @@
+{
+  "id": "lang_countries",
+  "title": "Personal Information, Countries & Nationalities",
+  "subtitle": "Introductions, languages, hometowns, and global origins",
+  "level": "A0–A2",
+  "illustration": "everyday_basics",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "nationality",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The country of citizenship or national origin you belong to.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Please write your full name and ___ on the hotel card.",
+      "clozeDistractors": [
+        "language",
+        "passport"
+      ]
+    },
+    {
+      "word": "hometown",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The city or village where you grew up as a child.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every summer he loves returning to his coastal ___.",
+      "clozeDistractors": [
+        "birthday",
+        "turkish"
+      ]
+    },
+    {
+      "word": "language",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The spoken and written system of words used by a people.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Speaking a second ___ opens doors to whole new worlds.",
+      "clozeDistractors": [
+        "turkish",
+        "german"
+      ]
+    },
+    {
+      "word": "passport",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An official travel booklet verifying your identity across borders.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Keep your ___ safely tucked inside your zipped pocket.",
+      "clozeDistractors": [
+        "japanese",
+        "foreign"
+      ]
+    },
+    {
+      "word": "address",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The exact street, number, and city locating a home or office.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Double-check the postal ___ before mailing the parcel.",
+      "clozeDistractors": [
+        "spanish",
+        "passport"
+      ]
+    },
+    {
+      "word": "birthday",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The yearly anniversary of the day you were born.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Friends surprised her with a lemon cake on her ___.",
+      "clozeDistractors": [
+        "egyptian",
+        "british"
+      ]
+    },
+    {
+      "word": "surname",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Your shared family last name printed on official records.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Please spell your ___ slowly so I type it accurately.",
+      "clozeDistractors": [
+        "nationality",
+        "spanish"
+      ]
+    },
+    {
+      "word": "occupation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Your regular job, craft, or professional field of work.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Under ___, she proudly wrote 'marine biologist'.",
+      "clozeDistractors": [
+        "passport",
+        "bilingual"
+      ]
+    },
+    {
+      "word": "turkish",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Belonging to Türkiye, its rich heritage, or its language.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A warm cup of ___ tea pairs wonderfully with simit.",
+      "clozeDistractors": [
+        "surname",
+        "address"
+      ]
+    },
+    {
+      "word": "british",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Relating to the United Kingdom, its people, or accents.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She enjoys reading classic ___ mystery novels on rainy nights.",
+      "clozeDistractors": [
+        "american",
+        "german"
+      ]
+    },
+    {
+      "word": "american",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Relating to the United States, its culture, or people.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Jazz is a celebrated ___ musical tradition loved worldwide.",
+      "clozeDistractors": [
+        "german",
+        "italian"
+      ]
+    },
+    {
+      "word": "japanese",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Belonging to Japan, its graceful crafts, or its language.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He practiced writing clean ___ kanji every morning.",
+      "clozeDistractors": [
+        "brazilian",
+        "nationality"
+      ]
+    },
+    {
+      "word": "french",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Relating to France, its cuisine, cinema, or language.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Fresh butter croissants are an iconic ___ bakery treat.",
+      "clozeDistractors": [
+        "bilingual",
+        "birthday"
+      ]
+    },
+    {
+      "word": "german",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Relating to Germany, its engineering, or its language.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Learning ___ compound nouns feels like snapping Lego bricks.",
+      "clozeDistractors": [
+        "language",
+        "american"
+      ]
+    },
+    {
+      "word": "spanish",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Belonging to Spain or the global Spanish-speaking world.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Over five hundred million people speak ___ across continents.",
+      "clozeDistractors": [
+        "birthday",
+        "brazilian"
+      ]
+    },
+    {
+      "word": "italian",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Relating to Italy, its Renaissance art, food, or language.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Musical tempo marks like 'allegro' come directly from ___.",
+      "clozeDistractors": [
+        "turkish",
+        "hometown"
+      ]
+    },
+    {
+      "word": "brazilian",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Relating to Brazil, its samba music, rainforests, or people.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Lively ___ bossa nova drifted softly from the corner cafe.",
+      "clozeDistractors": [
+        "japanese",
+        "surname"
+      ]
+    },
+    {
+      "word": "egyptian",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Relating to Egypt, the Nile, or its timeless ancient monuments.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ancient ___ builders aligned pyramids with astonishing precision.",
+      "clozeDistractors": [
+        "spanish",
+        "japanese"
+      ]
+    },
+    {
+      "word": "foreign",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Originating from or located in a country outside your own.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Watching ___ films introduces you to wonderful new cuisines.",
+      "clozeDistractors": [
+        "egyptian",
+        "brazilian"
+      ]
+    },
+    {
+      "word": "bilingual",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Able to speak and understand two languages comfortably.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Growing up ___ lets children switch effortlessly between languages.",
+      "clozeDistractors": [
+        "hometown",
+        "language"
+      ]
+    }
+  ]
+}

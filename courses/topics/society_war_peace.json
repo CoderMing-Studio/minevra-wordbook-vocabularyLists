@@ -1,0 +1,281 @@
+{
+  "id": "society_war_peace",
+  "title": "War, Military & Peace",
+  "subtitle": "Conflict, defense, treaties, ceasefires, and lasting peace",
+  "level": "B2–C2",
+  "illustration": "society_law",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "conflict",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A serious armed clash or deep struggle between opposing sides.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Early mediation aims to prevent local friction from becoming armed ___.",
+      "clozeDistractors": [
+        "peacekeeping",
+        "truce"
+      ]
+    },
+    {
+      "word": "ceasefire",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An agreed temporary halt to active fighting allowing talks or aid.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Medical teams rushed supplies across during the seventy-two-hour ___.",
+      "clozeDistractors": [
+        "civilian",
+        "strategy"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'a ceasefire'?",
+        "correct": [
+          "declare",
+          "broker"
+        ],
+        "wrong": [
+          "bake",
+          "swim"
+        ]
+      }
+    },
+    {
+      "word": "peacekeeping",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Neutral international missions separating sides and safeguarding civilians.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Blue-helmet ___ units monitored the buffer zone calmly.",
+      "clozeDistractors": [
+        "strategy",
+        "besiege"
+      ]
+    },
+    {
+      "word": "truce",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A mutual pause in hostilities agreed upon between warring parties.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Soldiers famously laid down arms during the 1914 Christmas ___.",
+      "clozeDistractors": [
+        "armistice",
+        "pact"
+      ]
+    },
+    {
+      "word": "veteran",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Someone who has served in the armed forces and returned to civilian life.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Neighbors honored the elderly ___'s stories of resilience.",
+      "clozeDistractors": [
+        "neutral",
+        "truce"
+      ]
+    },
+    {
+      "word": "civilian",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An ordinary non-military citizen who must be protected in war.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "International treaties strictly prohibit targeting ___ hospitals.",
+      "clozeDistractors": [
+        "blockade",
+        "reconnaissance"
+      ],
+      "oddOneOut": {
+        "words": [
+          "soldier",
+          "general",
+          "admiral",
+          "civilian"
+        ],
+        "odd": "civilian",
+        "reason": "'Civilian' is an ordinary non-military person, unlike the military ranks."
+      }
+    },
+    {
+      "word": "evacuate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To move people swiftly out of danger to a safe shelter.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ferries worked nonstop to ___ coastal families ahead of the blast.",
+      "clozeDistractors": [
+        "conflict",
+        "neutral"
+      ],
+      "wordFormation": {
+        "root": "EVACUATE",
+        "sentence": "Calm drills made the school ___ smooth and orderly.",
+        "answer": "evacuation"
+      }
+    },
+    {
+      "word": "fortress",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A massively fortified hilltop or harbor stronghold built for defense.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Centuries later, tourists walk peacefully along the stone ___ ramparts.",
+      "clozeDistractors": [
+        "truce",
+        "harmony"
+      ]
+    },
+    {
+      "word": "strategy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "High-level overarching planning guiding long-term goals.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Diplomacy paired with economic recovery built a lasting peace ___.",
+      "clozeDistractors": [
+        "evacuate",
+        "veteran"
+      ]
+    },
+    {
+      "word": "reconnaissance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Careful scouting gathering accurate terrain or safety intelligence.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Drones performed storm ___ before rescue helicopters launched.",
+      "clozeDistractors": [
+        "casualty",
+        "besiege"
+      ]
+    },
+    {
+      "word": "casualty",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person injured or killed in warfare or a major disaster.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Early warning sirens helped prevent a single ___ during the quake.",
+      "clozeDistractors": [
+        "besiege",
+        "reconstruct"
+      ]
+    },
+    {
+      "word": "armistice",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A formal signed agreement ending active combat across a front.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Bells rang across cities the morning the 1918 ___ took effect.",
+      "clozeDistractors": [
+        "conscription",
+        "conflict"
+      ]
+    },
+    {
+      "word": "reconciliation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Healing deep historical wounds to rebuild shared trust after conflict.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Truth commissions paved the road toward national ___.",
+      "clozeDistractors": [
+        "harmony",
+        "civilian"
+      ]
+    },
+    {
+      "word": "besiege",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To surround a fortified town cutting off roads and supplies.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "In ancient times, armies would ___ walled ports for months.",
+      "clozeDistractors": [
+        "peacekeeping",
+        "casualty"
+      ]
+    },
+    {
+      "word": "neutral",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Choosing not to take sides in an armed dispute between others.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Switzerland served as a ___ host for humanitarian prisoner talks.",
+      "clozeDistractors": [
+        "civilian",
+        "conscription"
+      ]
+    },
+    {
+      "word": "reconstruct",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To rebuild homes, bridges, and schools devastated by war.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Architects teamed with locals to ___ the historic stone bridge.",
+      "clozeDistractors": [
+        "strategy",
+        "ceasefire"
+      ],
+      "wordFormation": {
+        "root": "RECONSTRUCT",
+        "sentence": "Postwar ___ focused first on clean water and schools.",
+        "answer": "reconstruction"
+      }
+    },
+    {
+      "word": "conscription",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Mandatory legal enlistment into national military service.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Many countries gradually transitioned from ___ to volunteer forces.",
+      "clozeDistractors": [
+        "armistice",
+        "evacuate"
+      ]
+    },
+    {
+      "word": "blockade",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Blocking ships or cargo from entering or leaving a port or coast.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A naval ___ halted wheat shipments across the narrow sea.",
+      "clozeDistractors": [
+        "neutral",
+        "armistice"
+      ]
+    },
+    {
+      "word": "pact",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A solemn mutual pledge or agreement between nations or leaders.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Both neighboring cities signed a non-aggression and trade ___.",
+      "clozeDistractors": [
+        "blockade",
+        "conscription"
+      ]
+    },
+    {
+      "word": "harmony",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Enduring peaceful stability built on justice and mutual dignity.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Generations of European neighbors transformed rivalry into lasting ___.",
+      "clozeDistractors": [
+        "ceasefire",
+        "peacekeeping"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "id": "lang_collocations",
+  "title": "Collocations",
+  "subtitle": "Natural native word partnerships that make your English sound effortless",
+  "level": "A2–C2",
+  "illustration": "phrases_expressions",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "make a decision",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "To settle clearly on one chosen path after thinking.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Take a quiet walk before you ___ about relocating.",
+      "clozeDistractors": [
+        "heavy rain",
+        "strong coffee"
+      ],
+      "collocations": {
+        "prompt": "Which verb naturally pairs with 'a decision'?",
+        "correct": [
+          "make",
+          "reach"
+        ],
+        "wrong": [
+          "do",
+          "cook"
+        ]
+      }
+    },
+    {
+      "word": "do homework",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "To complete assigned school exercises outside class.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Students ___ far faster with their phones in another room.",
+      "clozeDistractors": [
+        "take a break",
+        "keep a promise"
+      ],
+      "collocations": {
+        "prompt": "Which verb naturally pairs with 'homework'?",
+        "correct": [
+          "do",
+          "finish"
+        ],
+        "wrong": [
+          "make",
+          "bake"
+        ]
+      }
+    },
+    {
+      "word": "heavy rain",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "Dense intense rainfall pouring steadily from dark clouds.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Drivers slowed safely as ___ swept across the coastal highway.",
+      "clozeDistractors": [
+        "keep a promise",
+        "break a record"
+      ],
+      "collocations": {
+        "prompt": "Which adjective naturally pairs with 'rain'?",
+        "correct": [
+          "heavy",
+          "torrential"
+        ],
+        "wrong": [
+          "strong",
+          "tall"
+        ]
+      }
+    },
+    {
+      "word": "strong coffee",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "Rich bold dark coffee brewed with intense flavor.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A tiny cup of ___ awakened the sleepy morning train.",
+      "clozeDistractors": [
+        "bright future",
+        "bear in mind"
+      ],
+      "collocations": {
+        "prompt": "Which adjective naturally pairs with 'coffee'?",
+        "correct": [
+          "strong",
+          "fresh"
+        ],
+        "wrong": [
+          "heavy",
+          "loud"
+        ]
+      }
+    },
+    {
+      "word": "make a mistake",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "To unintentionally get something wrong while learning.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Never fear to ___—every correction wires stronger memory!",
+      "clozeDistractors": [
+        "gain experience",
+        "strong coffee"
+      ],
+      "collocations": {
+        "prompt": "Which verb naturally pairs with 'a mistake'?",
+        "correct": [
+          "make",
+          "correct"
+        ],
+        "wrong": [
+          "do",
+          "build"
+        ]
+      }
+    },
+    {
+      "word": "take a break",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "To pause work briefly so your eyes and mind refresh.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Step onto the balcony every hour to ___ and stretch.",
+      "clozeDistractors": [
+        "pose a challenge",
+        "fast food"
+      ],
+      "collocations": {
+        "prompt": "Which verb naturally pairs with 'a break'?",
+        "correct": [
+          "take",
+          "need"
+        ],
+        "wrong": [
+          "do",
+          "paint"
+        ]
+      }
+    },
+    {
+      "word": "catch a cold",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "To become mildly sick with a sniffly seasonal virus.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Button up your wool scarf so you don't ___ on the ferry.",
+      "clozeDistractors": [
+        "make a decision",
+        "gain experience"
+      ]
+    },
+    {
+      "word": "pay attention",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "To focus your eyes and ears carefully on what matters.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Please ___ to the subtle difference between 'affect' and 'effect'.",
+      "clozeDistractors": [
+        "strong coffee",
+        "meet a deadline"
+      ]
+    },
+    {
+      "word": "keep a promise",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "To reliably follow through on something you vowed to do.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "True trust grows every time you quietly ___.",
+      "clozeDistractors": [
+        "catch a cold",
+        "make a mistake"
+      ]
+    },
+    {
+      "word": "fast food",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "Quickly prepared takeout meals like burgers or fries.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cooking simple pasta at home beats ___ for both wallet and health.",
+      "clozeDistractors": [
+        "deep sleep",
+        "break a record"
+      ]
+    },
+    {
+      "word": "deep sleep",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "Restful unbroken slumber that restores body and memory.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cool dark rooms help your brain enter restorative ___.",
+      "clozeDistractors": [
+        "break a record",
+        "draw a conclusion"
+      ]
+    },
+    {
+      "word": "bright future",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "Promising exciting prospects filled with hope and growth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Kindness and curiosity lay the foundation for a ___.",
+      "clozeDistractors": [
+        "raise awareness",
+        "make a decision"
+      ]
+    },
+    {
+      "word": "save time",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "To accomplish a task more smoothly using fewer minutes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Keyboard shortcuts ___ every single day at work.",
+      "clozeDistractors": [
+        "meet a deadline",
+        "take a break"
+      ]
+    },
+    {
+      "word": "break a record",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "To surpass the highest achievement ever recorded before.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The young swimmer cheered wildly after managing to ___.",
+      "clozeDistractors": [
+        "heavy rain",
+        "deep sleep"
+      ]
+    },
+    {
+      "word": "gain experience",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "To build real practical skill through hands-on practice.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Volunteering at the community clinic lets interns ___ swiftly.",
+      "clozeDistractors": [
+        "take a break",
+        "raise awareness"
+      ]
+    },
+    {
+      "word": "draw a conclusion",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "To arrive logically at a reasoned verdict from evidence.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Gather all three lab logs before trying to ___.",
+      "clozeDistractors": [
+        "keep a promise",
+        "do homework"
+      ]
+    },
+    {
+      "word": "raise awareness",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "To inform and inspire public care around an important cause.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Student short films helped ___ about saving wetland birds.",
+      "clozeDistractors": [
+        "bright future",
+        "catch a cold"
+      ]
+    },
+    {
+      "word": "pose a challenge",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "To present a demanding difficulty requiring smart effort.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "High mountain winds can ___ for winter ferry schedules.",
+      "clozeDistractors": [
+        "gain experience",
+        "bright future"
+      ]
+    },
+    {
+      "word": "bear in mind",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "To keep an important reminder thoughtfully in view.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Always ___ that pronunciation varies warmly across regions.",
+      "clozeDistractors": [
+        "pose a challenge",
+        "raise awareness"
+      ]
+    },
+    {
+      "word": "meet a deadline",
+      "partOfSpeech": "collocation",
+      "simpleDefinition": "To complete and deliver work reliably on or before its due time.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Breaking big essays into daily pages makes it easy to ___.",
+      "clozeDistractors": [
+        "do homework",
+        "heavy rain"
+      ]
+    }
+  ]
+}

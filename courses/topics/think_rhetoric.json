@@ -1,0 +1,265 @@
+{
+  "id": "think_rhetoric",
+  "title": "Rhetoric, Persuasion & Debate",
+  "subtitle": "Eloquence, framing, rebuttals, persuasion, and public speaking",
+  "level": "C1–C2",
+  "illustration": "thinking_philosophy",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "eloquent",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Fluent, vivid, and deeply moving in speech or writing.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her ___ closing appeal united rival council members in applause.",
+      "clozeDistractors": [
+        "rhetoric",
+        "persuasive"
+      ],
+      "wordFormation": {
+        "root": "ELOQUENT",
+        "sentence": "Simple sincerity beats showy ___ every time.",
+        "answer": "eloquence"
+      }
+    },
+    {
+      "word": "rebuttal",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A crisp direct response disproving an opponent's point in debate.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "His calm fact-backed ___ dismantled the rumor in thirty seconds.",
+      "clozeDistractors": [
+        "assertion",
+        "polemic"
+      ]
+    },
+    {
+      "word": "rhetoric",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The classical craft of persuasive speaking and writing.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Aristotle divided effective ___ into ethos, pathos, and logos.",
+      "clozeDistractors": [
+        "polemic",
+        "hyperbole"
+      ]
+    },
+    {
+      "word": "persuasive",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Skilled at winning genuine agreement through clarity and empathy.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Concrete human stories make policy briefs far more ___.",
+      "clozeDistractors": [
+        "credibility",
+        "rhetorical question"
+      ],
+      "wordFormation": {
+        "root": "PERSUADE",
+        "sentence": "Gentle ___ succeeds where shouting always fails.",
+        "answer": "persuasion"
+      }
+    },
+    {
+      "word": "concede",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To graciously acknowledge that an opponent made a valid point.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Willingness to ___ minor points signals intellectual honesty.",
+      "clozeDistractors": [
+        "digress",
+        "persuasive"
+      ],
+      "wordFormation": {
+        "root": "CONCEDE",
+        "sentence": "That fair ___ earned deep respect from the audience.",
+        "answer": "concession"
+      }
+    },
+    {
+      "word": "assertion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A confident forceful claim requiring supporting proof.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Bold ___s without evidence never sway thoughtful listeners.",
+      "clozeDistractors": [
+        "cogent",
+        "concise"
+      ]
+    },
+    {
+      "word": "framing",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The subtle choice of lens and words shaping how people see an issue.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Thoughtful ___ turned a budget cut into a focus on essentials.",
+      "clozeDistractors": [
+        "eloquent",
+        "digress"
+      ]
+    },
+    {
+      "word": "anecdote",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A brief memorable real-life story illustrating a broader point.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Opening with a warm personal ___ immediately engaged the hall.",
+      "clozeDistractors": [
+        "persuasive",
+        "rapport"
+      ]
+    },
+    {
+      "word": "polemic",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A fiery strongly worded attack or defense of a controversial view.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Essays invite dialogue, whereas a ___ aims strictly to conquer.",
+      "clozeDistractors": [
+        "framing",
+        "concede"
+      ]
+    },
+    {
+      "word": "concise",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Expressing rich meaning sharply using zero wasted words.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A ___ two-sentence summary respects every reader's time.",
+      "clozeDistractors": [
+        "articulate",
+        "hyperbole"
+      ]
+    },
+    {
+      "word": "articulate",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Capable of voicing nuanced ideas smoothly and vividly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She was remarkably ___ even when fielding surprise questions.",
+      "clozeDistractors": [
+        "hyperbole",
+        "emphatic"
+      ]
+    },
+    {
+      "word": "credibility",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The earned moral and factual authority making listeners trust you.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Admitting uncertainty honestly actually strengthens a speaker's ___.",
+      "clozeDistractors": [
+        "subtle",
+        "eloquent"
+      ]
+    },
+    {
+      "word": "counterpoint",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A contrasting argument balancing and enriching a discussion.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "His fiscal critique offered a helpful ___ to our expansion pitch.",
+      "clozeDistractors": [
+        "rapport",
+        "assertion"
+      ]
+    },
+    {
+      "word": "hyperbole",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Dramatic rhetorical exaggeration aiming for emotional emphasis.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Strip away campaign ___ to evaluate what policies actually do.",
+      "clozeDistractors": [
+        "rhetoric",
+        "articulate"
+      ]
+    },
+    {
+      "word": "digress",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To wander temporarily away from the main thread of a speech.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Pardon me if I briefly ___ to share a funny lab memory.",
+      "clozeDistractors": [
+        "assertion",
+        "subtle"
+      ]
+    },
+    {
+      "word": "emphatic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Expressed with unmistakable firmness, energy, and conviction.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The panel gave an ___ endorsement of open-source textbooks.",
+      "clozeDistractors": [
+        "polemic",
+        "rebuttal"
+      ]
+    },
+    {
+      "word": "subtle",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Delicate, understated, and clever rather than loud or obvious.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A ___ pause often carries more dramatic punch than raising your voice.",
+      "clozeDistractors": [
+        "credibility",
+        "framing"
+      ]
+    },
+    {
+      "word": "cogent",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Clear, tightly logical, and compellingly convincing.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Three ___ paragraphs solved an hour-long committee stalemate.",
+      "clozeDistractors": [
+        "digress",
+        "credibility"
+      ]
+    },
+    {
+      "word": "rhetorical question",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A question asked purely for dramatic effect with no answer expected.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "'Who doesn't want cleaner mountain air?' is a classic ___.",
+      "clozeDistractors": [
+        "cogent",
+        "subtle"
+      ]
+    },
+    {
+      "word": "rapport",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Warm effortless mutual understanding between speaker and audience.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Smiling genuinely and listening first builds instant ___.",
+      "clozeDistractors": [
+        "rebuttal",
+        "rhetoric"
+      ]
+    }
+  ]
+}

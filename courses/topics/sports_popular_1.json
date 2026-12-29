@@ -1,0 +1,250 @@
+{
+  "id": "sports_popular_1",
+  "title": "Popular Sports & Equipment 1",
+  "subtitle": "Favorite global sports, balls, gear, and awards",
+  "level": "A1–A2",
+  "illustration": "sports_hobbies",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "soccer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A team sport played by kicking a ball into the opposing goal.",
+      "visualKey": "soccer",
+      "visualOnly": true,
+      "clozeSentence": "Children played friendly ___ in the neighborhood field until dusk.",
+      "clozeDistractors": [
+        "tennis",
+        "volleyball"
+      ]
+    },
+    {
+      "word": "basketball",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A fast court game of dribbling and shooting through a high hoop.",
+      "visualKey": "basketball",
+      "visualOnly": true,
+      "clozeSentence": "He sank a clean three-point shot in the final ___ quarter.",
+      "clozeDistractors": [
+        "badminton",
+        "running"
+      ]
+    },
+    {
+      "word": "tennis",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A racket sport hitting a yellow ball back and forth across a net.",
+      "visualKey": "tennis",
+      "visualOnly": true,
+      "clozeSentence": "They rallied cheerfully on the clay ___ court all morning.",
+      "clozeDistractors": [
+        "running",
+        "bowling"
+      ]
+    },
+    {
+      "word": "volleyball",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A lively team sport volleying a ball high over a central net.",
+      "visualKey": "volleyball",
+      "visualOnly": true,
+      "clozeSentence": "Beach ___ matches drew cheering crowds along the boardwalk.",
+      "clozeDistractors": [
+        "skiing",
+        "medal"
+      ]
+    },
+    {
+      "word": "baseball",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A bat-and-ball diamond game of pitching, hitting, and running bases.",
+      "visualKey": "baseball",
+      "visualOnly": true,
+      "clozeSentence": "She caught a high fly ball cleanly during Saturday's ___ game.",
+      "clozeDistractors": [
+        "table tennis",
+        "volleyball"
+      ]
+    },
+    {
+      "word": "badminton",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A nimble racket game striking a feathered shuttlecock over a net.",
+      "visualKey": "badminton",
+      "visualOnly": true,
+      "clozeSentence": "Windless mornings in the backyard are ideal for ___.",
+      "clozeDistractors": [
+        "trophy",
+        "boxing"
+      ]
+    },
+    {
+      "word": "swimming",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Gliding swiftly through water using arm strokes and kicks.",
+      "visualKey": "swimming",
+      "visualOnly": true,
+      "clozeSentence": "Lap ___ is a gentle full-body workout for every age.",
+      "clozeDistractors": [
+        "soccer",
+        "table tennis"
+      ]
+    },
+    {
+      "word": "cycling",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Riding a bicycle for fitness, commuting, or racing.",
+      "visualKey": "cycling",
+      "visualOnly": true,
+      "clozeSentence": "Coastal ___ trails offer fresh breeze and rolling ocean views.",
+      "clozeDistractors": [
+        "volleyball",
+        "whistle"
+      ]
+    },
+    {
+      "word": "running",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Moving briskly on foot for endurance, speed, or enjoyment.",
+      "visualKey": "running",
+      "visualOnly": true,
+      "clozeSentence": "Morning ___ along the river awakens both lungs and mind.",
+      "clozeDistractors": [
+        "swimming",
+        "baseball"
+      ]
+    },
+    {
+      "word": "boxing",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A combat sport of footwork, timing, and gloved punches in a ring.",
+      "visualKey": "boxing",
+      "visualOnly": true,
+      "clozeSentence": "Shadow ___ drills sharpen agility and shoulder endurance.",
+      "clozeDistractors": [
+        "golf",
+        "bowling"
+      ]
+    },
+    {
+      "word": "golf",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A precision outdoor sport striking a tiny ball into distant holes.",
+      "visualKey": "golf",
+      "visualOnly": true,
+      "clozeSentence": "His tee shot landed softly near the pin on the ___ green.",
+      "clozeDistractors": [
+        "bowling",
+        "racket"
+      ]
+    },
+    {
+      "word": "skiing",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Gliding swiftly down snow-covered slopes on twin long skis.",
+      "visualKey": "skiing",
+      "visualOnly": true,
+      "clozeSentence": "Fresh powder snow made alpine ___ unforgettable this January.",
+      "clozeDistractors": [
+        "helmet",
+        "soccer"
+      ]
+    },
+    {
+      "word": "archery",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The focused skill of shooting feathered arrows at a ringed target.",
+      "visualKey": "archery",
+      "visualOnly": true,
+      "clozeSentence": "Steady breathing helped her hit bullseye during ___ practice.",
+      "clozeDistractors": [
+        "whistle",
+        "badminton"
+      ]
+    },
+    {
+      "word": "bowling",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Rolling a heavy ball down a polished lane to topple ten pins.",
+      "visualKey": "bowling",
+      "visualOnly": true,
+      "clozeSentence": "She cheered loudly after scoring three strikes in ___.",
+      "clozeDistractors": [
+        "tennis",
+        "golf"
+      ]
+    },
+    {
+      "word": "table tennis",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A rapid-reflex indoor paddle game played on a divided table.",
+      "visualKey": "table_tennis",
+      "visualOnly": true,
+      "clozeSentence": "Lightning-fast spin shots make ___ thrilling to watch.",
+      "clozeDistractors": [
+        "badminton",
+        "helmet"
+      ]
+    },
+    {
+      "word": "racket",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A stringed handheld frame used to strike a ball or shuttlecock.",
+      "visualKey": "racket",
+      "visualOnly": true,
+      "clozeSentence": "She restrung her favorite ___ before the weekend tournament.",
+      "clozeDistractors": [
+        "running",
+        "basketball"
+      ]
+    },
+    {
+      "word": "helmet",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sturdy protective hard shell safeguarding an athlete's head.",
+      "visualKey": "helmet",
+      "visualOnly": true,
+      "clozeSentence": "Always buckle your cycling ___ securely before pedaling off.",
+      "clozeDistractors": [
+        "skiing",
+        "swimming"
+      ]
+    },
+    {
+      "word": "trophy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A gleaming championship cup awarded to tournament winners.",
+      "visualKey": "trophy",
+      "visualOnly": true,
+      "clozeSentence": "The captain hoisted the golden ___ high above cheering fans.",
+      "clozeDistractors": [
+        "table tennis",
+        "skiing"
+      ]
+    },
+    {
+      "word": "medal",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A round metal ribbon award honoring top podium finishers.",
+      "visualKey": "medal",
+      "visualOnly": true,
+      "clozeSentence": "Every marathon finisher proudly wore a bronze ___ home.",
+      "clozeDistractors": [
+        "trophy",
+        "helmet"
+      ]
+    },
+    {
+      "word": "whistle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small loud wind instrument blown by referees to signal play.",
+      "visualKey": "whistle",
+      "visualOnly": true,
+      "clozeSentence": "The referee blew the final ___ as the stadium erupted.",
+      "clozeDistractors": [
+        "basketball",
+        "tennis"
+      ]
+    }
+  ]
+}

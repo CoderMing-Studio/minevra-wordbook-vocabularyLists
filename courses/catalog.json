@@ -1033,36 +1033,36 @@
               "id": "sports_hobbies_free",
               "title": "Hobbies & Free Time",
               "level": "A1–A2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/sports_hobbies_free.json"
             },
             {
               "id": "sports_popular_1",
               "title": "Popular Sports & Equipment 1",
               "level": "A1–A2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/sports_popular_1.json"
             },
             {
               "id": "sports_competitive_2",
               "title": "Competitive Sports & Training 2",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/sports_competitive_2.json"
             },
             {
               "id": "sports_outdoor",
               "title": "Outdoor Adventures & Games",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/sports_outdoor.json"
             }
           ]
@@ -1078,63 +1078,63 @@
               "id": "arts_movies_1",
               "title": "Movies, TV & Music 1",
               "level": "A1–A2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/arts_movies_1.json"
             },
             {
               "id": "arts_genres_2",
               "title": "Film, Music & Genres 2",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/arts_genres_2.json"
             },
             {
               "id": "arts_instruments",
               "title": "Musical Instruments",
               "level": "A1–B1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/arts_instruments.json"
             },
             {
               "id": "arts_books",
               "title": "Books, Reading & Storytelling",
               "level": "B1–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/arts_books.json"
             },
             {
               "id": "arts_performing",
               "title": "Visual & Performing Arts",
               "level": "B2–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/arts_performing.json"
             },
             {
               "id": "arts_journalism",
               "title": "News, Journalism & Media Literacy",
               "level": "B2–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/arts_journalism.json"
             },
             {
               "id": "arts_literary",
               "title": "Literary Devices & Art Criticism",
               "level": "C1–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/arts_literary.json"
             }
           ]
@@ -1150,81 +1150,81 @@
               "id": "society_holidays",
               "title": "Holidays, Culture & Traditions",
               "level": "A2–B1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/society_holidays.json"
             },
             {
               "id": "society_issues",
               "title": "Social Issues & Community",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/society_issues.json"
             },
             {
               "id": "society_crime",
               "title": "Crime, Police & Safety",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/society_crime.json"
             },
             {
               "id": "society_law_courts",
               "title": "Law, Courts & Justice",
               "level": "B2–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/society_law_courts.json"
             },
             {
               "id": "society_politics",
               "title": "Politics, Elections & Government",
               "level": "B2–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/society_politics.json"
             },
             {
               "id": "society_geopolitics",
               "title": "Geopolitics, Rights & Diplomacy",
               "level": "C1–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/society_geopolitics.json"
             },
             {
               "id": "society_history",
               "title": "History & Civilization",
               "level": "B1–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/society_history.json"
             },
             {
               "id": "society_religion",
               "title": "Religion & Beliefs",
               "level": "B1–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/society_religion.json"
             },
             {
               "id": "society_war_peace",
               "title": "War, Military & Peace",
               "level": "B2–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/society_war_peace.json"
             }
           ]
@@ -1240,45 +1240,45 @@
               "id": "think_opinions",
               "title": "Opinions, Agreeing & Disagreeing",
               "level": "A2–B1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/think_opinions.json"
             },
             {
               "id": "think_problem_solving",
               "title": "Cause, Effect & Problem Solving",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/think_problem_solving.json"
             },
             {
               "id": "think_logic",
               "title": "Logic, Evidence & Critical Thinking",
               "level": "B2–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/think_logic.json"
             },
             {
               "id": "think_rhetoric",
               "title": "Rhetoric, Persuasion & Debate",
               "level": "C1–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/think_rhetoric.json"
             },
             {
               "id": "think_ethics",
               "title": "Ethics, Morality & Philosophy",
               "level": "C1–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/think_ethics.json"
             }
           ]
@@ -1300,27 +1300,27 @@
               "id": "lang_greetings",
               "title": "Greetings & Everyday Expressions",
               "level": "A0–A2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/lang_greetings.json"
             },
             {
               "id": "lang_countries",
               "title": "Personal Information, Countries & Nationalities",
               "level": "A0–A2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/lang_countries.json"
             },
             {
               "id": "lang_opposites",
               "title": "Basic Adjectives & Opposites",
               "level": "A0–A2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/lang_opposites.json"
             }
           ]
@@ -1336,18 +1336,18 @@
               "id": "lang_function_words",
               "title": "Function Words",
               "level": "A0–B1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/lang_function_words.json"
             },
             {
               "id": "lang_linking_words",
               "title": "Linking Words",
               "level": "B1–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/lang_linking_words.json"
             }
           ]
@@ -1363,27 +1363,27 @@
               "id": "lang_phrasal_verbs",
               "title": "Phrasal Verbs",
               "level": "A2–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/lang_phrasal_verbs.json"
             },
             {
               "id": "lang_idioms",
               "title": "Idioms",
               "level": "B1–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/lang_idioms.json"
             },
             {
               "id": "lang_collocations",
               "title": "Collocations",
               "level": "A2–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/lang_collocations.json"
             }
           ]

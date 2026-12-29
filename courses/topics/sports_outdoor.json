@@ -1,0 +1,260 @@
+{
+  "id": "sports_outdoor",
+  "title": "Outdoor Adventures & Games",
+  "subtitle": "Hiking, camping, climbing, kayaking, and wilderness skills",
+  "level": "B1–B2",
+  "illustration": "sports_hobbies",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "hiking",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Walking scenic trails across hills, forests, or alpine ridges.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sturdy ankle boots make rocky mountain ___ far safer.",
+      "clozeDistractors": [
+        "tent",
+        "campfire"
+      ]
+    },
+    {
+      "word": "camping",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sleeping outdoors in tents beneath the open night sky.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Autumn ___ near the pine lake felt crisp and peaceful.",
+      "clozeDistractors": [
+        "climbing",
+        "summit"
+      ]
+    },
+    {
+      "word": "tent",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A portable waterproof fabric shelter pitched for sleeping outside.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We pitched our dome ___ before sunset cooled the valley.",
+      "clozeDistractors": [
+        "summit",
+        "snorkeling"
+      ]
+    },
+    {
+      "word": "campfire",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A safe contained outdoor fire providing warmth and cooking embers.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Friends swapped travel stories around the crackling ___.",
+      "clozeDistractors": [
+        "lantern",
+        "scavenger hunt"
+      ]
+    },
+    {
+      "word": "kayak",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sleek narrow boat paddled with a double-bladed oar.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Gliding through emerald sea caves by ___ was magical.",
+      "clozeDistractors": [
+        "paragliding",
+        "campfire"
+      ]
+    },
+    {
+      "word": "climbing",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Ascending cliffs or boulders using balance, grip, and safety ropes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Indoor bouldering builds finger strength for rock ___.",
+      "clozeDistractors": [
+        "binocular",
+        "backpacker"
+      ]
+    },
+    {
+      "word": "harness",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A secure belted strap assembly connecting a climber to a safety rope.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Always double-check your partner's ___ knot before ascending.",
+      "clozeDistractors": [
+        "hiking",
+        "paragliding"
+      ]
+    },
+    {
+      "word": "trail",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A marked footpath winding through natural parkland or mountains.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Red-and-white blazes marked the scenic coastal ___ clearly.",
+      "clozeDistractors": [
+        "campfire",
+        "board game"
+      ]
+    },
+    {
+      "word": "summit",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The very highest peak point of a mountain.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Clouds parted just as hikers reached the windy ___.",
+      "clozeDistractors": [
+        "harness",
+        "kayak"
+      ],
+      "oddOneOut": {
+        "words": [
+          "summit",
+          "peak",
+          "crest",
+          "canyon"
+        ],
+        "odd": "canyon",
+        "reason": "'Canyon' is a deep gorge below, while the others are high mountain tops."
+      }
+    },
+    {
+      "word": "backpacker",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An independent traveler exploring trails or regions with one pack.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every ___ learns quickly to pack light and waterproof.",
+      "clozeDistractors": [
+        "sleeping bag",
+        "snorkeling"
+      ]
+    },
+    {
+      "word": "sleeping bag",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An insulated zip-up quilted pouch keeping campers warm overnight.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A down-filled ___ kept him cozy even at frost temperatures.",
+      "clozeDistractors": [
+        "snorkeling",
+        "orienteering"
+      ]
+    },
+    {
+      "word": "lantern",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A portable shielded lamp illuminating a campsite after dark.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A rechargeable solar ___ hung gently inside the tent roof.",
+      "clozeDistractors": [
+        "canteen",
+        "hiking"
+      ]
+    },
+    {
+      "word": "rafting",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Navigating foaming river rapids together in an inflatable raft.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Team paddling kept everyone dry-ish during whitewater ___.",
+      "clozeDistractors": [
+        "board game",
+        "climbing"
+      ]
+    },
+    {
+      "word": "snorkeling",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Floating face-down with a mask and breathing tube to view reefs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Crystal bay water made ___ beside sea turtles effortless.",
+      "clozeDistractors": [
+        "tent",
+        "sleeping bag"
+      ]
+    },
+    {
+      "word": "paragliding",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Soaring silently above valleys beneath a curved fabric wing.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Launching off Babadağ mountain for ___ offers surreal blue views.",
+      "clozeDistractors": [
+        "climbing",
+        "canteen"
+      ]
+    },
+    {
+      "word": "orienteering",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Navigating cross-country checkpoints using only map and compass.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Youth ___ races blend sharp navigation with brisk trail running.",
+      "clozeDistractors": [
+        "summit",
+        "camping"
+      ]
+    },
+    {
+      "word": "canteen",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A rugged refillable water flask carried on outdoor trips.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Refill your insulated ___ at every fresh mountain spring.",
+      "clozeDistractors": [
+        "lantern",
+        "harness"
+      ]
+    },
+    {
+      "word": "binocular",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Dual magnifying lenses for spotting distant peaks or wildlife.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Pass the ___s—there's a golden eagle circling that cliff!",
+      "clozeDistractors": [
+        "paragliding",
+        "lantern"
+      ]
+    },
+    {
+      "word": "scavenger hunt",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A playful group game racing to find hidden clues or items.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The campus ___ turned orientation day into an adventure.",
+      "clozeDistractors": [
+        "binocular",
+        "canteen"
+      ]
+    },
+    {
+      "word": "board game",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A social tabletop game played with dice, cards, or strategy pieces.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rainy cabin afternoons were invented for cozy ___s.",
+      "clozeDistractors": [
+        "camping",
+        "tent"
+      ]
+    }
+  ]
+}

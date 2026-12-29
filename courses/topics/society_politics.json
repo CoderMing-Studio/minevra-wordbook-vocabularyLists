@@ -1,0 +1,266 @@
+{
+  "id": "society_politics",
+  "title": "Politics, Elections & Government",
+  "subtitle": "Democracy, voting, parliaments, policies, and leadership",
+  "level": "B2–C1",
+  "illustration": "society_law",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "democracy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A system of governance where citizens choose leaders freely.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A free press and independent courts anchor every healthy ___.",
+      "clozeDistractors": [
+        "ballot",
+        "parliament"
+      ],
+      "wordFormation": {
+        "root": "DEMOCRACY",
+        "sentence": "Open debate is vital to ___ institutions.",
+        "answer": "democratic"
+      }
+    },
+    {
+      "word": "election",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A formal public vote selecting representatives or policies.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "High youth turnout energized Sunday's municipal ___.",
+      "clozeDistractors": [
+        "candidate",
+        "referendum"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'an election'?",
+        "correct": [
+          "hold",
+          "win"
+        ],
+        "wrong": [
+          "boil",
+          "paint"
+        ]
+      }
+    },
+    {
+      "word": "ballot",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The confidential paper or digital slip recording a citizen's vote.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every sealed ___ was counted publicly in front of observers.",
+      "clozeDistractors": [
+        "referendum",
+        "constituent"
+      ]
+    },
+    {
+      "word": "parliament",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An elected national assembly debating and passing laws.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Lawmakers gathered in ___ to vote on the rail expansion bill.",
+      "clozeDistractors": [
+        "mayor",
+        "opposition"
+      ]
+    },
+    {
+      "word": "policy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A deliberate official plan guiding government action on an issue.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Long-term urban ___ transformed empty lots into shaded parks.",
+      "clozeDistractors": [
+        "bureaucracy",
+        "parliament"
+      ]
+    },
+    {
+      "word": "candidate",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person running for public office in an election.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Each mayoral ___ presented concrete plans for clean transit.",
+      "clozeDistractors": [
+        "turnout",
+        "legislation"
+      ]
+    },
+    {
+      "word": "campaign",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An organized public effort sharing a candidate's platform before voting.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Volunteers knocked on doors during the six-week local ___.",
+      "clozeDistractors": [
+        "democracy",
+        "bureaucracy"
+      ]
+    },
+    {
+      "word": "coalition",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An alliance of political parties uniting to form a governing majority.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Three moderate parties negotiated a stable four-year ___.",
+      "clozeDistractors": [
+        "parliament",
+        "mandate"
+      ]
+    },
+    {
+      "word": "referendum",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A direct nationwide or local vote deciding one specific public question.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Residents approved the car-free historic square in a city ___.",
+      "clozeDistractors": [
+        "campaign",
+        "policy"
+      ]
+    },
+    {
+      "word": "legislation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Proposed or enacted formal laws passed by lawmakers.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "New clean-air ___ phased out coal heating across the valley.",
+      "clozeDistractors": [
+        "veto",
+        "constituent"
+      ]
+    },
+    {
+      "word": "veto",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To exercise formal executive authority blocking a proposed bill.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The mayor chose to ___ the bill until school funding was restored.",
+      "clozeDistractors": [
+        "constituent",
+        "reform"
+      ]
+    },
+    {
+      "word": "mayor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The elected chief executive leading a city or town government.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ opened three new public libraries during her term.",
+      "clozeDistractors": [
+        "poll",
+        "democracy"
+      ]
+    },
+    {
+      "word": "cabinet",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The senior council of ministers advising a head of government.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The finance and health ministers met in weekly ___ talks.",
+      "clozeDistractors": [
+        "mandate",
+        "candidate"
+      ]
+    },
+    {
+      "word": "constituent",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A resident voter represented by an elected official in a district.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Responsible lawmakers hold open town halls to hear every ___.",
+      "clozeDistractors": [
+        "ballot",
+        "veto"
+      ]
+    },
+    {
+      "word": "bureaucracy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Administrative public offices and procedures managing state services.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Digital portals cut through slow paper ___ in minutes.",
+      "clozeDistractors": [
+        "candidate",
+        "poll"
+      ]
+    },
+    {
+      "word": "reform",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Thoughtful structural improvement modernizing an outdated system.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Bipartisan education ___ boosted science labs in rural towns.",
+      "clozeDistractors": [
+        "referendum",
+        "election"
+      ]
+    },
+    {
+      "word": "poll",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A statistical survey measuring public opinion before an election.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every pre-election ___ predicted a razor-thin race.",
+      "clozeDistractors": [
+        "mayor",
+        "campaign"
+      ]
+    },
+    {
+      "word": "turnout",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The percentage of eligible citizens who cast a vote on election day.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sunny weather and easy polling access lifted voter ___.",
+      "clozeDistractors": [
+        "bureaucracy",
+        "mayor"
+      ]
+    },
+    {
+      "word": "opposition",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Political parties challenging and scrutinizing the ruling government.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Constructive ___ questions budgets sharply to prevent waste.",
+      "clozeDistractors": [
+        "turnout",
+        "poll"
+      ]
+    },
+    {
+      "word": "mandate",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Clear public authority granted by voters to carry out a promise.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Winning sixty percent gave the council a strong green-transit ___.",
+      "clozeDistractors": [
+        "election",
+        "ballot"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "id": "think_opinions",
+  "title": "Opinions, Agreeing & Disagreeing",
+  "subtitle": "Sharing views politely, weighing viewpoints, and finding common ground",
+  "level": "A2–B1",
+  "illustration": "thinking_philosophy",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "opinion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A personal belief or judgment formed about a topic.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Everyone shared an honest ___ before the club voted.",
+      "clozeDistractors": [
+        "disagree",
+        "perspective"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'an opinion'?",
+        "correct": [
+          "express",
+          "respect"
+        ],
+        "wrong": [
+          "fry",
+          "iron"
+        ]
+      }
+    },
+    {
+      "word": "agree",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To share the same view or say yes to a suggestion.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Both architects immediately ___ that natural light matters most.",
+      "clozeDistractors": [
+        "compromise",
+        "support"
+      ],
+      "wordFormation": {
+        "root": "AGREE",
+        "sentence": "After lively talks, we reached warm ___.",
+        "answer": "agreement"
+      }
+    },
+    {
+      "word": "disagree",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To hold a different perspective respectfully from someone else.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "True friends can ___ passionately without losing warmth.",
+      "clozeDistractors": [
+        "support",
+        "skeptical"
+      ]
+    },
+    {
+      "word": "perspective",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A particular angle or point of view shaped by experience.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Hearing a child's ___ reminded us to keep the park playful.",
+      "clozeDistractors": [
+        "point of view",
+        "neutral"
+      ]
+    },
+    {
+      "word": "convince",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To persuade someone thoughtfully using clear reasons.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Real test data quickly managed to ___ the skeptical team.",
+      "clozeDistractors": [
+        "valid",
+        "perspective"
+      ]
+    },
+    {
+      "word": "compromise",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A fair middle-ground solution where each side yields slightly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Splitting the trip between mountains and sea was a happy ___.",
+      "clozeDistractors": [
+        "debate",
+        "oppose"
+      ]
+    },
+    {
+      "word": "prefer",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To like or choose one option more than another.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "I ___ hand-drawn maps over cluttered screens when hiking.",
+      "clozeDistractors": [
+        "opinion",
+        "valid"
+      ],
+      "wordFormation": {
+        "root": "PREFER",
+        "sentence": "Do you have a seating ___ near the window?",
+        "answer": "preference"
+      }
+    },
+    {
+      "word": "doubt",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To feel uncertain or unconvinced that a claim is true.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "I seriously ___ it will snow in July by the coast.",
+      "clozeDistractors": [
+        "perspective",
+        "conclude"
+      ]
+    },
+    {
+      "word": "support",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To stand behind an idea, plan, or friend actively.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Most residents warmly ___ turning the old rail line into a bike trail.",
+      "clozeDistractors": [
+        "prefer",
+        "convince"
+      ]
+    },
+    {
+      "word": "oppose",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To actively disagree with or resist a proposal.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Local bakers strongly ___ closing the pedestrian plaza to foot traffic.",
+      "clozeDistractors": [
+        "suggest",
+        "skeptical"
+      ]
+    },
+    {
+      "word": "suggest",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To gently propose an idea or helpful option for others to consider.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "May I ___ testing our app with five fresh users first?",
+      "clozeDistractors": [
+        "skeptical",
+        "insist"
+      ],
+      "wordFormation": {
+        "root": "SUGGEST",
+        "sentence": "Thanks for that practical ___!",
+        "answer": "suggestion"
+      }
+    },
+    {
+      "word": "point of view",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The mental lens through which someone judges a situation.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Try reading the email from your customer's ___.",
+      "clozeDistractors": [
+        "admit",
+        "opinion"
+      ]
+    },
+    {
+      "word": "reasonable",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Fair, sensible, and grounded in calm common sense.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Asking for two extra days to polish the report sounds completely ___.",
+      "clozeDistractors": [
+        "conclude",
+        "compromise"
+      ]
+    },
+    {
+      "word": "skeptical",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Cautiously questioning claims until solid proof is shown.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Stay healthily ___ whenever an ad promises overnight miracles.",
+      "clozeDistractors": [
+        "disagree",
+        "suggest"
+      ]
+    },
+    {
+      "word": "valid",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Logical, well-founded, and deserving genuine consideration.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She raised a completely ___ concern about battery usage.",
+      "clozeDistractors": [
+        "compromise",
+        "admit"
+      ]
+    },
+    {
+      "word": "insist",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To state firmly and persistently that something must happen.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Grandma will always ___ you take extra pastries home.",
+      "clozeDistractors": [
+        "support",
+        "agree"
+      ]
+    },
+    {
+      "word": "admit",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To honestly acknowledge an error or grant an opponent's good point.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "It takes quiet courage to ___ when you were mistaken.",
+      "clozeDistractors": [
+        "point of view",
+        "prefer"
+      ]
+    },
+    {
+      "word": "debate",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A structured respectful exchange examining opposing arguments.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A lively classroom ___ explored whether homework helps learning.",
+      "clozeDistractors": [
+        "valid",
+        "point of view"
+      ]
+    },
+    {
+      "word": "neutral",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Remaining fair and unaligned while listening to both sides.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A good moderator stays calm and ___ throughout the panel.",
+      "clozeDistractors": [
+        "debate",
+        "admit"
+      ]
+    },
+    {
+      "word": "conclude",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To arrive at a final reasoned judgment after weighing facts.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Looking at all three trials, we can safely ___ the bridge is sturdy.",
+      "clozeDistractors": [
+        "agree",
+        "disagree"
+      ]
+    }
+  ]
+}

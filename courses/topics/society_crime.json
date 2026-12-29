@@ -1,0 +1,271 @@
+{
+  "id": "society_crime",
+  "title": "Crime, Police & Safety",
+  "subtitle": "Investigations, clues, prevention, theft, and public safety",
+  "level": "B1–B2",
+  "illustration": "society_law",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "suspect",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person police believe may have committed an offense.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Detectives questioned the main ___ carefully with a lawyer present.",
+      "clozeDistractors": [
+        "detective",
+        "evidence"
+      ]
+    },
+    {
+      "word": "witness",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Someone who saw or heard an incident and can describe it.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An alert bakery ___ noted the getaway van's license plate.",
+      "clozeDistractors": [
+        "burglary",
+        "alibi"
+      ]
+    },
+    {
+      "word": "detective",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A skilled police investigator solving complex crimes through clues.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The patient ___ matched muddy boot prints along the alley.",
+      "clozeDistractors": [
+        "alibi",
+        "vandalism"
+      ]
+    },
+    {
+      "word": "evidence",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Physical objects, footage, or facts proving what truly happened.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Forensic specialists sealed every piece of ___ cleanly.",
+      "clozeDistractors": [
+        "patrol",
+        "victim"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'evidence'?",
+        "correct": [
+          "gather",
+          "examine"
+        ],
+        "wrong": [
+          "cook",
+          "wear"
+        ]
+      }
+    },
+    {
+      "word": "theft",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The unlawful act of stealing someone else's property.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Strong U-locks dramatically cut downtown bicycle ___.",
+      "clozeDistractors": [
+        "smuggling",
+        "evidence"
+      ],
+      "oddOneOut": {
+        "words": [
+          "theft",
+          "burglary",
+          "robbery",
+          "rescue"
+        ],
+        "odd": "rescue",
+        "reason": "'Rescue' saves someone from danger rather than committing a crime."
+      }
+    },
+    {
+      "word": "burglary",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Breaking illegally into a home or shop intending to steal.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Motion-sensor porch lamps deter nighttime ___ effectively.",
+      "clozeDistractors": [
+        "offense",
+        "motive"
+      ]
+    },
+    {
+      "word": "fraud",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Deliberate deception used to steal money or personal identity.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Banks alert cardholders instantly when spotting possible ___.",
+      "clozeDistractors": [
+        "suspect",
+        "smuggling"
+      ]
+    },
+    {
+      "word": "arrest",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To legally take a suspect into official police custody.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Officers arrived swiftly to ___ the driver fleeing the scene.",
+      "clozeDistractors": [
+        "evidence",
+        "prevention"
+      ]
+    },
+    {
+      "word": "alibi",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Verifiable proof that a suspect was somewhere else at the time.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Train timestamps gave the innocent traveler a rock-solid ___.",
+      "clozeDistractors": [
+        "fraud",
+        "theft"
+      ]
+    },
+    {
+      "word": "motive",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The underlying reason someone might commit a crime.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Investigators examined financial records searching for a clear ___.",
+      "clozeDistractors": [
+        "fingerprint",
+        "vandalism"
+      ]
+    },
+    {
+      "word": "fingerprint",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The unique ridge pattern left on surfaces by human fingertips.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Lab technicians dusted the glass showcase for a clear ___.",
+      "clozeDistractors": [
+        "vandalism",
+        "cybercrime"
+      ]
+    },
+    {
+      "word": "patrol",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To walk or drive through an area regularly keeping residents safe.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Friendly community officers ___ school zones every morning.",
+      "clozeDistractors": [
+        "surveillance",
+        "suspect"
+      ]
+    },
+    {
+      "word": "emergency",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sudden urgent danger requiring immediate rescue response.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Save local ___ service numbers before traveling abroad.",
+      "clozeDistractors": [
+        "prevention",
+        "burglary"
+      ]
+    },
+    {
+      "word": "vandalism",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Senseless deliberate damage to public buildings, signs, or parks.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Restoring murals quickly discourages repeat ___ in stations.",
+      "clozeDistractors": [
+        "detective",
+        "fingerprint"
+      ]
+    },
+    {
+      "word": "smuggling",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Illegally sneaking forbidden goods across national borders.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Customs dogs are trained to halt wildlife ___ at ports.",
+      "clozeDistractors": [
+        "burglary",
+        "surveillance"
+      ]
+    },
+    {
+      "word": "cybercrime",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Illegal attacks or theft committed via computers and networks.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Strong passkeys make everyday users much safer against ___.",
+      "clozeDistractors": [
+        "alibi",
+        "witness"
+      ]
+    },
+    {
+      "word": "surveillance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Close monitoring of areas or traffic through cameras or observation.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Clear privacy laws limit how public ___ footage may be kept.",
+      "clozeDistractors": [
+        "patrol",
+        "fraud"
+      ]
+    },
+    {
+      "word": "offense",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Any illegal act breaking a traffic, civil, or criminal law.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Speeding near a playground is treated as a serious ___.",
+      "clozeDistractors": [
+        "smuggling",
+        "patrol"
+      ]
+    },
+    {
+      "word": "victim",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person harmed or wronged by an accident or criminal act.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Support counselors assisted every ___ through recovery.",
+      "clozeDistractors": [
+        "offense",
+        "surveillance"
+      ]
+    },
+    {
+      "word": "prevention",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Proactive steps stopping crime or accidents before they happen.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Well-lit sidewalks remain the simplest form of crime ___.",
+      "clozeDistractors": [
+        "witness",
+        "detective"
+      ]
+    }
+  ]
+}

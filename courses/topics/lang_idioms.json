@@ -1,0 +1,250 @@
+{
+  "id": "lang_idioms",
+  "title": "Idioms",
+  "subtitle": "Colorful figurative expressions bringing natural fluency to English",
+  "level": "B1–C2",
+  "illustration": "phrases_expressions",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "break the ice",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "To ease awkward silence and spark warm friendly conversation.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sharing a funny travel mishap immediately helped ___ at dinner.",
+      "clozeDistractors": [
+        "under the weather",
+        "once in a blue moon"
+      ]
+    },
+    {
+      "word": "piece of cake",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "Something surprisingly effortless and easy to accomplish.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "After daily drills, the listening section felt like a ___.",
+      "clozeDistractors": [
+        "bite the bullet",
+        "silver lining"
+      ]
+    },
+    {
+      "word": "under the weather",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "Feeling slightly unwell, tired, or coming down with a mild cold.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She stayed cozy with lemon tea because she felt a bit ___.",
+      "clozeDistractors": [
+        "silver lining",
+        "blessing in disguise"
+      ]
+    },
+    {
+      "word": "once in a blue moon",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "Happening extremely rarely—almost never.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Snow falls along that sunny Mediterranean bay ___.",
+      "clozeDistractors": [
+        "cut corners",
+        "the last straw"
+      ]
+    },
+    {
+      "word": "hit the nail on the head",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "To pinpoint the exact truth or root cause with total precision.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Your bug report ___—that cache line was indeed the culprit!",
+      "clozeDistractors": [
+        "call it a day",
+        "once in a blue moon"
+      ]
+    },
+    {
+      "word": "bite the bullet",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "To bravely face a tough task you've been avoiding and get it done.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He decided to ___ and rewrite the messy module from scratch.",
+      "clozeDistractors": [
+        "pull someone's leg",
+        "in the same boat"
+      ]
+    },
+    {
+      "word": "cost an arm and a leg",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "To be astonishingly, painfully expensive.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Last-minute holiday flights shouldn't ___ if you book early.",
+      "clozeDistractors": [
+        "break the ice",
+        "call it a day"
+      ]
+    },
+    {
+      "word": "burn the midnight oil",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "To work or study earnestly deep into the late night hours.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Architects had to ___ to finish the scale model by dawn.",
+      "clozeDistractors": [
+        "once in a blue moon",
+        "go the extra mile"
+      ]
+    },
+    {
+      "word": "silver lining",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "A hopeful bright upside hidden inside a disappointing setback.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Missing the ferry had a ___—we discovered the town's finest bakery!",
+      "clozeDistractors": [
+        "cost an arm and a leg",
+        "hit the nail on the head"
+      ]
+    },
+    {
+      "word": "in the same boat",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "Facing the exact same shared challenge alongside others.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every first-year student feels nervous, so remember we're all ___.",
+      "clozeDistractors": [
+        "spill the beans",
+        "blessing in disguise"
+      ]
+    },
+    {
+      "word": "spill the beans",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "To accidentally or playfully reveal a kept secret early.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Don't ___ before we shout 'Surprise!' when she walks in.",
+      "clozeDistractors": [
+        "blessing in disguise",
+        "better late than never"
+      ]
+    },
+    {
+      "word": "cut corners",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "To skip essential quality steps purely to save time or cash.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Never ___ on bridge welding or user data backups.",
+      "clozeDistractors": [
+        "out of the blue",
+        "break the ice"
+      ]
+    },
+    {
+      "word": "back to the drawing board",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "Starting fresh with a brand-new plan after an earlier attempt failed.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "When the test cracked, the inventors smiled and went ___.",
+      "clozeDistractors": [
+        "go the extra mile",
+        "bite the bullet"
+      ]
+    },
+    {
+      "word": "blessing in disguise",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "A setback that unexpectedly turns out wonderfully helpful later.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Losing that tiny apartment proved a ___ when we found this sunny flat.",
+      "clozeDistractors": [
+        "under the weather",
+        "spill the beans"
+      ]
+    },
+    {
+      "word": "call it a day",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "To happily wrap up work for the evening and rest.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We shipped every milestone cleanly—let's ___ and grab dinner!",
+      "clozeDistractors": [
+        "bite the bullet",
+        "out of the blue"
+      ]
+    },
+    {
+      "word": "better late than never",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "Doing something worthwhile belatedly still beats never doing it.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Learning piano at fifty proves ___ every single day.",
+      "clozeDistractors": [
+        "silver lining",
+        "piece of cake"
+      ]
+    },
+    {
+      "word": "out of the blue",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "Happening suddenly with zero prior warning or hint.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An old childhood classmate texted completely ___ after ten years.",
+      "clozeDistractors": [
+        "cut corners",
+        "cost an arm and a leg"
+      ]
+    },
+    {
+      "word": "pull someone's leg",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "To joke around and tease someone playfully in good humor.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Relax, I'm only ___—there isn't really a pop quiz today!",
+      "clozeDistractors": [
+        "call it a day",
+        "cut corners"
+      ]
+    },
+    {
+      "word": "the last straw",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "The tiny final annoyance that finally exhausts someone's patience.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "When the umbrella broke in the downpour, that was ___.",
+      "clozeDistractors": [
+        "pull someone's leg",
+        "out of the blue"
+      ]
+    },
+    {
+      "word": "go the extra mile",
+      "partOfSpeech": "idiom",
+      "simpleDefinition": "To cheerfully put in thoughtful extra effort beyond what's expected.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Great teachers always ___ so every curious student feels seen.",
+      "clozeDistractors": [
+        "piece of cake",
+        "under the weather"
+      ]
+    }
+  ]
+}

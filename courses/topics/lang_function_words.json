@@ -1,0 +1,250 @@
+{
+  "id": "lang_function_words",
+  "title": "Function Words",
+  "subtitle": "Essential prepositions, determiners, modals, and everyday glue words",
+  "level": "A0–B1",
+  "illustration": "grammar_connectors",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "although",
+      "partOfSpeech": "conjunction",
+      "simpleDefinition": "Used to introduce a surprising contrast: even though.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___ it rained lightly, the outdoor orchestra sounded wonderful.",
+      "clozeDistractors": [
+        "during",
+        "despite"
+      ]
+    },
+    {
+      "word": "unless",
+      "partOfSpeech": "conjunction",
+      "simpleDefinition": "Meaning 'except if'—setting the single condition that changes an outcome.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We'll picnic on the hill ___ a thunderstorm rolls in.",
+      "clozeDistractors": [
+        "between",
+        "toward"
+      ]
+    },
+    {
+      "word": "during",
+      "partOfSpeech": "preposition",
+      "simpleDefinition": "Throughout the whole time span of an event or period.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Please silence mobile phones ___ the piano concerto.",
+      "clozeDistractors": [
+        "toward",
+        "several"
+      ]
+    },
+    {
+      "word": "despite",
+      "partOfSpeech": "preposition",
+      "simpleDefinition": "Without being stopped by a difficulty or obstacle.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___ a frosty morning, thirty runners joined the park loop.",
+      "clozeDistractors": [
+        "either",
+        "besides"
+      ]
+    },
+    {
+      "word": "until",
+      "partOfSpeech": "conjunction",
+      "simpleDefinition": "Continuing up to a specific moment in time and then stopping.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Wait calmly by the gate ___ the green boarding light turns on.",
+      "clozeDistractors": [
+        "whose",
+        "despite"
+      ]
+    },
+    {
+      "word": "between",
+      "partOfSpeech": "preposition",
+      "simpleDefinition": "In the space or time separating two distinct points or people.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The cozy bookshop sits right ___ the bakery and the cinema.",
+      "clozeDistractors": [
+        "instead of",
+        "whether"
+      ]
+    },
+    {
+      "word": "among",
+      "partOfSpeech": "preposition",
+      "simpleDefinition": "Surrounded by or shared within a group of three or more.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Laughter spread quickly ___ the students around the bonfire.",
+      "clozeDistractors": [
+        "although",
+        "whose"
+      ]
+    },
+    {
+      "word": "through",
+      "partOfSpeech": "preposition",
+      "simpleDefinition": "Moving in one side and cleanly out the other side.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sunlight filtered softly ___ the golden autumn leaves.",
+      "clozeDistractors": [
+        "despite",
+        "throughout"
+      ]
+    },
+    {
+      "word": "toward",
+      "partOfSpeech": "preposition",
+      "simpleDefinition": "Moving in the general direction of a destination.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Seagulls glided effortlessly ___ the lighthouse.",
+      "clozeDistractors": [
+        "among",
+        "until"
+      ]
+    },
+    {
+      "word": "whether",
+      "partOfSpeech": "conjunction",
+      "simpleDefinition": "Introducing two possible choices or a yes/no uncertainty.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Tell me ___ you prefer herbal tea or fresh espresso.",
+      "clozeDistractors": [
+        "neither",
+        "several"
+      ]
+    },
+    {
+      "word": "neither",
+      "partOfSpeech": "determiner",
+      "simpleDefinition": "Not one and not the other of two choices.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___ key opened the old garden shed door.",
+      "clozeDistractors": [
+        "several",
+        "whenever"
+      ]
+    },
+    {
+      "word": "either",
+      "partOfSpeech": "determiner",
+      "simpleDefinition": "One or the other of two clear options.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "You may sit on ___ side of the ferry for sunset views.",
+      "clozeDistractors": [
+        "wherever",
+        "although"
+      ]
+    },
+    {
+      "word": "enough",
+      "partOfSpeech": "determiner",
+      "simpleDefinition": "As much or as many as truly needed—sufficient.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Pack ___ warm socks for three snowy days in the cabin.",
+      "clozeDistractors": [
+        "throughout",
+        "between"
+      ]
+    },
+    {
+      "word": "several",
+      "partOfSpeech": "determiner",
+      "simpleDefinition": "More than two or three, yet not an overwhelming number.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She sketched ___ playful drafts before choosing the cover.",
+      "clozeDistractors": [
+        "during",
+        "neither"
+      ]
+    },
+    {
+      "word": "whose",
+      "partOfSpeech": "pronoun",
+      "simpleDefinition": "Asking or stating to which person something belongs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Do you know ___ blue umbrella was left by the doorway?",
+      "clozeDistractors": [
+        "between",
+        "wherever"
+      ]
+    },
+    {
+      "word": "whenever",
+      "partOfSpeech": "conjunction",
+      "simpleDefinition": "At any time or every single time that something happens.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Drop by for fresh coffee ___ you're in our neighborhood.",
+      "clozeDistractors": [
+        "toward",
+        "unless"
+      ]
+    },
+    {
+      "word": "wherever",
+      "partOfSpeech": "conjunction",
+      "simpleDefinition": "In or to any place at all without limitation.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Good books feel like home ___ you happen to travel.",
+      "clozeDistractors": [
+        "either",
+        "among"
+      ]
+    },
+    {
+      "word": "instead of",
+      "partOfSpeech": "preposition",
+      "simpleDefinition": "In place of another option as a direct swap.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We walked along the waterfront ___ taking a crowded taxi.",
+      "clozeDistractors": [
+        "whose",
+        "either"
+      ]
+    },
+    {
+      "word": "besides",
+      "partOfSpeech": "preposition",
+      "simpleDefinition": "In addition to—adding one more item on top of what's named.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___ Turkish and English, she speaks conversational Italian.",
+      "clozeDistractors": [
+        "instead of",
+        "wherever"
+      ]
+    },
+    {
+      "word": "throughout",
+      "partOfSpeech": "preposition",
+      "simpleDefinition": "In every part of a place or from start to finish of a time.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Street musicians played warmly ___ the summer evening.",
+      "clozeDistractors": [
+        "unless",
+        "during"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "id": "society_geopolitics",
+  "title": "Geopolitics, Rights & Diplomacy",
+  "subtitle": "Treaties, sovereignty, human rights, summits, and global order",
+  "level": "C1–C2",
+  "illustration": "society_law",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "diplomacy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Skillful peaceful dialogue managing relations between nations.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Patient quiet ___ resolved the maritime fishing dispute.",
+      "clozeDistractors": [
+        "sovereignty",
+        "sanction"
+      ],
+      "wordFormation": {
+        "root": "DIPLOMACY",
+        "sentence": "Envoys resumed ___ talks in Geneva.",
+        "answer": "diplomatic"
+      }
+    },
+    {
+      "word": "treaty",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A legally binding formal agreement signed by sovereign nations.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Over 190 countries signed the ozone-protection ___ in Montreal.",
+      "clozeDistractors": [
+        "asylum",
+        "bilateral"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'a treaty'?",
+        "correct": [
+          "ratify",
+          "sign"
+        ],
+        "wrong": [
+          "fry",
+          "drive"
+        ]
+      }
+    },
+    {
+      "word": "sovereignty",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A nation's supreme independent authority to govern its own territory.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "International charters affirm mutual respect for national ___.",
+      "clozeDistractors": [
+        "bilateral",
+        "refugee"
+      ]
+    },
+    {
+      "word": "sanction",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Economic or diplomatic restriction pressuring a state to change conduct.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Coordinated trade ___s froze the regime's overseas accounts.",
+      "clozeDistractors": [
+        "alliance",
+        "civil rights"
+      ]
+    },
+    {
+      "word": "ambassador",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A country's highest-ranking official envoy posted to a foreign capital.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ hosted cultural exchange scholars at the embassy.",
+      "clozeDistractors": [
+        "autonomy",
+        "sanction"
+      ]
+    },
+    {
+      "word": "asylum",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Legal sanctuary granted to refugees fleeing persecution abroad.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "International law protects individuals seeking political ___.",
+      "clozeDistractors": [
+        "disarmament",
+        "multilateral"
+      ]
+    },
+    {
+      "word": "humanitarian",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Focused purely on relieving human suffering and saving lives.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Neutral ___ convoys delivered clean water and medicine swiftly.",
+      "clozeDistractors": [
+        "diplomacy",
+        "autonomy"
+      ]
+    },
+    {
+      "word": "summit",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A high-level international conference bringing world leaders together.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Nations pledged new ocean sanctuaries at the climate ___.",
+      "clozeDistractors": [
+        "sanction",
+        "arbitration"
+      ]
+    },
+    {
+      "word": "bilateral",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Involving direct agreement or cooperation between two countries.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Both neighbors signed a ___ student-visa accord.",
+      "clozeDistractors": [
+        "humanitarian",
+        "ambassador"
+      ],
+      "oddOneOut": {
+        "words": [
+          "bilateral",
+          "multilateral",
+          "diplomatic",
+          "monologue"
+        ],
+        "odd": "monologue",
+        "reason": "'Monologue' is a solo stage speech, not international relations."
+      }
+    },
+    {
+      "word": "multilateral",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Coordinated jointly among three or more nations or institutions.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Pandemic preparedness relies heavily on ___ data sharing.",
+      "clozeDistractors": [
+        "ratify",
+        "refugee"
+      ]
+    },
+    {
+      "word": "ratify",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To formally approve and make an international treaty legally binding.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Parliament voted overwhelmingly to ___ the clean-seas accord.",
+      "clozeDistractors": [
+        "refugee",
+        "geopolitical"
+      ]
+    },
+    {
+      "word": "alliance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A formal partnership pledging mutual support or defense.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Historic neighbors strengthened their scientific research ___.",
+      "clozeDistractors": [
+        "deterrence",
+        "diplomacy"
+      ]
+    },
+    {
+      "word": "border",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The recognized geographic boundary separating two sovereign states.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A scenic rail bridge links both towns smoothly across the ___.",
+      "clozeDistractors": [
+        "arbitration",
+        "asylum"
+      ]
+    },
+    {
+      "word": "refugee",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person forced to flee their homeland due to war or danger.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Community language classes helped newly arrived ___s find work.",
+      "clozeDistractors": [
+        "sovereignty",
+        "ratify"
+      ]
+    },
+    {
+      "word": "autonomy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Meaningful self-governance enjoyed by a region or institution.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Local coastal councils hold broad fiscal ___ over port repairs.",
+      "clozeDistractors": [
+        "asylum",
+        "deterrence"
+      ]
+    },
+    {
+      "word": "geopolitical",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Relating to how geography, trade routes, and power shape world affairs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Shipping straits hold immense ___ importance for global grain.",
+      "clozeDistractors": [
+        "bilateral",
+        "treaty"
+      ]
+    },
+    {
+      "word": "deterrence",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Discouraging aggression by making its cost unacceptably high.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Credible alliances aim for peaceful ___ rather than conflict.",
+      "clozeDistractors": [
+        "alliance",
+        "humanitarian"
+      ]
+    },
+    {
+      "word": "disarmament",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Mutual verified reduction or elimination of destructive weapons.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Generations of diplomats labored toward nuclear ___ treaties.",
+      "clozeDistractors": [
+        "autonomy",
+        "alliance"
+      ]
+    },
+    {
+      "word": "civil rights",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Fundamental legal freedoms protecting equality and dignity for all.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Peaceful marches advanced landmark ___ protections worldwide.",
+      "clozeDistractors": [
+        "disarmament",
+        "deterrence"
+      ]
+    },
+    {
+      "word": "arbitration",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Binding neutral settlement resolving an international dispute peacefully.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Both states submitted the river-water claim to The Hague for ___.",
+      "clozeDistractors": [
+        "treaty",
+        "sovereignty"
+      ]
+    }
+  ]
+}
