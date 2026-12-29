@@ -1,0 +1,250 @@
+{
+  "id": "science_planets_1",
+  "title": "Basic Science & Planets 1",
+  "subtitle": "Our solar system's planets and classic science lab tools",
+  "level": "A2–B1",
+  "illustration": "science_space",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "mercury",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The smallest, innermost rocky planet orbiting closest to the Sun.",
+      "visualKey": "mercury",
+      "visualOnly": true,
+      "clozeSentence": "Tiny ___ races around the Sun in just eighty-eight days.",
+      "clozeDistractors": [
+        "earth",
+        "mars"
+      ]
+    },
+    {
+      "word": "venus",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Earth's scorching sister planet cloaked in thick bright golden clouds.",
+      "visualKey": "venus",
+      "visualOnly": true,
+      "clozeSentence": "Brilliant ___ glows like an evening star right after sunset.",
+      "clozeDistractors": [
+        "saturn",
+        "moon"
+      ]
+    },
+    {
+      "word": "earth",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Our blue living home planet rich with liquid oceans and air.",
+      "visualKey": "earth",
+      "visualOnly": true,
+      "clozeSentence": "Viewed from space, ___ shines like a delicate blue marble.",
+      "clozeDistractors": [
+        "moon",
+        "beaker"
+      ]
+    },
+    {
+      "word": "mars",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The rusty red fourth planet famous for dusty canyons and rovers.",
+      "visualKey": "mars",
+      "visualOnly": true,
+      "clozeSentence": "Iron-rich dust gives ___ its unmistakable crimson glow.",
+      "clozeDistractors": [
+        "microscope",
+        "thermometer"
+      ]
+    },
+    {
+      "word": "jupiter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The gigantic striped gas planet boasting the Great Red Spot.",
+      "visualKey": "jupiter",
+      "visualOnly": true,
+      "clozeSentence": "Massive ___ has dozens of icy moons circling it.",
+      "clozeDistractors": [
+        "test tube",
+        "mars"
+      ]
+    },
+    {
+      "word": "saturn",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A golden gas giant encircled by breathtaking bright icy rings.",
+      "visualKey": "saturn",
+      "visualOnly": true,
+      "clozeSentence": "Through a backyard lens, ___'s dazzling rings steal the show.",
+      "clozeDistractors": [
+        "prism",
+        "solar system"
+      ]
+    },
+    {
+      "word": "uranus",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A pale cyan ice giant spinning dramatically sideways on its axis.",
+      "visualKey": "uranus",
+      "visualOnly": true,
+      "clozeSentence": "Tilted ___ rolls around the Sun with faint vertical rings.",
+      "clozeDistractors": [
+        "mercury",
+        "test tube"
+      ]
+    },
+    {
+      "word": "neptune",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The deep cobalt-blue outermost giant swept by supersonic winds.",
+      "visualKey": "neptune",
+      "visualOnly": true,
+      "clozeSentence": "Distant ___ takes 165 Earth years to complete one orbit.",
+      "clozeDistractors": [
+        "mars",
+        "fossil"
+      ]
+    },
+    {
+      "word": "moon",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Earth's natural rocky satellite brightening our night sky and tides.",
+      "visualKey": "moon",
+      "visualOnly": true,
+      "clozeSentence": "A silver full ___ lit the quiet snowy valley.",
+      "clozeDistractors": [
+        "uranus",
+        "jupiter"
+      ]
+    },
+    {
+      "word": "solar system",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The Sun together with all eight planets and bodies orbiting it.",
+      "visualKey": "solar_system",
+      "visualOnly": true,
+      "clozeSentence": "Eight diverse planets travel steadily around our ___.",
+      "clozeDistractors": [
+        "magnet",
+        "beaker"
+      ]
+    },
+    {
+      "word": "magnet",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An object producing an invisible field that attracts iron and steel.",
+      "visualKey": "magnet",
+      "visualOnly": true,
+      "clozeSentence": "Opposite poles of a horseshoe ___ snap together immediately.",
+      "clozeDistractors": [
+        "beaker",
+        "atom"
+      ]
+    },
+    {
+      "word": "microscope",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An optical lab instrument magnifying invisible cells and microbes.",
+      "visualKey": "microscope",
+      "visualOnly": true,
+      "clozeSentence": "Place the glass slide gently beneath the ___ lens.",
+      "clozeDistractors": [
+        "dna",
+        "mercury"
+      ]
+    },
+    {
+      "word": "telescope",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An instrument collecting distant starlight to observe deep space.",
+      "visualKey": "telescope",
+      "visualOnly": true,
+      "clozeSentence": "She aimed the brass ___ straight at Jupiter's moons.",
+      "clozeDistractors": [
+        "fossil",
+        "saturn"
+      ]
+    },
+    {
+      "word": "beaker",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A heat-resistant glass lab container used to mix liquids.",
+      "visualKey": "beaker",
+      "visualOnly": true,
+      "clozeSentence": "Pour fifty milliliters of warm water into the glass ___.",
+      "clozeDistractors": [
+        "earth",
+        "magnet"
+      ]
+    },
+    {
+      "word": "test tube",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A slender clear glass cylinder holding tiny chemistry samples.",
+      "visualKey": "test_tube",
+      "visualOnly": true,
+      "clozeSentence": "Bubbles rose rapidly when vinegar met baking soda in the ___.",
+      "clozeDistractors": [
+        "saturn",
+        "dna"
+      ]
+    },
+    {
+      "word": "atom",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The tiny fundamental building block of ordinary chemical matter.",
+      "visualKey": "atom",
+      "visualOnly": true,
+      "clozeSentence": "Every drop of water contains billions of hydrogen and oxygen ___s.",
+      "clozeDistractors": [
+        "moon",
+        "venus"
+      ]
+    },
+    {
+      "word": "dna",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The twisted double-helix molecule carrying living genetic instructions.",
+      "visualKey": "dna",
+      "visualOnly": true,
+      "clozeSentence": "Curled inside every cell, ___ encodes how organisms grow.",
+      "clozeDistractors": [
+        "microscope",
+        "uranus"
+      ]
+    },
+    {
+      "word": "prism",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A triangular crystal splitting white sunlight into rainbow colors.",
+      "visualKey": "prism",
+      "visualOnly": true,
+      "clozeSentence": "Sunlight passing through the glass ___ painted rainbows on the wall.",
+      "clozeDistractors": [
+        "test tube",
+        "microscope"
+      ]
+    },
+    {
+      "word": "thermometer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A measuring instrument showing how hot or cold something is.",
+      "visualKey": "thermometer",
+      "visualOnly": true,
+      "clozeSentence": "The lab ___ climbed steadily as the solution heated.",
+      "clozeDistractors": [
+        "prism",
+        "dna"
+      ]
+    },
+    {
+      "word": "fossil",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The preserved mineral imprint of an ancient shell, plant, or bone.",
+      "visualKey": "fossil",
+      "visualOnly": true,
+      "clozeSentence": "He discovered a spiral ammonite ___ embedded in coastal limestone.",
+      "clozeDistractors": [
+        "venus",
+        "earth"
+      ]
+    }
+  ]
+}

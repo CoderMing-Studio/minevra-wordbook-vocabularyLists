@@ -1,0 +1,297 @@
+{
+  "id": "edu_discourse",
+  "title": "Academic Discourse & Analysis",
+  "subtitle": "Nuanced analytical verbs and scholarly vocabulary",
+  "level": "C1–C2",
+  "illustration": "education_academia",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "paradigm",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A dominant theoretical framework guiding a field of study.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Quantum mechanics triggered a complete ___ shift in physics.",
+      "clozeDistractors": [
+        "refute",
+        "extrapolate"
+      ]
+    },
+    {
+      "word": "corroborate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To confirm or strengthen a finding with independent evidence.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ice-core samples ___ the historical records of volcanic winters.",
+      "clozeDistractors": [
+        "postulate",
+        "ambiguous"
+      ],
+      "collocations": {
+        "prompt": "Which nouns pair with 'corroborate'?",
+        "correct": [
+          "evidence",
+          "findings"
+        ],
+        "wrong": [
+          "breakfast",
+          "bicycle"
+        ]
+      }
+    },
+    {
+      "word": "refute",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To disprove an argument clearly using stronger evidence.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "New DNA sequencing helped ___ the outdated migration theory.",
+      "clozeDistractors": [
+        "ambiguous",
+        "correlate"
+      ],
+      "oddOneOut": {
+        "words": [
+          "refute",
+          "disprove",
+          "rebut",
+          "endorse"
+        ],
+        "odd": "endorse",
+        "reason": "'Endorse' means support, while the other three mean disprove."
+      }
+    },
+    {
+      "word": "extrapolate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To estimate future trends by extending known data patterns.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Analysts cautioned against trying to ___ ten years from one quarter.",
+      "clozeDistractors": [
+        "ubiquitous",
+        "scrutinize"
+      ]
+    },
+    {
+      "word": "synthesize",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To combine separate studies into one unified insight.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her review managed to ___ forty clinical trials clearly.",
+      "clozeDistractors": [
+        "discrepancy",
+        "extrapolate"
+      ],
+      "wordFormation": {
+        "root": "SYNTHESIZE",
+        "sentence": "That chapter offers a brilliant ___ of modern economics.",
+        "answer": "synthesis"
+      }
+    },
+    {
+      "word": "postulate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To propose a foundational assumption as a basis for reasoning.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Einstein dared to ___ that light speed remains constant for all.",
+      "clozeDistractors": [
+        "inference",
+        "rigorous"
+      ]
+    },
+    {
+      "word": "nuance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A subtle shade of distinction in meaning or argument.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Oversimplified headlines often erase important historical ___.",
+      "clozeDistractors": [
+        "paradigm",
+        "discrepancy"
+      ]
+    },
+    {
+      "word": "dichotomy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sharp division between two contrasting categories.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Modern psychology questions the rigid ___ between nature and nurture.",
+      "clozeDistractors": [
+        "extrapolate",
+        "seminal"
+      ]
+    },
+    {
+      "word": "ambiguous",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Open to more than one possible interpretation; unclear.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rewrite any ___ survey question that confuses respondents.",
+      "clozeDistractors": [
+        "nuance",
+        "synthesize"
+      ],
+      "wordFormation": {
+        "root": "AMBIGUOUS",
+        "sentence": "Careful definitions eliminate legal ___.",
+        "answer": "ambiguity"
+      }
+    },
+    {
+      "word": "rigorous",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Extremely thorough, disciplined, and exact in method.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Drug approval demands ___ multi-stage clinical testing.",
+      "clozeDistractors": [
+        "salient",
+        "correlate"
+      ],
+      "wordFormation": {
+        "root": "RIGOROUS",
+        "sentence": "The journal is praised for its analytical ___.",
+        "answer": "rigor"
+      }
+    },
+    {
+      "word": "salient",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Most prominent, striking, or central to an issue.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She highlighted the three most ___ factors behind urban heat.",
+      "clozeDistractors": [
+        "correlate",
+        "substantiate"
+      ]
+    },
+    {
+      "word": "ubiquitous",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Present or encountered almost everywhere at once.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Touchscreens have become ___ across classrooms and transit hubs.",
+      "clozeDistractors": [
+        "juxtapose",
+        "paradigm"
+      ]
+    },
+    {
+      "word": "caveat",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An important limitation or warning attached to a conclusion.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The authors noted one major ___ regarding seasonal bias.",
+      "clozeDistractors": [
+        "seminal",
+        "postulate"
+      ]
+    },
+    {
+      "word": "correlate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To show a measurable statistical relationship with another factor.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Higher literacy rates strongly ___ with longer life expectancy.",
+      "clozeDistractors": [
+        "refute",
+        "salient"
+      ],
+      "wordFormation": {
+        "root": "CORRELATE",
+        "sentence": "Remember that ___ never automatically proves causation.",
+        "answer": "correlation"
+      }
+    },
+    {
+      "word": "discrepancy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An unexpected mismatch between two sets of figures or reports.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Auditors investigated a tiny ___ between the two ledgers.",
+      "clozeDistractors": [
+        "postulate",
+        "juxtapose"
+      ]
+    },
+    {
+      "word": "substantiate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To back up a claim with solid concrete proof.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Witness records helped ___ the archaeologist's timeline.",
+      "clozeDistractors": [
+        "ambiguous",
+        "corroborate"
+      ]
+    },
+    {
+      "word": "juxtapose",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To place two contrasting items side by side for comparison.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The exhibition chose to ___ classical marble with neon sculpture.",
+      "clozeDistractors": [
+        "ubiquitous",
+        "nuance"
+      ]
+    },
+    {
+      "word": "inference",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A reasoned conclusion drawn logically from available clues.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Drawing a careful ___ requires checking hidden assumptions.",
+      "clozeDistractors": [
+        "discrepancy",
+        "ubiquitous"
+      ]
+    },
+    {
+      "word": "scrutinize",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To inspect data or arguments closely and critically.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Independent labs will ___ every calculation before replication.",
+      "clozeDistractors": [
+        "inference",
+        "juxtapose"
+      ],
+      "shades": [
+        "glance at",
+        "examine",
+        "inspect",
+        "scrutinize"
+      ]
+    },
+    {
+      "word": "seminal",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Groundbreaking and deeply influential on later scholarship.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her 1998 paper remains a ___ work in neural network research.",
+      "clozeDistractors": [
+        "corroborate",
+        "refute"
+      ]
+    }
+  ]
+}

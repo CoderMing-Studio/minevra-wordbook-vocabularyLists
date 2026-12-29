@@ -1,0 +1,276 @@
+{
+  "id": "edu_research",
+  "title": "Research, Essays & Presentations",
+  "subtitle": "Writing papers, citations, arguments, and academic talks",
+  "level": "B2–C1",
+  "illustration": "education_academia",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "thesis",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A central claim or long research book written for a degree.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her master's ___ explored renewable batteries for cold climates.",
+      "clozeDistractors": [
+        "bibliography",
+        "citation"
+      ]
+    },
+    {
+      "word": "abstract",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A concise one-paragraph summary at the start of a paper.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Read the ___ first to see whether the study fits your topic.",
+      "clozeDistractors": [
+        "draft",
+        "summarize"
+      ]
+    },
+    {
+      "word": "bibliography",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An organized list of all books and articles cited in a paper.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every quoted author must appear in your final ___.",
+      "clozeDistractors": [
+        "summarize",
+        "methodology"
+      ]
+    },
+    {
+      "word": "citation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A formal reference crediting the source of an idea or quote.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Include an accurate page ___ whenever paraphrasing data.",
+      "clozeDistractors": [
+        "footnote",
+        "empirical"
+      ],
+      "wordFormation": {
+        "root": "CITE",
+        "sentence": "Missing a ___ can look like careless scholarship.",
+        "answer": "citation"
+      }
+    },
+    {
+      "word": "plagiarism",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Copying someone else's words or ideas without credit.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Universities impose strict penalties for intentional ___.",
+      "clozeDistractors": [
+        "slides",
+        "citation"
+      ]
+    },
+    {
+      "word": "draft",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An early working version of an essay awaiting revision.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Write a rough first ___ before polishing every sentence.",
+      "clozeDistractors": [
+        "critique",
+        "paraphrase"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'a draft'?",
+        "correct": [
+          "write",
+          "revise"
+        ],
+        "wrong": [
+          "boil",
+          "ride"
+        ]
+      }
+    },
+    {
+      "word": "outline",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A structured skeleton organizing sections before writing.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sketching a clear ___ keeps long essays focused.",
+      "clozeDistractors": [
+        "thesis",
+        "slides"
+      ]
+    },
+    {
+      "word": "evidence",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Verified facts or data supporting a research claim.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Strong arguments rely on peer-reviewed ___ rather than rumors.",
+      "clozeDistractors": [
+        "citation",
+        "dissertation"
+      ]
+    },
+    {
+      "word": "summarize",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To condense a long text into its core essential points.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Briefly ___ your findings on the concluding slide.",
+      "clozeDistractors": [
+        "outline",
+        "plagiarism"
+      ],
+      "wordFormation": {
+        "root": "SUMMARIZE",
+        "sentence": "The closing ___ tied all three chapters together.",
+        "answer": "summary"
+      }
+    },
+    {
+      "word": "paraphrase",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To restate another author's idea clearly in your own words.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Learn to ___ technical passages instead of over-quoting.",
+      "clozeDistractors": [
+        "peer review",
+        "methodology"
+      ]
+    },
+    {
+      "word": "peer review",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Expert evaluation of a scholarly manuscript before publication.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The journal sent her climate study out for double-blind ___.",
+      "clozeDistractors": [
+        "methodology",
+        "audience"
+      ]
+    },
+    {
+      "word": "footnote",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An explanatory note or reference placed at the page bottom.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Check ___ twelve for the original Latin translation.",
+      "clozeDistractors": [
+        "coherence",
+        "thesis"
+      ]
+    },
+    {
+      "word": "appendix",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Supplementary charts or raw tables attached at a report's end.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Full interview transcripts are included in the ___.",
+      "clozeDistractors": [
+        "dissertation",
+        "draft"
+      ]
+    },
+    {
+      "word": "methodology",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The systematic set of methods used to conduct a study.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Their ___ combined field surveys with satellite mapping.",
+      "clozeDistractors": [
+        "bibliography",
+        "peer review"
+      ]
+    },
+    {
+      "word": "slides",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Visual presentation pages displayed behind a speaker.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Keep your ___ uncluttered with bold charts instead of walls of text.",
+      "clozeDistractors": [
+        "draft",
+        "coherence"
+      ]
+    },
+    {
+      "word": "audience",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The listeners watching and engaging with a talk.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Make steady eye contact with the ___ while answering questions.",
+      "clozeDistractors": [
+        "summarize",
+        "abstract"
+      ]
+    },
+    {
+      "word": "coherence",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Logical smooth flow connecting ideas across paragraphs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Transition phrases dramatically improve an essay's ___.",
+      "clozeDistractors": [
+        "footnote",
+        "outline"
+      ],
+      "wordFormation": {
+        "root": "COHERENT",
+        "sentence": "Clear headings strengthen structural ___.",
+        "answer": "coherence"
+      }
+    },
+    {
+      "word": "critique",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A balanced analytical assessment of a work's strengths and flaws.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She offered a thoughtful ___ of the study's sample size.",
+      "clozeDistractors": [
+        "slides",
+        "footnote"
+      ]
+    },
+    {
+      "word": "empirical",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Based on direct observation or experiment rather than theory alone.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They backed their model with ten years of ___ measurements.",
+      "clozeDistractors": [
+        "critique",
+        "coherence"
+      ]
+    },
+    {
+      "word": "dissertation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An extensive original research manuscript submitted for a doctorate.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He spent four years completing his doctoral ___ on linguistics.",
+      "clozeDistractors": [
+        "abstract",
+        "bibliography"
+      ]
+    }
+  ]
+}

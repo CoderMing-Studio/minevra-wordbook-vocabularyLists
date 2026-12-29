@@ -1,0 +1,293 @@
+{
+  "id": "edu_university",
+  "title": "University & Campus Life",
+  "subtitle": "Degrees, lectures, dorms, scholarships, and college life",
+  "level": "B1–B2",
+  "illustration": "education_academia",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "campus",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The grounds and buildings belonging to a university.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Autumn leaves covered the quiet walkways across ___.",
+      "clozeDistractors": [
+        "seminar",
+        "professor"
+      ]
+    },
+    {
+      "word": "lecture",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A formal talk delivered by a professor to a large class.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Over two hundred freshmen attended the morning economics ___.",
+      "clozeDistractors": [
+        "graduate",
+        "dormitory"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'a lecture'?",
+        "correct": [
+          "attend",
+          "deliver"
+        ],
+        "wrong": [
+          "cook",
+          "swim"
+        ]
+      }
+    },
+    {
+      "word": "seminar",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small interactive university class focused on discussion.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every student shares a short critique during Friday's ___.",
+      "clozeDistractors": [
+        "dormitory",
+        "faculty"
+      ]
+    },
+    {
+      "word": "professor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A senior university teacher and academic researcher.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The physics ___ encouraged students to visit office hours.",
+      "clozeDistractors": [
+        "enrollment",
+        "deadline"
+      ]
+    },
+    {
+      "word": "undergraduate",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A college student studying for their first bachelor's degree.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Most ___ programs take three or four years to complete.",
+      "clozeDistractors": [
+        "internship",
+        "professor"
+      ]
+    },
+    {
+      "word": "graduate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To officially complete a university degree program.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She plans to ___ with honors in computer engineering.",
+      "clozeDistractors": [
+        "credit",
+        "major"
+      ],
+      "wordFormation": {
+        "root": "GRADUATE",
+        "sentence": "Her whole family cheered loudly at ___.",
+        "answer": "graduation"
+      }
+    },
+    {
+      "word": "tuition",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The fee charged by a college for instruction and courses.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rising ___ costs led many students to apply for grants.",
+      "clozeDistractors": [
+        "campus",
+        "internship"
+      ]
+    },
+    {
+      "word": "scholarship",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Financial aid awarded for strong academic or athletic merit.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "His research essay won a full four-year ___.",
+      "clozeDistractors": [
+        "professor",
+        "bachelor"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'a scholarship'?",
+        "correct": [
+          "win",
+          "apply for"
+        ],
+        "wrong": [
+          "drive",
+          "paint"
+        ]
+      }
+    },
+    {
+      "word": "dormitory",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A campus residence building where students share rooms.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Living in a ___ helped her make friends from ten countries.",
+      "clozeDistractors": [
+        "tuition",
+        "undergraduate"
+      ]
+    },
+    {
+      "word": "major",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A student's primary field of specialized university study.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He switched his ___ from accounting to architecture.",
+      "clozeDistractors": [
+        "syllabus",
+        "faculty"
+      ]
+    },
+    {
+      "word": "syllabus",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An outline listing course readings, deadlines, and grading rules.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Check the ___ before emailing about the midterm date.",
+      "clozeDistractors": [
+        "faculty",
+        "freshman"
+      ]
+    },
+    {
+      "word": "enrollment",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The formal process of registering for university classes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Online course ___ opens Monday morning at nine.",
+      "clozeDistractors": [
+        "alumni",
+        "campus"
+      ],
+      "wordFormation": {
+        "root": "ENROLL",
+        "sentence": "Student ___ rose ten percent this autumn.",
+        "answer": "enrollment"
+      }
+    },
+    {
+      "word": "dean",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A senior administrator leading a university faculty or college.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ of Medicine congratulated the graduating doctors.",
+      "clozeDistractors": [
+        "bachelor",
+        "graduate"
+      ]
+    },
+    {
+      "word": "faculty",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "All professors and teaching staff within an academic division.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Both ___ and students collaborated on the robotics exhibition.",
+      "clozeDistractors": [
+        "seminar",
+        "syllabus"
+      ]
+    },
+    {
+      "word": "internship",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Temporary practical work experience gained while studying.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her summer design ___ turned into a full-time job offer.",
+      "clozeDistractors": [
+        "graduate",
+        "alumni"
+      ]
+    },
+    {
+      "word": "freshman",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A first-year student beginning university or high school.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Campus mentors help every ___ navigate the library system.",
+      "clozeDistractors": [
+        "dormitory",
+        "lecture"
+      ]
+    },
+    {
+      "word": "alumni",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Former graduates of a particular school or university.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Generous ___ funded a brand-new innovation lab on campus.",
+      "clozeDistractors": [
+        "enrollment",
+        "tuition"
+      ]
+    },
+    {
+      "word": "credit",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A unit measuring the workload value of a college course.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Each laboratory course counts for four academic ___s.",
+      "clozeDistractors": [
+        "internship",
+        "enrollment"
+      ]
+    },
+    {
+      "word": "deadline",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The exact final date and time a task must be submitted.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Upload your lab report two hours before the midnight ___.",
+      "clozeDistractors": [
+        "credit",
+        "alumni"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'a deadline'?",
+        "correct": [
+          "meet",
+          "miss"
+        ],
+        "wrong": [
+          "drink",
+          "wash"
+        ]
+      }
+    },
+    {
+      "word": "bachelor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A standard first university degree such as BA or BSc.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She earned a ___'s degree in environmental science.",
+      "clozeDistractors": [
+        "lecture",
+        "seminar"
+      ]
+    }
+  ]
+}

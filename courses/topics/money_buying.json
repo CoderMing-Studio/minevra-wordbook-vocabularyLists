@@ -1,0 +1,261 @@
+{
+  "id": "money_buying",
+  "title": "Money, Buying & Paying",
+  "subtitle": "Coins, bills, wallets, prices, and everyday shopping",
+  "level": "A0–A1",
+  "illustration": "money_economics",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "coin",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small flat round piece of metal used as money.",
+      "visualKey": "coin",
+      "visualOnly": true,
+      "clozeSentence": "He dropped a shiny gold ___ into the street musician's hat.",
+      "clozeDistractors": [
+        "cash",
+        "wallet"
+      ]
+    },
+    {
+      "word": "banknote",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A printed paper bill representing official currency value.",
+      "visualKey": "banknote",
+      "visualOnly": true,
+      "clozeSentence": "She handed the florist a crisp twenty-euro ___.",
+      "clozeDistractors": [
+        "receipt",
+        "price tag"
+      ]
+    },
+    {
+      "word": "cash",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Physical paper bills and coins rather than digital cards.",
+      "visualKey": "cash",
+      "visualOnly": true,
+      "clozeSentence": "The tiny village bakery only accepts ___ at the counter.",
+      "clozeDistractors": [
+        "price tag",
+        "atm"
+      ]
+    },
+    {
+      "word": "wallet",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A folding pocket case holding money and cards.",
+      "visualKey": "wallet",
+      "visualOnly": true,
+      "clozeSentence": "He checked his leather ___ before boarding the ferry.",
+      "clozeDistractors": [
+        "barcode",
+        "change"
+      ]
+    },
+    {
+      "word": "credit card",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A plastic payment card used to pay now and settle monthly.",
+      "visualKey": "credit_card",
+      "visualOnly": true,
+      "clozeSentence": "Tap your ___ lightly on the contactless reader.",
+      "clozeDistractors": [
+        "buy",
+        "wallet"
+      ]
+    },
+    {
+      "word": "receipt",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A printed paper proof showing what you bought and paid.",
+      "visualKey": "receipt",
+      "visualOnly": true,
+      "clozeSentence": "Keep the ___ in case the shoes need a different size.",
+      "clozeDistractors": [
+        "price",
+        "discount"
+      ]
+    },
+    {
+      "word": "cash register",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A counter machine tallying purchases and storing cash.",
+      "visualKey": "cash_register",
+      "visualOnly": true,
+      "clozeSentence": "The drawer of the ___ popped open with a bright chime.",
+      "clozeDistractors": [
+        "coin",
+        "buy"
+      ]
+    },
+    {
+      "word": "piggy bank",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A cute coin box used by kids to save spare change.",
+      "visualKey": "piggy_bank",
+      "visualOnly": true,
+      "clozeSentence": "Every evening she slipped extra coins into her pink ___.",
+      "clozeDistractors": [
+        "wallet",
+        "refund"
+      ]
+    },
+    {
+      "word": "price tag",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small label showing how much an item costs.",
+      "visualKey": "price_tag",
+      "visualOnly": true,
+      "clozeSentence": "Check the ___ on the coat sleeve before trying it on.",
+      "clozeDistractors": [
+        "cash register",
+        "credit card"
+      ]
+    },
+    {
+      "word": "discount",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A helpful price reduction off the usual cost.",
+      "visualKey": "discount",
+      "visualOnly": true,
+      "clozeSentence": "Students receive a twenty-percent ___ at the art museum.",
+      "clozeDistractors": [
+        "shopping cart",
+        "atm"
+      ]
+    },
+    {
+      "word": "shopping cart",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A wheeled metal basket pushed through supermarket aisles.",
+      "visualKey": "shopping_cart",
+      "visualOnly": true,
+      "clozeSentence": "They rolled a full ___ toward the checkout lane.",
+      "clozeDistractors": [
+        "atm",
+        "sell"
+      ]
+    },
+    {
+      "word": "barcode",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Black-and-white stripes scanned at checkout to read a price.",
+      "visualKey": "barcode",
+      "visualOnly": true,
+      "clozeSentence": "Hold the book's ___ right under the red laser beam.",
+      "clozeDistractors": [
+        "pay",
+        "coin"
+      ]
+    },
+    {
+      "word": "safe",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A strong locked steel box protecting valuables and cash.",
+      "visualKey": "safe",
+      "visualOnly": true,
+      "clozeSentence": "The hotel room includes a small digital ___ for passports.",
+      "clozeDistractors": [
+        "refund",
+        "receipt"
+      ]
+    },
+    {
+      "word": "atm",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An automated wall machine letting you withdraw cash anytime.",
+      "visualKey": "atm",
+      "visualOnly": true,
+      "clozeSentence": "I stopped at the corner ___ to take out travel cash.",
+      "clozeDistractors": [
+        "cash",
+        "shopping cart"
+      ]
+    },
+    {
+      "word": "buy",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To get something by paying money for it.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We went downtown to ___ warm blankets for winter.",
+      "clozeDistractors": [
+        "receipt",
+        "pay"
+      ]
+    },
+    {
+      "word": "sell",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To offer goods or services in exchange for money.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Local growers ___ fresh cherries at Saturday's market.",
+      "clozeDistractors": [
+        "price tag",
+        "banknote"
+      ]
+    },
+    {
+      "word": "pay",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To give money owed for a meal, ticket, or service.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Let's split the dinner bill and ___ right at the table.",
+      "clozeDistractors": [
+        "barcode",
+        "cash register"
+      ],
+      "collocations": {
+        "prompt": "Which nouns pair with 'pay'?",
+        "correct": [
+          "a bill",
+          "in cash"
+        ],
+        "wrong": [
+          "a tree",
+          "a cloud"
+        ]
+      }
+    },
+    {
+      "word": "price",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The exact amount of money required to purchase something.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ticket ___ includes both ferry crossings and lunch.",
+      "clozeDistractors": [
+        "buy",
+        "barcode"
+      ]
+    },
+    {
+      "word": "change",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Leftover money returned when you pay more than the total.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The cashier smiled and handed back three dollars in ___.",
+      "clozeDistractors": [
+        "price",
+        "pay"
+      ]
+    },
+    {
+      "word": "refund",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Money paid back when returning a faulty or unwanted item.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The store issued a full ___ for the cracked mug.",
+      "clozeDistractors": [
+        "banknote",
+        "cash"
+      ]
+    }
+  ]
+}

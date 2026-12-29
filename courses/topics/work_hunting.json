@@ -1,0 +1,303 @@
+{
+  "id": "work_hunting",
+  "title": "Job Hunting, CVs & Interviews",
+  "subtitle": "Applications, resumes, negotiations, and hiring stages",
+  "level": "B1–B2",
+  "illustration": "work_career",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "resume",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A concise summary of work experience, skills, and education.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Tailor your ___ to highlight results matching the job description.",
+      "clozeDistractors": [
+        "interview",
+        "recruiter"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'a resume'?",
+        "correct": [
+          "update",
+          "submit"
+        ],
+        "wrong": [
+          "boil",
+          "drive"
+        ]
+      }
+    },
+    {
+      "word": "applicant",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A candidate formally applying for an open position.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every ___ completed a short practical design exercise.",
+      "clozeDistractors": [
+        "reference",
+        "benefits"
+      ],
+      "wordFormation": {
+        "root": "APPLY",
+        "sentence": "Over sixty qualified ___s sent portfolios.",
+        "answer": "applicant"
+      }
+    },
+    {
+      "word": "interview",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A structured conversation evaluating a candidate for a role.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Prepare real project stories before your technical ___.",
+      "clozeDistractors": [
+        "benefits",
+        "negotiate"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'an interview'?",
+        "correct": [
+          "ace",
+          "attend"
+        ],
+        "wrong": [
+          "cook",
+          "swim"
+        ]
+      }
+    },
+    {
+      "word": "recruiter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A hiring specialist who searches for and screens candidates.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ walked him through each stage of the hiring loop.",
+      "clozeDistractors": [
+        "cover letter",
+        "networking"
+      ]
+    },
+    {
+      "word": "qualification",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An official degree, certificate, or skill needed for a job.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Bilingual fluency is a strong ___ for diplomatic roles.",
+      "clozeDistractors": [
+        "shortlist",
+        "recruiter"
+      ],
+      "wordFormation": {
+        "root": "QUALIFY",
+        "sentence": "Her nursing ___ is recognized across Europe.",
+        "answer": "qualification"
+      }
+    },
+    {
+      "word": "reference",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A former manager or mentor willing to vouch for your work.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Always ask permission before listing someone as a job ___.",
+      "clozeDistractors": [
+        "freelance",
+        "contract"
+      ]
+    },
+    {
+      "word": "portfolio",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A curated showcase of your best completed projects or artwork.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her interactive web ___ immediately impressed the art director.",
+      "clozeDistractors": [
+        "resume",
+        "shortlist"
+      ]
+    },
+    {
+      "word": "salary",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A fixed regular payment earned monthly or annually for a job.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Research fair market ranges before discussing ___ expectations.",
+      "clozeDistractors": [
+        "recruiter",
+        "hire"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'a salary'?",
+        "correct": [
+          "negotiate",
+          "earn"
+        ],
+        "wrong": [
+          "paint",
+          "fly"
+        ]
+      }
+    },
+    {
+      "word": "benefits",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Non-wage perks such as health insurance or paid leave.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Strong dental coverage and flexible hours were key job ___.",
+      "clozeDistractors": [
+        "portfolio",
+        "qualification"
+      ]
+    },
+    {
+      "word": "contract",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A binding written agreement stating job duties and terms.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Read the notice period carefully before signing your ___.",
+      "clozeDistractors": [
+        "vacancy",
+        "negotiate"
+      ]
+    },
+    {
+      "word": "vacancy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An unfilled job opening currently accepting applications.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The hospital posted a new ___ for a pediatric nurse.",
+      "clozeDistractors": [
+        "negotiate",
+        "onboarding"
+      ]
+    },
+    {
+      "word": "cover letter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A brief personalized letter explaining why you fit a role.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her ___ connected her volunteer work directly to the mission.",
+      "clozeDistractors": [
+        "resign",
+        "resume"
+      ]
+    },
+    {
+      "word": "probation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An initial trial period evaluating a newly hired employee.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "After a smooth three-month ___, his role became permanent.",
+      "clozeDistractors": [
+        "hire",
+        "reference"
+      ]
+    },
+    {
+      "word": "negotiate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To discuss offer terms constructively to reach mutual agreement.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Polite facts help candidates ___ fair starting pay.",
+      "clozeDistractors": [
+        "interview",
+        "vacancy"
+      ],
+      "wordFormation": {
+        "root": "NEGOTIATE",
+        "sentence": "Open ___ produced a win-win schedule.",
+        "answer": "negotiation"
+      }
+    },
+    {
+      "word": "shortlist",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To select the top handful of candidates for final interviews.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The hiring panel decided to ___ five standout engineers.",
+      "clozeDistractors": [
+        "reference",
+        "resign"
+      ]
+    },
+    {
+      "word": "onboarding",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The orientation process welcoming and training a new hire.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Clear ___ guides help newcomers ship code in week one.",
+      "clozeDistractors": [
+        "benefits",
+        "applicant"
+      ]
+    },
+    {
+      "word": "resign",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To formally choose to leave your current job.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She gave four weeks' notice when deciding to ___.",
+      "clozeDistractors": [
+        "cover letter",
+        "portfolio"
+      ],
+      "wordFormation": {
+        "root": "RESIGN",
+        "sentence": "He handed in his polite letter of ___.",
+        "answer": "resignation"
+      }
+    },
+    {
+      "word": "freelance",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Working independently for multiple clients rather than one employer.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "As a ___ illustrator, she chooses books from global publishers.",
+      "clozeDistractors": [
+        "shortlist",
+        "cover letter"
+      ]
+    },
+    {
+      "word": "networking",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Building genuine professional connections across your field.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Attending local tech meetups makes ___ feel natural.",
+      "clozeDistractors": [
+        "freelance",
+        "resign"
+      ]
+    },
+    {
+      "word": "hire",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To officially employ someone for a paid role.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The bakery plans to ___ two extra pastry chefs for summer.",
+      "clozeDistractors": [
+        "applicant",
+        "interview"
+      ]
+    }
+  ]
+}

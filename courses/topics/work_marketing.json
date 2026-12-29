@@ -1,0 +1,281 @@
+{
+  "id": "work_marketing",
+  "title": "Management, Marketing & Startups",
+  "subtitle": "Branding, growth, product launches, and venture building",
+  "level": "B2–C1",
+  "illustration": "work_career",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "startup",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A young fast-growing company testing a scalable new idea.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Their climate ___ built smart thermostats for old apartments.",
+      "clozeDistractors": [
+        "brand",
+        "campaign"
+      ]
+    },
+    {
+      "word": "founder",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An entrepreneur who creates and launches a new company.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ personally answered the first thousand customer emails.",
+      "clozeDistractors": [
+        "pitch",
+        "profit margin"
+      ]
+    },
+    {
+      "word": "brand",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The recognizable identity, voice, and trust behind a product.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Consistent quality builds a beloved ___ faster than loud ads.",
+      "clozeDistractors": [
+        "profit margin",
+        "scalable"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'a brand'?",
+        "correct": [
+          "build",
+          "strengthen"
+        ],
+        "wrong": [
+          "boil",
+          "sweep"
+        ]
+      }
+    },
+    {
+      "word": "campaign",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A coordinated set of marketing messages with a clear goal.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Their playful billboard ___ doubled app downloads overnight.",
+      "clozeDistractors": [
+        "retention",
+        "pivot"
+      ]
+    },
+    {
+      "word": "target audience",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The specific group of customers a product is designed to serve.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Interviewing your ___ reveals which problems truly matter.",
+      "clozeDistractors": [
+        "niche",
+        "campaign"
+      ]
+    },
+    {
+      "word": "pitch",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A concise persuasive presentation winning investors or clients.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her three-minute ___ clearly showed real customer traction.",
+      "clozeDistractors": [
+        "kpi",
+        "competitor"
+      ]
+    },
+    {
+      "word": "funding",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Capital raised to build, hire, and expand a business.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Seed ___ enabled the lab to manufacture its first sensor batch.",
+      "clozeDistractors": [
+        "startup",
+        "niche"
+      ]
+    },
+    {
+      "word": "revenue",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Total income earned from selling products or services.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Recurring subscriptions gave the studio predictable monthly ___.",
+      "clozeDistractors": [
+        "campaign",
+        "acquisition"
+      ],
+      "oddOneOut": {
+        "words": [
+          "revenue",
+          "income",
+          "sales",
+          "expense"
+        ],
+        "odd": "expense",
+        "reason": "'Expense' is money spent out, while the others are money coming in."
+      }
+    },
+    {
+      "word": "profit margin",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The percentage of sales revenue remaining after all costs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cutting shipping waste boosted their healthy ___.",
+      "clozeDistractors": [
+        "funding",
+        "target audience"
+      ]
+    },
+    {
+      "word": "competitor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A rival company offering similar solutions in the same market.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Study each ___ carefully, then focus relentlessly on users.",
+      "clozeDistractors": [
+        "launch",
+        "scalable"
+      ],
+      "wordFormation": {
+        "root": "COMPETE",
+        "sentence": "Fair ___ pushes every airline to improve service.",
+        "answer": "competition"
+      }
+    },
+    {
+      "word": "launch",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To introduce a new product publicly to the market.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They plan to ___ the Android edition next spring.",
+      "clozeDistractors": [
+        "scalable",
+        "positioning"
+      ]
+    },
+    {
+      "word": "retention",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "How successfully a product keeps existing users returning.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Thoughtful customer support drives long-term user ___.",
+      "clozeDistractors": [
+        "stakeholder",
+        "startup"
+      ],
+      "wordFormation": {
+        "root": "RETAIN",
+        "sentence": "High ___ proves people genuinely love the service.",
+        "answer": "retention"
+      }
+    },
+    {
+      "word": "conversion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Turning an interested visitor into an active buyer or user.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Simplifying sign-up lifted page ___ by eighteen percent.",
+      "clozeDistractors": [
+        "acquisition",
+        "pitch"
+      ]
+    },
+    {
+      "word": "scalable",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Able to grow smoothly to serve many more users without breaking.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cloud architecture makes the learning platform highly ___.",
+      "clozeDistractors": [
+        "brand",
+        "launch"
+      ]
+    },
+    {
+      "word": "niche",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A focused specialized segment of a broader market.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They thrived by serving the ___ of left-handed guitarists.",
+      "clozeDistractors": [
+        "pitch",
+        "stakeholder"
+      ]
+    },
+    {
+      "word": "positioning",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "How a brand distinctly sets itself apart in customers' minds.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Clear ___ made customers immediately recognize its durability.",
+      "clozeDistractors": [
+        "profit margin",
+        "founder"
+      ]
+    },
+    {
+      "word": "stakeholder",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Any person or group directly affected by a project's decisions.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Align every ___ early before locking the annual roadmap.",
+      "clozeDistractors": [
+        "retention",
+        "funding"
+      ]
+    },
+    {
+      "word": "kpi",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A key performance indicator measuring progress toward a goal.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Response speed is our support team's primary ___.",
+      "clozeDistractors": [
+        "niche",
+        "retention"
+      ]
+    },
+    {
+      "word": "pivot",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To strategically shift a business direction based on feedback.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "User interviews convinced the founders to ___ from hardware to software.",
+      "clozeDistractors": [
+        "kpi",
+        "stakeholder"
+      ]
+    },
+    {
+      "word": "acquisition",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Buying another company or gaining new paying customers.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Word-of-mouth referrals lowered customer ___ costs dramatically.",
+      "clozeDistractors": [
+        "founder",
+        "brand"
+      ]
+    }
+  ]
+}

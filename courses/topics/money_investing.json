@@ -1,0 +1,265 @@
+{
+  "id": "money_investing",
+  "title": "Investing, Stocks & Markets",
+  "subtitle": "Shares, portfolios, risk, dividends, and financial markets",
+  "level": "B2–C1",
+  "illustration": "money_economics",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "stock",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A fractional ownership share in a publicly traded company.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Buying broad index funds spreads risk better than one ___.",
+      "clozeDistractors": [
+        "portfolio",
+        "dividend"
+      ]
+    },
+    {
+      "word": "bond",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A fixed-income loan certificate issued by governments or firms.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Conservative portfolios mix stable government ___s with equities.",
+      "clozeDistractors": [
+        "liability",
+        "yield"
+      ]
+    },
+    {
+      "word": "portfolio",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An investor's complete collection of financial holdings.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rebalancing your ___ annually keeps risk aligned with goals.",
+      "clozeDistractors": [
+        "yield",
+        "valuation"
+      ]
+    },
+    {
+      "word": "dividend",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A portion of company profits distributed regularly to shareholders.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Reinvesting quarterly ___s accelerates long-term growth.",
+      "clozeDistractors": [
+        "bear market",
+        "index fund"
+      ]
+    },
+    {
+      "word": "asset",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Any resource owned that holds measurable economic value.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Real estate, cash, and patents are distinct classes of ___s.",
+      "clozeDistractors": [
+        "compound",
+        "dividend"
+      ],
+      "oddOneOut": {
+        "words": [
+          "asset",
+          "equity",
+          "property",
+          "liability"
+        ],
+        "odd": "liability",
+        "reason": "'Liability' is a financial obligation owed, not owned value."
+      }
+    },
+    {
+      "word": "liability",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A legal debt or financial obligation a person or firm owes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Keeping household ___s low builds lasting resilience.",
+      "clozeDistractors": [
+        "capital",
+        "liquidity"
+      ]
+    },
+    {
+      "word": "volatile",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Prone to sudden rapid swings up or down in market price.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Young tech shares can be far more ___ than utility companies.",
+      "clozeDistractors": [
+        "stock",
+        "compound"
+      ],
+      "wordFormation": {
+        "root": "VOLATILE",
+        "sentence": "Long-term investors stay calm despite short-term ___.",
+        "answer": "volatility"
+      }
+    },
+    {
+      "word": "diversify",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To spread investments across sectors so one drop hurts less.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Advisors always urge savers to ___ globally across assets.",
+      "clozeDistractors": [
+        "dividend",
+        "return"
+      ]
+    },
+    {
+      "word": "yield",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The annual income return earned as a percentage of cost.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rising rates pushed ten-year treasury ___s upward.",
+      "clozeDistractors": [
+        "volatile",
+        "asset"
+      ]
+    },
+    {
+      "word": "liquidity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "How quickly an asset can convert into cash without losing value.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Checking deposits offer instant ___, unlike selling a house.",
+      "clozeDistractors": [
+        "bull market",
+        "valuation"
+      ]
+    },
+    {
+      "word": "bull market",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sustained period of rising prices and upbeat investor mood.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Strong earnings fueled a three-year ___ across tech indexes.",
+      "clozeDistractors": [
+        "valuation",
+        "equity"
+      ]
+    },
+    {
+      "word": "bear market",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A prolonged market downturn marked by falling asset prices.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Patient investors avoid panic-selling during a steep ___.",
+      "clozeDistractors": [
+        "hedge",
+        "stock"
+      ]
+    },
+    {
+      "word": "broker",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A licensed intermediary executing buy and sell market orders.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Low-cost online ___s made index investing accessible to everyone.",
+      "clozeDistractors": [
+        "return",
+        "liability"
+      ]
+    },
+    {
+      "word": "valuation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An analytical estimate of what a business is truly worth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Steady cash flow justified the clean-energy firm's high ___.",
+      "clozeDistractors": [
+        "portfolio",
+        "bull market"
+      ]
+    },
+    {
+      "word": "compound",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To earn returns not only on original money but on prior gains.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Small monthly savings ___ dramatically over thirty years.",
+      "clozeDistractors": [
+        "liability",
+        "hedge"
+      ]
+    },
+    {
+      "word": "equity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Ownership value in a business or home after subtracting debts.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Early employees received modest ___ alongside their salary.",
+      "clozeDistractors": [
+        "yield",
+        "bond"
+      ]
+    },
+    {
+      "word": "hedge",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To place a balancing trade reducing exposure to sudden loss.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Airlines often ___ fuel prices months before peak travel season.",
+      "clozeDistractors": [
+        "bear market",
+        "volatile"
+      ]
+    },
+    {
+      "word": "capital",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Financial wealth available to fund ventures or investments.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Venture ___ helps ambitious labs commercialize new medicine.",
+      "clozeDistractors": [
+        "compound",
+        "bear market"
+      ]
+    },
+    {
+      "word": "index fund",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A low-fee basket automatically tracking a whole market index.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Many beginners start with a single global ___.",
+      "clozeDistractors": [
+        "capital",
+        "hedge"
+      ]
+    },
+    {
+      "word": "return",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Total financial gain or loss earned on an investment.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Always compare expected ___ alongside potential downside risk.",
+      "clozeDistractors": [
+        "bond",
+        "portfolio"
+      ]
+    }
+  ]
+}

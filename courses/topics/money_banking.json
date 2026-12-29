@@ -1,0 +1,287 @@
+{
+  "id": "money_banking",
+  "title": "Banking & Personal Finance",
+  "subtitle": "Accounts, budgets, savings, loans, and everyday money habits",
+  "level": "A2–B1",
+  "illustration": "money_economics",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "account",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A personal financial record held with a bank.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She opened a student savings ___ with zero monthly fees.",
+      "clozeDistractors": [
+        "savings",
+        "deposit"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'a bank account'?",
+        "correct": [
+          "open",
+          "close"
+        ],
+        "wrong": [
+          "cook",
+          "climb"
+        ]
+      }
+    },
+    {
+      "word": "budget",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A monthly plan dividing income across needs, fun, and savings.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sticking to a simple weekly ___ prevented end-of-month stress.",
+      "clozeDistractors": [
+        "transfer",
+        "interest"
+      ]
+    },
+    {
+      "word": "savings",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Money set aside steadily for future goals or emergencies.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Building an emergency ___ fund brings calm peace of mind.",
+      "clozeDistractors": [
+        "interest",
+        "balance"
+      ]
+    },
+    {
+      "word": "deposit",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To place money safely into a bank account.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "You can ___ a paper check right from your banking app.",
+      "clozeDistractors": [
+        "tax",
+        "insurance"
+      ],
+      "oddOneOut": {
+        "words": [
+          "deposit",
+          "save",
+          "credit",
+          "withdraw"
+        ],
+        "odd": "withdraw",
+        "reason": "'Withdraw' takes money out, while the others put money in."
+      }
+    },
+    {
+      "word": "withdraw",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To take cash out of your bank balance.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Remember to check ATM fees before you ___ foreign currency.",
+      "clozeDistractors": [
+        "statement",
+        "deposit"
+      ],
+      "wordFormation": {
+        "root": "WITHDRAW",
+        "sentence": "A daily cash ___ limit protects your card.",
+        "answer": "withdrawal"
+      }
+    },
+    {
+      "word": "transfer",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To move funds electronically from one account to another.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Please ___ your share of the rent before the fifth.",
+      "clozeDistractors": [
+        "income",
+        "debt"
+      ]
+    },
+    {
+      "word": "loan",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Borrowed money repaid gradually over time with interest.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They took out a small business ___ to buy a coffee roaster.",
+      "clozeDistractors": [
+        "account",
+        "statement"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'a loan'?",
+        "correct": [
+          "take out",
+          "repay"
+        ],
+        "wrong": [
+          "paint",
+          "swim"
+        ]
+      }
+    },
+    {
+      "word": "mortgage",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A long-term bank loan specifically for buying a home.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Comparing rates saved thousands over their twenty-year ___.",
+      "clozeDistractors": [
+        "deposit",
+        "pension"
+      ]
+    },
+    {
+      "word": "interest",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Extra percentage earned on savings or charged on borrowed money.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "High-yield accounts pay stronger annual ___ on deposits.",
+      "clozeDistractors": [
+        "loan",
+        "withdraw"
+      ]
+    },
+    {
+      "word": "debt",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Total money owed to lenders, banks, or credit companies.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Paying off high-rate credit card ___ first saves real cash.",
+      "clozeDistractors": [
+        "invoice",
+        "balance"
+      ]
+    },
+    {
+      "word": "invoice",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An itemized bill requesting payment for completed work.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The freelance photographer sent an ___ after delivering photos.",
+      "clozeDistractors": [
+        "balance",
+        "overdraft"
+      ]
+    },
+    {
+      "word": "tax",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Required public contribution funding schools, roads, and care.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Remember that sales ___ is added at checkout in some regions.",
+      "clozeDistractors": [
+        "expense",
+        "account"
+      ]
+    },
+    {
+      "word": "currency",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The official money system used within a country.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Check the live exchange rate before swapping foreign ___.",
+      "clozeDistractors": [
+        "pension",
+        "transfer"
+      ]
+    },
+    {
+      "word": "balance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The current exact amount of money remaining in an account.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She glanced at her mobile app to check her account ___.",
+      "clozeDistractors": [
+        "savings",
+        "invoice"
+      ]
+    },
+    {
+      "word": "statement",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A monthly summary listing every deposit and purchase.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Review your card ___ carefully for any unfamiliar charges.",
+      "clozeDistractors": [
+        "transfer",
+        "expense"
+      ]
+    },
+    {
+      "word": "overdraft",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Spending slightly more than the funds currently in an account.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Alerts warn you early to avoid a costly ___ fee.",
+      "clozeDistractors": [
+        "interest",
+        "budget"
+      ]
+    },
+    {
+      "word": "expense",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Any regular or one-off cost paid out of your budget.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Groceries and transit are our two biggest monthly ___s.",
+      "clozeDistractors": [
+        "tax",
+        "loan"
+      ]
+    },
+    {
+      "word": "income",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Money earned regularly from wages, crafts, or investments.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Save at least ten percent of your net monthly ___.",
+      "clozeDistractors": [
+        "statement",
+        "tax"
+      ]
+    },
+    {
+      "word": "insurance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Protection covering major medical, travel, or home losses.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Travel ___ covered her clinic visit abroad effortlessly.",
+      "clozeDistractors": [
+        "income",
+        "expense"
+      ]
+    },
+    {
+      "word": "pension",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Regular retirement income saved across a working career.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Contributing early lets your ___ compound for decades.",
+      "clozeDistractors": [
+        "budget",
+        "savings"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "id": "work_careers_2",
+  "title": "Specialized Careers 2",
+  "subtitle": "Modern technical, legal, medical, and creative professions",
+  "level": "A2–B1",
+  "illustration": "work_career",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "architect",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A professional who designs safe and inspiring buildings.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ sketched a sunlit library powered by rooftop solar panels.",
+      "clozeDistractors": [
+        "lawyer",
+        "accountant"
+      ]
+    },
+    {
+      "word": "engineer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A specialist applying science and math to build systems.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A civil ___ inspected the steel cables of the suspension bridge.",
+      "clozeDistractors": [
+        "pharmacist",
+        "surgeon"
+      ]
+    },
+    {
+      "word": "lawyer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A legal expert who advises clients and argues in court.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her ___ reviewed every clause of the rental contract carefully.",
+      "clozeDistractors": [
+        "surgeon",
+        "programmer"
+      ]
+    },
+    {
+      "word": "accountant",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A financial specialist managing budgets, ledgers, and taxes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Our ___ prepares clear quarterly tax filings for the studio.",
+      "clozeDistractors": [
+        "carpenter",
+        "designer"
+      ]
+    },
+    {
+      "word": "journalist",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A reporter who investigates and writes trustworthy news.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ interviewed local fishermen about coastal restoration.",
+      "clozeDistractors": [
+        "photographer",
+        "accountant"
+      ]
+    },
+    {
+      "word": "pharmacist",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A licensed specialist who prepares and explains medicines.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ask the ___ whether to take those tablets after meals.",
+      "clozeDistractors": [
+        "scientist",
+        "electrician"
+      ]
+    },
+    {
+      "word": "veterinarian",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A doctor specializing in medical care for animals.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The gentle ___ checked our puppy's paws and vaccines.",
+      "clozeDistractors": [
+        "architect",
+        "photographer"
+      ]
+    },
+    {
+      "word": "psychologist",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A specialist studying human thoughts, habits, and well-being.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A sports ___ helps athletes stay calm under finals pressure.",
+      "clozeDistractors": [
+        "accountant",
+        "consultant"
+      ]
+    },
+    {
+      "word": "surgeon",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A doctor trained to perform delicate medical operations.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The heart ___ led a six-member surgical team seamlessly.",
+      "clozeDistractors": [
+        "veterinarian",
+        "journalist"
+      ]
+    },
+    {
+      "word": "electrician",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A skilled specialist who installs and repairs electrical wiring.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Call a certified ___ whenever a circuit breaker keeps tripping.",
+      "clozeDistractors": [
+        "plumber",
+        "programmer"
+      ]
+    },
+    {
+      "word": "plumber",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A technician who installs and fixes water pipes and drains.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ repaired the leaking kitchen valve within minutes.",
+      "clozeDistractors": [
+        "programmer",
+        "paramedic"
+      ]
+    },
+    {
+      "word": "carpenter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A craftsperson who shapes and joins wood into furniture or roofs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ hand-crafted oak bookshelves for the reading room.",
+      "clozeDistractors": [
+        "librarian",
+        "architect"
+      ]
+    },
+    {
+      "word": "translator",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A language expert converting written texts across languages.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A literary ___ preserves rhythm as well as literal meaning.",
+      "clozeDistractors": [
+        "consultant",
+        "pharmacist"
+      ]
+    },
+    {
+      "word": "programmer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A software developer who writes and debugs computer code.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ automated daily backups with a crisp Python script.",
+      "clozeDistractors": [
+        "lawyer",
+        "plumber"
+      ]
+    },
+    {
+      "word": "photographer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A visual professional capturing images with skill and light.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A wildlife ___ waited silently for hours to film snow leopards.",
+      "clozeDistractors": [
+        "pharmacist",
+        "librarian"
+      ]
+    },
+    {
+      "word": "paramedic",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An emergency medical responder providing rapid urgent care.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Each ___ on the ambulance trains for split-second triage.",
+      "clozeDistractors": [
+        "surgeon",
+        "engineer"
+      ]
+    },
+    {
+      "word": "librarian",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An information specialist organizing collections and helping readers.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ recommended three rare atlases for our project.",
+      "clozeDistractors": [
+        "carpenter",
+        "veterinarian"
+      ]
+    },
+    {
+      "word": "scientist",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A researcher systematically discovering how the natural world works.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A marine ___ tagged sea turtles to map ocean currents.",
+      "clozeDistractors": [
+        "photographer",
+        "carpenter"
+      ]
+    },
+    {
+      "word": "designer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A creator crafting functional visual products, apps, or spaces.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The UX ___ simplified the checkout screen into two clean taps.",
+      "clozeDistractors": [
+        "scientist",
+        "librarian"
+      ]
+    },
+    {
+      "word": "consultant",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An experienced advisor hired to solve specialized business challenges.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They hired an energy ___ to cut factory electricity waste.",
+      "clozeDistractors": [
+        "engineer",
+        "lawyer"
+      ]
+    }
+  ]
+}

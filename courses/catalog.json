@@ -757,45 +757,45 @@
               "id": "edu_classroom",
               "title": "Classroom & School Supplies",
               "level": "A0–A1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/edu_classroom.json"
             },
             {
               "id": "edu_subjects",
               "title": "School Subjects & Exams",
               "level": "A1–A2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/edu_subjects.json"
             },
             {
               "id": "edu_university",
               "title": "University & Campus Life",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/edu_university.json"
             },
             {
               "id": "edu_research",
               "title": "Research, Essays & Presentations",
               "level": "B2–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/edu_research.json"
             },
             {
               "id": "edu_discourse",
               "title": "Academic Discourse & Analysis",
               "level": "C1–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/edu_discourse.json"
             }
           ]
@@ -811,63 +811,63 @@
               "id": "work_jobs_1",
               "title": "Common Jobs & Professions 1",
               "level": "A0–A1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/work_jobs_1.json"
             },
             {
               "id": "work_careers_2",
               "title": "Specialized Careers 2",
               "level": "A2–B1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/work_careers_2.json"
             },
             {
               "id": "work_office",
               "title": "Office Life & Teamwork",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/work_office.json"
             },
             {
               "id": "work_hunting",
               "title": "Job Hunting, CVs & Interviews",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/work_hunting.json"
             },
             {
               "id": "work_industry",
               "title": "Agriculture, Industry & Manufacturing",
               "level": "B1–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/work_industry.json"
             },
             {
               "id": "work_marketing",
               "title": "Management, Marketing & Startups",
               "level": "B2–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/work_marketing.json"
             },
             {
               "id": "work_leadership",
               "title": "Corporate Strategy & Leadership",
               "level": "C1–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/work_leadership.json"
             }
           ]
@@ -883,36 +883,36 @@
               "id": "money_buying",
               "title": "Money, Buying & Paying",
               "level": "A0–A1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/money_buying.json"
             },
             {
               "id": "money_banking",
               "title": "Banking & Personal Finance",
               "level": "A2–B1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/money_banking.json"
             },
             {
               "id": "money_investing",
               "title": "Investing, Stocks & Markets",
               "level": "B2–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/money_investing.json"
             },
             {
               "id": "money_macro",
               "title": "Macroeconomics & Global Trade",
               "level": "C1–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/money_macro.json"
             }
           ]
@@ -928,45 +928,45 @@
               "id": "tech_devices_1",
               "title": "Everyday Devices & Gadgets 1",
               "level": "A1–A2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/tech_devices_1.json"
             },
             {
               "id": "tech_internet_2",
               "title": "Internet, Apps & Social Media 2",
               "level": "A2–B1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/tech_internet_2.json"
             },
             {
               "id": "tech_software_3",
               "title": "Software, Coding & Hardware 3",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/tech_software_3.json"
             },
             {
               "id": "tech_ai_4",
               "title": "AI, Cybersecurity & Tech Ethics 4",
               "level": "B2–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/tech_ai_4.json"
             },
             {
               "id": "tech_communication",
               "title": "Phone, Email & Communication",
               "level": "A2–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/tech_communication.json"
             }
           ]
@@ -982,36 +982,36 @@
               "id": "science_planets_1",
               "title": "Basic Science & Planets 1",
               "level": "A2–B1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/science_planets_1.json"
             },
             {
               "id": "science_physics_2",
               "title": "Physics, Chemistry & Math Core 2",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/science_physics_2.json"
             },
             {
               "id": "science_space_3",
               "title": "Space Exploration & Astronomy 3",
               "level": "B2–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/science_space_3.json"
             },
             {
               "id": "science_method_4",
               "title": "Scientific Method, Data & Theories 4",
               "level": "B2–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/science_method_4.json"
             }
           ]

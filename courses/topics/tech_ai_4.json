@@ -1,0 +1,276 @@
+{
+  "id": "tech_ai_4",
+  "title": "AI, Cybersecurity & Tech Ethics 4",
+  "subtitle": "Machine learning, encryption, privacy, and digital trust",
+  "level": "B2–C2",
+  "illustration": "tech_digital",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "encryption",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Scrambling data mathematically so only authorized keys can read it.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "End-to-end ___ keeps private messages unreadable in transit.",
+      "clozeDistractors": [
+        "malware",
+        "phishing"
+      ],
+      "wordFormation": {
+        "root": "ENCRYPT",
+        "sentence": "Modern messaging relies on strong ___.",
+        "answer": "encryption"
+      }
+    },
+    {
+      "word": "firewall",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A security barrier filtering unsafe incoming or outgoing traffic.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The company ___ blocked suspicious login probes immediately.",
+      "clozeDistractors": [
+        "neural network",
+        "privacy"
+      ]
+    },
+    {
+      "word": "malware",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Harmful software designed to damage, spy on, or hijack devices.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Only install apps from verified stores to avoid sneaky ___.",
+      "clozeDistractors": [
+        "privacy",
+        "hallucinate"
+      ]
+    },
+    {
+      "word": "phishing",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Deceptive emails or links tricking people into revealing passwords.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Check the sender domain carefully to spot a ___ attempt.",
+      "clozeDistractors": [
+        "biometric",
+        "alignment"
+      ]
+    },
+    {
+      "word": "authentication",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Verifying a user's true identity before granting account access.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Two-factor ___ stops intruders even if a password leaks.",
+      "clozeDistractors": [
+        "deepfake",
+        "phishing"
+      ],
+      "wordFormation": {
+        "root": "AUTHENTICATE",
+        "sentence": "Biometric ___ unlocks your vault in a blink.",
+        "answer": "authentication"
+      }
+    },
+    {
+      "word": "neural network",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An AI model loosely inspired by connected layers of brain neurons.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A deep ___ learned to transcribe noisy speech accurately.",
+      "clozeDistractors": [
+        "ransomware",
+        "breach"
+      ]
+    },
+    {
+      "word": "training data",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Large curated examples used to teach a machine learning model.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Diverse unbiased ___ produces fairer medical diagnostics.",
+      "clozeDistractors": [
+        "encryption",
+        "deepfake"
+      ]
+    },
+    {
+      "word": "bias",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Systematic unfair skew baked into data, models, or decisions.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Auditors test hiring algorithms carefully to detect hidden ___.",
+      "clozeDistractors": [
+        "phishing",
+        "audit"
+      ]
+    },
+    {
+      "word": "privacy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The fundamental right to control how your personal data is used.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Local-first storage respects user ___ by design.",
+      "clozeDistractors": [
+        "training data",
+        "authentication"
+      ]
+    },
+    {
+      "word": "breach",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An unauthorized intrusion exposing protected data or systems.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Prompt patching prevented the vulnerability from becoming a ___.",
+      "clozeDistractors": [
+        "vulnerability",
+        "hallucinate"
+      ],
+      "collocations": {
+        "prompt": "Which nouns pair with 'breach'?",
+        "correct": [
+          "data",
+          "security"
+        ],
+        "wrong": [
+          "pillow",
+          "banana"
+        ]
+      }
+    },
+    {
+      "word": "vulnerability",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A security weakness an attacker could potentially exploit.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Security researchers responsibly reported the browser ___.",
+      "clozeDistractors": [
+        "hallucinate",
+        "transparency"
+      ]
+    },
+    {
+      "word": "biometric",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Using unique body traits like fingerprints or iris scans for ID.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Modern phones store ___ templates securely inside hardware chips.",
+      "clozeDistractors": [
+        "consent",
+        "encryption"
+      ]
+    },
+    {
+      "word": "autonomous",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Capable of sensing and acting independently without direct control.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An ___ warehouse shuttle pauses instantly if a worker steps near.",
+      "clozeDistractors": [
+        "audit",
+        "neural network"
+      ],
+      "wordFormation": {
+        "root": "AUTONOMOUS",
+        "sentence": "Safety rules define strict limits for machine ___.",
+        "answer": "autonomy"
+      }
+    },
+    {
+      "word": "hallucinate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "When an AI model invents plausible-sounding but false facts.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Always cross-check citations in case a language model ___s.",
+      "clozeDistractors": [
+        "malware",
+        "vulnerability"
+      ]
+    },
+    {
+      "word": "deepfake",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Synthetic hyper-realistic video or audio fabricated by AI.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Watermarking standards help journalists detect a deceptive ___.",
+      "clozeDistractors": [
+        "neural network",
+        "consent"
+      ]
+    },
+    {
+      "word": "transparency",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Open clarity about how an automated system makes decisions.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Public trust grows when AI makers commit to genuine ___.",
+      "clozeDistractors": [
+        "privacy",
+        "firewall"
+      ]
+    },
+    {
+      "word": "consent",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Clear, informed, voluntary permission given before collecting data.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Apps should ask for plain-English ___ before enabling tracking.",
+      "clozeDistractors": [
+        "biometric",
+        "training data"
+      ]
+    },
+    {
+      "word": "ransomware",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Malicious code locking files and demanding money to restore them.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Offline immutable backups neutralize ___ threats effectively.",
+      "clozeDistractors": [
+        "deepfake",
+        "biometric"
+      ]
+    },
+    {
+      "word": "alignment",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Ensuring powerful AI systems reliably follow safe human intent.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Research labs dedicate entire teams to long-term AI ___.",
+      "clozeDistractors": [
+        "ransomware",
+        "consent"
+      ]
+    },
+    {
+      "word": "audit",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An independent thorough inspection verifying safety or fairness.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An external security ___ confirmed zero leaks in the code.",
+      "clozeDistractors": [
+        "firewall",
+        "malware"
+      ]
+    }
+  ]
+}

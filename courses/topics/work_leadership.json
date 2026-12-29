@@ -1,0 +1,276 @@
+{
+  "id": "work_leadership",
+  "title": "Corporate Strategy & Leadership",
+  "subtitle": "Governance, executive strategy, mergers, and organizational vision",
+  "level": "C1–C2",
+  "illustration": "work_career",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "governance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The system of oversight, accountability, and rules guiding a firm.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Transparent board ___ builds lasting investor confidence.",
+      "clozeDistractors": [
+        "synergy",
+        "diversify"
+      ]
+    },
+    {
+      "word": "merger",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The formal union of two companies into one combined entity.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Regulators reviewed the airline ___ to safeguard fair ticket prices.",
+      "clozeDistractors": [
+        "restructure",
+        "accountability"
+      ]
+    },
+    {
+      "word": "synergy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Combined effort creating greater value than parts working alone.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Pairing battery research with grid software unlocked genuine ___.",
+      "clozeDistractors": [
+        "accountability",
+        "turnaround"
+      ]
+    },
+    {
+      "word": "diversify",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To expand into varied products or regions to reduce risk.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Smart exporters ___ across continents rather than relying on one buyer.",
+      "clozeDistractors": [
+        "monopoly",
+        "mitigate"
+      ],
+      "wordFormation": {
+        "root": "DIVERSIFY",
+        "sentence": "Product ___ shielded the firm during winter slowdowns.",
+        "answer": "diversification"
+      }
+    },
+    {
+      "word": "benchmark",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A high reference standard used to measure organizational performance.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Their safety record became the industry ___ for maritime shipping.",
+      "clozeDistractors": [
+        "conglomerate",
+        "diversify"
+      ]
+    },
+    {
+      "word": "restructure",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To reorganize teams, debt, or operations for stronger viability.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Leadership chose to ___ regional divisions into nimble hubs.",
+      "clozeDistractors": [
+        "stewardship",
+        "consensus"
+      ]
+    },
+    {
+      "word": "leverage",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To use an existing strength strategically for maximum impact.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They sought to ___ their rail network for rapid overnight parcels.",
+      "clozeDistractors": [
+        "governance",
+        "conglomerate"
+      ]
+    },
+    {
+      "word": "agile",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Quick to adapt plans and iterate smoothly as conditions shift.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An ___ product team ships small improvements every fortnight.",
+      "clozeDistractors": [
+        "diversify",
+        "foresight"
+      ],
+      "wordFormation": {
+        "root": "AGILE",
+        "sentence": "Organizational ___ matters most during sudden tech shifts.",
+        "answer": "agility"
+      }
+    },
+    {
+      "word": "accountability",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Clear ownership and responsibility for outcomes and decisions.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "True leadership fosters open ___ without a culture of blame.",
+      "clozeDistractors": [
+        "leverage",
+        "benchmark"
+      ]
+    },
+    {
+      "word": "consensus",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Broad shared agreement reached after thoughtful discussion.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The committee reached rare ___ on the ten-year carbon pledge.",
+      "clozeDistractors": [
+        "viability",
+        "turnaround"
+      ]
+    },
+    {
+      "word": "viability",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Practical ability of a venture to succeed and sustain itself.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Pilot stores tested the commercial ___ of refillable packaging.",
+      "clozeDistractors": [
+        "turnaround",
+        "roadmap"
+      ],
+      "wordFormation": {
+        "root": "VIABLE",
+        "sentence": "Low maintenance costs proved the project's long-term ___.",
+        "answer": "viability"
+      }
+    },
+    {
+      "word": "monopoly",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Exclusive market dominance by a single seller with no rivals.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Antitrust laws exist to prevent a harmful ___ from overcharging.",
+      "clozeDistractors": [
+        "alignment",
+        "governance"
+      ]
+    },
+    {
+      "word": "fiduciary",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Legally bound to act purely in the financial best interest of others.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Board directors uphold a strict ___ duty toward shareholders.",
+      "clozeDistractors": [
+        "foresight",
+        "restructure"
+      ]
+    },
+    {
+      "word": "turnaround",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A decisive recovery moving a struggling business back to health.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cutting complexity sparked an inspiring two-year ___.",
+      "clozeDistractors": [
+        "synergy",
+        "viability"
+      ]
+    },
+    {
+      "word": "conglomerate",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A vast corporation owning diverse businesses across industries.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The industrial ___ spun off its medical unit into an independent firm.",
+      "clozeDistractors": [
+        "restructure",
+        "alignment"
+      ]
+    },
+    {
+      "word": "roadmap",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A strategic long-term plan sequencing major product milestones.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Our three-year ___ prioritizes reliability before flashier add-ons.",
+      "clozeDistractors": [
+        "accountability",
+        "merger"
+      ]
+    },
+    {
+      "word": "alignment",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Shared clarity so every department pulls in the same direction.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Quarterly town halls maintain crisp strategic ___.",
+      "clozeDistractors": [
+        "monopoly",
+        "leverage"
+      ]
+    },
+    {
+      "word": "stewardship",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Responsible long-term care of resources, people, and reputation.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Family-owned vineyards often prize multi-generational ___.",
+      "clozeDistractors": [
+        "conglomerate",
+        "monopoly"
+      ]
+    },
+    {
+      "word": "mitigate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To proactively reduce the likelihood or severity of a risk.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Dual suppliers help ___ sudden port disruptions.",
+      "clozeDistractors": [
+        "stewardship",
+        "alignment"
+      ],
+      "collocations": {
+        "prompt": "Which nouns pair with 'mitigate'?",
+        "correct": [
+          "risk",
+          "impact"
+        ],
+        "wrong": [
+          "coffee",
+          "umbrella"
+        ]
+      }
+    },
+    {
+      "word": "foresight",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The wisdom to anticipate future trends and prepare early.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Investing in clean transit a decade ago showed remarkable ___.",
+      "clozeDistractors": [
+        "merger",
+        "synergy"
+      ]
+    }
+  ]
+}

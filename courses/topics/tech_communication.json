@@ -1,0 +1,260 @@
+{
+  "id": "tech_communication",
+  "title": "Phone, Email & Communication",
+  "subtitle": "Calls, messaging, polite emails, and clear correspondence",
+  "level": "A2–B2",
+  "illustration": "tech_digital",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "subject line",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The short title summarizing an email's topic before opening.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Write a clear ___ so busy recipients know why you wrote.",
+      "clozeDistractors": [
+        "voicemail",
+        "signal"
+      ]
+    },
+    {
+      "word": "attachment",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A PDF, photo, or document sent along inside an email.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Please see the signed invoice in the ___ below.",
+      "clozeDistractors": [
+        "hang up",
+        "recipient"
+      ],
+      "wordFormation": {
+        "root": "ATTACH",
+        "sentence": "Don't hit send before adding your promised ___.",
+        "answer": "attachment"
+      }
+    },
+    {
+      "word": "voicemail",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A recorded spoken message left when someone cannot answer.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She left a brief ___ confirming Tuesday's lunch time.",
+      "clozeDistractors": [
+        "recipient",
+        "mute"
+      ]
+    },
+    {
+      "word": "signal",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Cellular or wireless reception strength connecting your phone.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cell ___ fades inside the deep mountain tunnel.",
+      "clozeDistractors": [
+        "ringtone",
+        "etiquette"
+      ]
+    },
+    {
+      "word": "dial",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To enter a telephone number to place a voice call.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Always remember to ___ the country code when calling abroad.",
+      "clozeDistractors": [
+        "roaming",
+        "signal"
+      ]
+    },
+    {
+      "word": "hang up",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To end a telephone conversation and disconnect the call.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Wait to say goodbye warmly before you ___.",
+      "clozeDistractors": [
+        "urgent",
+        "inbox"
+      ]
+    },
+    {
+      "word": "forward",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To pass a received email or message along to someone else.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Could you ___ me the train booking confirmation?",
+      "clozeDistractors": [
+        "subject line",
+        "roaming"
+      ]
+    },
+    {
+      "word": "reply",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To respond back to a message, email, or question.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Thank you for taking time to ___ so thoughtfully.",
+      "clozeDistractors": [
+        "signal",
+        "clarify"
+      ]
+    },
+    {
+      "word": "recipient",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The person or address receiving an email, parcel, or call.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Double-check every ___ before hitting Reply All.",
+      "clozeDistractors": [
+        "forward",
+        "dial"
+      ]
+    },
+    {
+      "word": "inbox",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The main folder where newly arrived digital messages appear.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Archiving finished threads keeps your ___ calm and tidy.",
+      "clozeDistractors": [
+        "draft",
+        "mute"
+      ]
+    },
+    {
+      "word": "draft",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An unsent saved email you plan to review before sending.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Save tricky emails as a ___ and reread them with fresh eyes.",
+      "clozeDistractors": [
+        "mute",
+        "text"
+      ]
+    },
+    {
+      "word": "ringtone",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The melody or chime played when an incoming call arrives.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Switch your ___ to silent inside theaters and libraries.",
+      "clozeDistractors": [
+        "signature",
+        "subject line"
+      ]
+    },
+    {
+      "word": "conference call",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A multi-person voice or video call linking remote participants.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Mute your mic during a ___ whenever you aren't speaking.",
+      "clozeDistractors": [
+        "clarify",
+        "hang up"
+      ]
+    },
+    {
+      "word": "mute",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To temporarily silence your microphone or speaker audio.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Remember to ___ background noise while others present.",
+      "clozeDistractors": [
+        "voicemail",
+        "draft"
+      ]
+    },
+    {
+      "word": "roaming",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Using mobile data or calls on a partner network abroad.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Buy a local eSIM to skip steep international ___ charges.",
+      "clozeDistractors": [
+        "hang up",
+        "signature"
+      ]
+    },
+    {
+      "word": "text",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To send a short typed instant message from a phone.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Please ___ me once your plane lands safely.",
+      "clozeDistractors": [
+        "recipient",
+        "attachment"
+      ]
+    },
+    {
+      "word": "signature",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A neat automatic closing block with your name and contact info.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Keep your email ___ short with just your name and role.",
+      "clozeDistractors": [
+        "ringtone",
+        "forward"
+      ]
+    },
+    {
+      "word": "urgent",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Requiring immediate attention without delay.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Reserve the ___ tag strictly for true emergencies.",
+      "clozeDistractors": [
+        "roaming",
+        "ringtone"
+      ]
+    },
+    {
+      "word": "etiquette",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Polite thoughtful manners expected in calls and messages.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Good digital ___ respects people's evenings and weekends.",
+      "clozeDistractors": [
+        "urgent",
+        "signature"
+      ]
+    },
+    {
+      "word": "clarify",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To explain a point more plainly so no misunderstanding remains.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A two-minute phone call can ___ ten confusing emails.",
+      "clozeDistractors": [
+        "attachment",
+        "voicemail"
+      ],
+      "wordFormation": {
+        "root": "CLARIFY",
+        "sentence": "Thank you for that helpful ___.",
+        "answer": "clarification"
+      }
+    }
+  ]
+}

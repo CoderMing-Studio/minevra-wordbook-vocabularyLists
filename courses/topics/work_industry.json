@@ -1,0 +1,260 @@
+{
+  "id": "work_industry",
+  "title": "Agriculture, Industry & Manufacturing",
+  "subtitle": "Farming, factories, logistics, energy, and production lines",
+  "level": "B1–C1",
+  "illustration": "work_career",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "harvest",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The seasonal gathering of ripe crops from fields.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sunny September weather produced a record olive ___.",
+      "clozeDistractors": [
+        "livestock",
+        "factory"
+      ]
+    },
+    {
+      "word": "irrigation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Controlled water supply systems nourishing farmland crops.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Drip ___ cuts farm water usage nearly in half.",
+      "clozeDistractors": [
+        "automation",
+        "logistics"
+      ],
+      "wordFormation": {
+        "root": "IRRIGATE",
+        "sentence": "Modern ___ transformed arid valleys into orchards.",
+        "answer": "irrigation"
+      }
+    },
+    {
+      "word": "livestock",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Domesticated farm animals raised for food or wool.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rotational grazing keeps pastures rich for healthy ___.",
+      "clozeDistractors": [
+        "logistics",
+        "prototype"
+      ]
+    },
+    {
+      "word": "factory",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An industrial facility where products are assembled at scale.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Solar panels power seventy percent of the bicycle ___.",
+      "clozeDistractors": [
+        "quality control",
+        "packaging"
+      ]
+    },
+    {
+      "word": "assembly line",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sequential conveyor process building goods step by step.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Each robotic arm welds a precise frame along the ___.",
+      "clozeDistractors": [
+        "textile",
+        "factory"
+      ]
+    },
+    {
+      "word": "automation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Using smart machines and software to perform repetitive work.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Careful ___ reduced heavy lifting injuries in warehouses.",
+      "clozeDistractors": [
+        "fertilizer",
+        "freight"
+      ],
+      "wordFormation": {
+        "root": "AUTOMATE",
+        "sentence": "Thoughtful ___ frees technicians for quality checks.",
+        "answer": "automation"
+      }
+    },
+    {
+      "word": "raw material",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Unprocessed basic natural inputs like timber, ore, or cotton.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Recycled aluminum reduces demand for mined ___s.",
+      "clozeDistractors": [
+        "harvest",
+        "textile"
+      ]
+    },
+    {
+      "word": "warehouse",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large storage building organizing inventory before shipping.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Barcode scanners keep every pallet traceable inside the ___.",
+      "clozeDistractors": [
+        "factory",
+        "machinery"
+      ]
+    },
+    {
+      "word": "logistics",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Coordinating transport, storage, and timely delivery of goods.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cold-chain ___ ensures fresh vaccines arrive safely.",
+      "clozeDistractors": [
+        "raw material",
+        "assembly line"
+      ]
+    },
+    {
+      "word": "freight",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Bulk cargo transported by train, ship, truck, or air.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rail ___ moves heavy timber with far lower emissions.",
+      "clozeDistractors": [
+        "supply chain",
+        "prototype"
+      ]
+    },
+    {
+      "word": "supply chain",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The entire network linking raw suppliers to end buyers.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Local sourcing makes a manufacturer's ___ far more resilient.",
+      "clozeDistractors": [
+        "prototype",
+        "refinery"
+      ]
+    },
+    {
+      "word": "quality control",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Systematic inspection verifying every product meets standards.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Strict ___ catches tiny lens defects before packaging.",
+      "clozeDistractors": [
+        "mining",
+        "harvest"
+      ]
+    },
+    {
+      "word": "output",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The total quantity of goods or energy produced in a period.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Upgrading turbines doubled the wind farm's daily ___.",
+      "clozeDistractors": [
+        "machinery",
+        "automation"
+      ]
+    },
+    {
+      "word": "prototype",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An early functional sample built to test a product design.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Engineers tested three 3D-printed ___s in a wind tunnel.",
+      "clozeDistractors": [
+        "livestock",
+        "supply chain"
+      ]
+    },
+    {
+      "word": "textile",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Woven or knitted cloth produced for clothing and upholstery.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The coastal region has a centuries-old organic ___ industry.",
+      "clozeDistractors": [
+        "automation",
+        "mining"
+      ]
+    },
+    {
+      "word": "refinery",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An industrial plant purifying crude oil, sugar, or metals.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Engineers modernized the ___ to capture waste heat.",
+      "clozeDistractors": [
+        "logistics",
+        "irrigation"
+      ]
+    },
+    {
+      "word": "mining",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Extracting valuable minerals or ores from beneath the earth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Battery recycling can lessen the impact of lithium ___.",
+      "clozeDistractors": [
+        "quality control",
+        "raw material"
+      ]
+    },
+    {
+      "word": "fertilizer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Natural or mineral nutrients added to soil to aid plant growth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Organic compost acts as a gentle slow-release ___.",
+      "clozeDistractors": [
+        "textile",
+        "quality control"
+      ]
+    },
+    {
+      "word": "packaging",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Protective wrapping or containers holding products for transit.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Mushroom-based ___ replaces foam while composting cleanly.",
+      "clozeDistractors": [
+        "fertilizer",
+        "mining"
+      ]
+    },
+    {
+      "word": "machinery",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Heavy industrial engines, presses, and mechanical equipment.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Routine lubrication extends the life of precision ___.",
+      "clozeDistractors": [
+        "irrigation",
+        "livestock"
+      ]
+    }
+  ]
+}

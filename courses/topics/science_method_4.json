@@ -1,0 +1,281 @@
+{
+  "id": "science_method_4",
+  "title": "Scientific Method, Data & Theories 4",
+  "subtitle": "Experiments, hypotheses, statistics, and rigorous discovery",
+  "level": "B2–C2",
+  "illustration": "science_space",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "hypothesis",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A testable educated prediction proposed before an experiment.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A sharp ___ states clearly what observation would falsify it.",
+      "clozeDistractors": [
+        "variable",
+        "control group"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'a hypothesis'?",
+        "correct": [
+          "test",
+          "formulate"
+        ],
+        "wrong": [
+          "bake",
+          "iron"
+        ]
+      }
+    },
+    {
+      "word": "experiment",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A controlled scientific procedure designed to test a prediction.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Repeating the ___ under identical temperatures confirmed the drop.",
+      "clozeDistractors": [
+        "sample size",
+        "anomaly"
+      ]
+    },
+    {
+      "word": "variable",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Any measurable condition changed or controlled during a test.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Change only one independent ___ at a time for clean results.",
+      "clozeDistractors": [
+        "anomaly",
+        "falsifiable"
+      ]
+    },
+    {
+      "word": "control group",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The baseline untreated group used for fair experimental comparison.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Patients in the ___ received standard care without the new pill.",
+      "clozeDistractors": [
+        "outlier",
+        "statistically significant"
+      ]
+    },
+    {
+      "word": "observation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Careful, systematic noticing and recording of real phenomena.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Good field biology begins with patient unhurried ___.",
+      "clozeDistractors": [
+        "theory",
+        "control group"
+      ],
+      "wordFormation": {
+        "root": "OBSERVE",
+        "sentence": "Detailed ___ revealed nocturnal pollination habits.",
+        "answer": "observation"
+      }
+    },
+    {
+      "word": "sample size",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The number of individuals or measurements included in a study.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A larger ___ reduces random noise and sharpens accuracy.",
+      "clozeDistractors": [
+        "bias",
+        "replicate"
+      ]
+    },
+    {
+      "word": "correlation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A statistical pattern showing two variables move together.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Researchers carefully distinguish mere ___ from direct cause.",
+      "clozeDistractors": [
+        "hypothesis",
+        "theory"
+      ]
+    },
+    {
+      "word": "causation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Proof that a change in one factor directly triggers another.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Randomized controlled trials remain the gold standard for proving ___.",
+      "clozeDistractors": [
+        "control group",
+        "consensus"
+      ]
+    },
+    {
+      "word": "anomaly",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An unusual data point departing sharply from expected patterns.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Investigating a tiny orbital ___ led to Neptune's discovery.",
+      "clozeDistractors": [
+        "correlation",
+        "observation"
+      ]
+    },
+    {
+      "word": "replicate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To repeat a published study independently to verify its results.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Three overseas labs successfully managed to ___ the superconductor test.",
+      "clozeDistractors": [
+        "placebo",
+        "falsifiable"
+      ],
+      "wordFormation": {
+        "root": "REPLICATE",
+        "sentence": "Open data sharing makes scientific ___ far easier.",
+        "answer": "replication"
+      }
+    },
+    {
+      "word": "placebo",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An inactive look-alike treatment measuring psychological expectation.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Neither doctor nor volunteer knew who received the real drug or ___.",
+      "clozeDistractors": [
+        "falsifiable",
+        "simulate"
+      ]
+    },
+    {
+      "word": "outlier",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An extreme measurement sitting far outside the main data cluster.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Check whether a sudden sensor spike is a faulty ___ before averaging.",
+      "clozeDistractors": [
+        "calibrate",
+        "hypothesis"
+      ]
+    },
+    {
+      "word": "margin of error",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The expected range of statistical uncertainty around an estimate.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Election polls typically report a plus-or-minus three-percent ___.",
+      "clozeDistractors": [
+        "consensus",
+        "sample size"
+      ]
+    },
+    {
+      "word": "falsifiable",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Capable of being proven wrong by an objective observation.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A truly scientific claim must always be clearly ___.",
+      "clozeDistractors": [
+        "variable",
+        "placebo"
+      ]
+    },
+    {
+      "word": "theory",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A comprehensive, deeply tested explanation uniting vast evidence.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Plate tectonics is a foundational geological ___ backed by GPS.",
+      "clozeDistractors": [
+        "sample size",
+        "calibrate"
+      ]
+    },
+    {
+      "word": "simulate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To model complex real-world processes digitally on a computer.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Supercomputers ___ hurricane tracks days before landfall.",
+      "clozeDistractors": [
+        "anomaly",
+        "experiment"
+      ],
+      "wordFormation": {
+        "root": "SIMULATE",
+        "sentence": "Wind-tunnel tests matched the airflow ___ closely.",
+        "answer": "simulation"
+      }
+    },
+    {
+      "word": "calibrate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To adjust a measuring tool precisely against a known standard.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Technicians ___ every hospital scale each month.",
+      "clozeDistractors": [
+        "outlier",
+        "correlation"
+      ],
+      "wordFormation": {
+        "root": "CALIBRATE",
+        "sentence": "Accurate ___ prevents subtle drift in lab sensors.",
+        "answer": "calibration"
+      }
+    },
+    {
+      "word": "bias",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Unintended distortion skewing how data is gathered or interpreted.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Blinded protocols shield experiments from confirmation ___.",
+      "clozeDistractors": [
+        "theory",
+        "outlier"
+      ]
+    },
+    {
+      "word": "statistically significant",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Unlikely to have occurred purely by random chance alone.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A p-value under 0.01 indicated a ___ improvement.",
+      "clozeDistractors": [
+        "bias",
+        "calibrate"
+      ]
+    },
+    {
+      "word": "consensus",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Overwhelming agreement across independent experts backed by evidence.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Global ice and ocean records establish clear scientific ___.",
+      "clozeDistractors": [
+        "experiment",
+        "variable"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "id": "money_macro",
+  "title": "Macroeconomics & Global Trade",
+  "subtitle": "Inflation, GDP, central banks, tariffs, and global policy",
+  "level": "C1–C2",
+  "illustration": "money_economics",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "inflation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A broad sustained rise in prices reducing purchasing power.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Central banks raise interest rates to cool stubborn ___.",
+      "clozeDistractors": [
+        "gdp",
+        "tariff"
+      ],
+      "wordFormation": {
+        "root": "INFLATE",
+        "sentence": "Moderate ___ is normal, while rapid spikes erode wages.",
+        "answer": "inflation"
+      }
+    },
+    {
+      "word": "recession",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A significant widespread decline in national economic activity.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Job training programs help families weather a sharp ___.",
+      "clozeDistractors": [
+        "fiscal",
+        "surplus"
+      ]
+    },
+    {
+      "word": "gdp",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Gross Domestic Product: total value of goods and services produced.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Renewable exports contributed strongly to annual ___ growth.",
+      "clozeDistractors": [
+        "surplus",
+        "unemployment"
+      ]
+    },
+    {
+      "word": "tariff",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A government tax placed on imported or exported goods.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Lowering the steel ___ reduced costs for domestic shipbuilders.",
+      "clozeDistractors": [
+        "commodity",
+        "embargo"
+      ]
+    },
+    {
+      "word": "subsidy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Direct public funding supporting vital sectors like clean transit.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A rooftop solar ___ helped thousands of rural homes upgrade.",
+      "clozeDistractors": [
+        "stimulus",
+        "tariff"
+      ]
+    },
+    {
+      "word": "fiscal",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Relating to government taxation, budgets, and public spending.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Prudent ___ policy balances public investment with debt control.",
+      "clozeDistractors": [
+        "central bank",
+        "export"
+      ]
+    },
+    {
+      "word": "monetary",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Relating to central bank control of interest rates and money supply.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Tight ___ policy aims to anchor long-term price stability.",
+      "clozeDistractors": [
+        "inflation",
+        "stimulus"
+      ]
+    },
+    {
+      "word": "deficit",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A shortfall occurring when spending exceeds revenue collected.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Stronger tax compliance narrowed the annual budget ___.",
+      "clozeDistractors": [
+        "tariff",
+        "productivity"
+      ],
+      "oddOneOut": {
+        "words": [
+          "deficit",
+          "shortfall",
+          "debt",
+          "surplus"
+        ],
+        "odd": "surplus",
+        "reason": "'Surplus' means extra left over, the opposite of a shortfall."
+      }
+    },
+    {
+      "word": "surplus",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An excess left over when revenue or exports exceed outflows.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Record grain harvests produced a healthy trade ___.",
+      "clozeDistractors": [
+        "monetary",
+        "subsidy"
+      ]
+    },
+    {
+      "word": "export",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To sell and ship locally produced goods to foreign markets.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The coastal valley began to ___ award-winning olive oil globally.",
+      "clozeDistractors": [
+        "import",
+        "unemployment"
+      ]
+    },
+    {
+      "word": "import",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To bring goods or materials into a country from abroad.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Island nations often ___ machinery while exporting tourism.",
+      "clozeDistractors": [
+        "unemployment",
+        "austerity"
+      ]
+    },
+    {
+      "word": "commodity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A standardized basic traded raw good such as copper, wheat, or coffee.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Drought in South America lifted global coffee ___ prices.",
+      "clozeDistractors": [
+        "depreciate",
+        "inflation"
+      ]
+    },
+    {
+      "word": "exchange rate",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The price of one nation's currency expressed in another.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A favorable ___ made studying abroad noticeably cheaper.",
+      "clozeDistractors": [
+        "productivity",
+        "fiscal"
+      ]
+    },
+    {
+      "word": "unemployment",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The share of active job seekers currently without paid work.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Vocational apprenticeships brought youth ___ down steadily.",
+      "clozeDistractors": [
+        "gdp",
+        "import"
+      ]
+    },
+    {
+      "word": "stimulus",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Targeted government spending designed to revive slowing growth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Infrastructure ___ upgraded bridges while creating local jobs.",
+      "clozeDistractors": [
+        "fiscal",
+        "depreciate"
+      ]
+    },
+    {
+      "word": "austerity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Strict cuts in public spending aimed at shrinking national debt.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sharp ___ measures sparked debate over hospital budgets.",
+      "clozeDistractors": [
+        "surplus",
+        "recession"
+      ]
+    },
+    {
+      "word": "depreciate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To lose market value over time relative to other assets or currencies.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "New cars typically ___ fastest during their first three years.",
+      "clozeDistractors": [
+        "commodity",
+        "monetary"
+      ],
+      "wordFormation": {
+        "root": "DEPRECIATE",
+        "sentence": "Currency ___ can make exported crafts more competitive.",
+        "answer": "depreciation"
+      }
+    },
+    {
+      "word": "central bank",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A nation's chief monetary authority managing currency and stability.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Markets listened closely to the ___ governor's press briefing.",
+      "clozeDistractors": [
+        "stimulus",
+        "commodity"
+      ]
+    },
+    {
+      "word": "embargo",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An official ban halting trade with a particular country.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A diplomatic ___ abruptly stopped maritime oil deliveries.",
+      "clozeDistractors": [
+        "central bank",
+        "depreciate"
+      ]
+    },
+    {
+      "word": "productivity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Economic output generated per hour worked across an economy.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Broadband access boosted small-town labor ___ nationwide.",
+      "clozeDistractors": [
+        "recession",
+        "gdp"
+      ]
+    }
+  ]
+}

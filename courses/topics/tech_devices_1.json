@@ -1,0 +1,250 @@
+{
+  "id": "tech_devices_1",
+  "title": "Everyday Devices & Gadgets 1",
+  "subtitle": "Phones, computers, audio gear, and everyday electronics",
+  "level": "A1–A2",
+  "illustration": "tech_digital",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "smartphone",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A pocket touchscreen computer combining phone, camera, and apps.",
+      "visualKey": "smartphone",
+      "visualOnly": true,
+      "clozeSentence": "She checked the bus arrival time on her ___.",
+      "clozeDistractors": [
+        "tablet",
+        "desktop"
+      ]
+    },
+    {
+      "word": "laptop",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A portable folding computer you can carry anywhere.",
+      "visualKey": "laptop",
+      "visualOnly": true,
+      "clozeSentence": "He packed his sleek ___ and charger before heading to the cafe.",
+      "clozeDistractors": [
+        "mouse",
+        "earbuds"
+      ]
+    },
+    {
+      "word": "tablet",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A flat thin touchscreen device larger than a phone.",
+      "visualKey": "tablet",
+      "visualOnly": true,
+      "clozeSentence": "Drawing digital cartoons feels natural on a bright ___.",
+      "clozeDistractors": [
+        "earbuds",
+        "scanner"
+      ]
+    },
+    {
+      "word": "desktop",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A full stationary computer with separate tower and display.",
+      "visualKey": "desktop",
+      "visualOnly": true,
+      "clozeSentence": "Video editors love a powerful ___ with dual screens.",
+      "clozeDistractors": [
+        "smartwatch",
+        "microphone"
+      ]
+    },
+    {
+      "word": "keyboard",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A panel of letter and number keys used for typing.",
+      "visualKey": "keyboard",
+      "visualOnly": true,
+      "clozeSentence": "A quiet mechanical ___ makes writing essays a joy.",
+      "clozeDistractors": [
+        "router",
+        "desktop"
+      ]
+    },
+    {
+      "word": "mouse",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A handheld pointing device moving the cursor across a screen.",
+      "visualKey": "computer_mouse",
+      "visualOnly": true,
+      "clozeSentence": "Click the left button on your ___ to open the folder.",
+      "clozeDistractors": [
+        "battery",
+        "speaker"
+      ]
+    },
+    {
+      "word": "monitor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A standalone display screen connected to a computer.",
+      "visualKey": "monitor",
+      "visualOnly": true,
+      "clozeSentence": "Adjust your ___ height so your neck stays comfortable.",
+      "clozeDistractors": [
+        "smartphone",
+        "router"
+      ]
+    },
+    {
+      "word": "headphones",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Cushioned audio speakers worn over both ears.",
+      "visualKey": "headphones",
+      "visualOnly": true,
+      "clozeSentence": "Noise-canceling ___ turn loud flights into calm study time.",
+      "clozeDistractors": [
+        "desktop",
+        "gamepad"
+      ]
+    },
+    {
+      "word": "earbuds",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Tiny wireless earphones fitting snugly inside each ear.",
+      "visualKey": "earbuds",
+      "visualOnly": true,
+      "clozeSentence": "Pop your ___ into their pocket case after your jog.",
+      "clozeDistractors": [
+        "monitor",
+        "keyboard"
+      ]
+    },
+    {
+      "word": "speaker",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sound box projecting music or voices aloud into a room.",
+      "visualKey": "speaker",
+      "visualOnly": true,
+      "clozeSentence": "A portable Bluetooth ___ played soft jazz on the terrace.",
+      "clozeDistractors": [
+        "camera",
+        "scanner"
+      ]
+    },
+    {
+      "word": "camera",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An optical device capturing crisp photos and videos.",
+      "visualKey": "camera",
+      "visualOnly": true,
+      "clozeSentence": "She packed a mirrorless ___ to photograph northern lights.",
+      "clozeDistractors": [
+        "scanner",
+        "usb drive"
+      ]
+    },
+    {
+      "word": "smartwatch",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A wearable wrist screen tracking steps, time, and alerts.",
+      "visualKey": "smartwatch",
+      "visualOnly": true,
+      "clozeSentence": "Her ___ buzzed softly to celebrate ten thousand steps.",
+      "clozeDistractors": [
+        "charger",
+        "smartphone"
+      ]
+    },
+    {
+      "word": "printer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A desk machine transferring digital documents onto paper.",
+      "visualKey": "printer",
+      "visualOnly": true,
+      "clozeSentence": "Load fresh A4 sheets into the ___ tray before printing.",
+      "clozeDistractors": [
+        "gamepad",
+        "mouse"
+      ]
+    },
+    {
+      "word": "scanner",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A flatbed optical device converting paper pages into digital files.",
+      "visualKey": "scanner",
+      "visualOnly": true,
+      "clozeSentence": "Use the office ___ to archive old family photographs.",
+      "clozeDistractors": [
+        "tablet",
+        "camera"
+      ]
+    },
+    {
+      "word": "router",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A network box broadcasting wireless Wi-Fi across a home.",
+      "visualKey": "router",
+      "visualOnly": true,
+      "clozeSentence": "Place your ___ centrally so every room gets crisp signal.",
+      "clozeDistractors": [
+        "mouse",
+        "charger"
+      ]
+    },
+    {
+      "word": "usb drive",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tiny thumb-sized flash memory stick for carrying files.",
+      "visualKey": "usb_drive",
+      "visualOnly": true,
+      "clozeSentence": "Copy your presentation slides onto a spare ___ as backup.",
+      "clozeDistractors": [
+        "earbuds",
+        "laptop"
+      ]
+    },
+    {
+      "word": "charger",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A wall power adapter replenishing a device's battery.",
+      "visualKey": "charger",
+      "visualOnly": true,
+      "clozeSentence": "Don't forget your fast ___ when packing for the weekend.",
+      "clozeDistractors": [
+        "smartwatch",
+        "monitor"
+      ]
+    },
+    {
+      "word": "battery",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A rechargeable power cell keeping portable gadgets running.",
+      "visualKey": "battery",
+      "visualOnly": true,
+      "clozeSentence": "Dimming screen brightness stretches your ___ through the night.",
+      "clozeDistractors": [
+        "router",
+        "smartwatch"
+      ]
+    },
+    {
+      "word": "microphone",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An audio sensor recording clear speech or singing.",
+      "visualKey": "microphone",
+      "visualOnly": true,
+      "clozeSentence": "Position the desk ___ six inches away for crisp podcast sound.",
+      "clozeDistractors": [
+        "battery",
+        "charger"
+      ]
+    },
+    {
+      "word": "gamepad",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A two-handed controller with sticks and buttons for gaming.",
+      "visualKey": "gamepad",
+      "visualOnly": true,
+      "clozeSentence": "Grab the second ___ so we can play split-screen racing.",
+      "clozeDistractors": [
+        "laptop",
+        "tablet"
+      ]
+    }
+  ]
+}

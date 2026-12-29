@@ -1,0 +1,250 @@
+{
+  "id": "science_space_3",
+  "title": "Space Exploration & Astronomy 3",
+  "subtitle": "Astronauts, spacecraft, deep-sky wonders, and cosmic events",
+  "level": "B2–C1",
+  "illustration": "science_space",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "astronaut",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A trained space traveler conducting missions beyond Earth.",
+      "visualKey": "astronaut",
+      "visualOnly": true,
+      "clozeSentence": "The ___ floated effortlessly while inspecting the window seal.",
+      "clozeDistractors": [
+        "satellite",
+        "space station"
+      ]
+    },
+    {
+      "word": "spacesuit",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A pressurized life-support suit protecting explorers in vacuum.",
+      "visualKey": "spacesuit",
+      "visualOnly": true,
+      "clozeSentence": "Every ___ regulates oxygen, cooling water, and solar glare.",
+      "clozeDistractors": [
+        "comet",
+        "galaxy"
+      ]
+    },
+    {
+      "word": "satellite",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An orbiting spacecraft relaying signals, GPS, or weather images.",
+      "visualKey": "satellite",
+      "visualOnly": true,
+      "clozeSentence": "A polar weather ___ tracked the hurricane's path hourly.",
+      "clozeDistractors": [
+        "galaxy",
+        "orbit"
+      ]
+    },
+    {
+      "word": "space station",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A permanently crewed orbital laboratory circling Earth.",
+      "visualKey": "space_station",
+      "visualOnly": true,
+      "clozeSentence": "International crews grow fresh lettuce aboard the ___.",
+      "clozeDistractors": [
+        "eclipse",
+        "light year"
+      ]
+    },
+    {
+      "word": "rover",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A robotic wheeled explorer sampling distant planetary terrain.",
+      "visualKey": "rover",
+      "visualOnly": true,
+      "clozeSentence": "The six-wheeled ___ drilled into ancient Martian lakebeds.",
+      "clozeDistractors": [
+        "crater",
+        "space station"
+      ]
+    },
+    {
+      "word": "comet",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An icy cosmic traveler growing a glowing tail near the Sun.",
+      "visualKey": "comet",
+      "visualOnly": true,
+      "clozeSentence": "A bright green ___ swept past Earth for the first time in millennia.",
+      "clozeDistractors": [
+        "exoplanet",
+        "nebula"
+      ]
+    },
+    {
+      "word": "asteroid",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A rocky minor body orbiting the Sun, mostly between Mars and Jupiter.",
+      "visualKey": "asteroid",
+      "visualOnly": true,
+      "clozeSentence": "Scientists mapped a nearby metallic ___ to study early planets.",
+      "clozeDistractors": [
+        "astronaut",
+        "crater"
+      ]
+    },
+    {
+      "word": "meteor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A bright shooting streak as space dust burns in our atmosphere.",
+      "visualKey": "meteor",
+      "visualOnly": true,
+      "clozeSentence": "We counted thirty dazzling ___s during August's Perseid night.",
+      "clozeDistractors": [
+        "space station",
+        "cosmos"
+      ]
+    },
+    {
+      "word": "galaxy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A vast gravitationally bound island of billions of stars.",
+      "visualKey": "galaxy",
+      "visualOnly": true,
+      "clozeSentence": "Our Milky Way is a majestic barred spiral ___.",
+      "clozeDistractors": [
+        "asteroid",
+        "rover"
+      ]
+    },
+    {
+      "word": "nebula",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A luminous interstellar cloud of gas and dust where stars form.",
+      "visualKey": "nebula",
+      "visualOnly": true,
+      "clozeSentence": "Pink and cyan clouds glow brightly inside the Orion ___.",
+      "clozeDistractors": [
+        "black hole",
+        "orbit"
+      ]
+    },
+    {
+      "word": "black hole",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A super-dense cosmic region whose gravity lets not even light escape.",
+      "visualKey": "black_hole",
+      "visualOnly": true,
+      "clozeSentence": "Astronomers captured the glowing ring encircling a giant ___.",
+      "clozeDistractors": [
+        "orbit",
+        "launchpad"
+      ]
+    },
+    {
+      "word": "eclipse",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A celestial alignment when one body casts its shadow across another.",
+      "visualKey": "eclipse",
+      "visualOnly": true,
+      "clozeSentence": "Day briefly turned to twilight during the total solar ___.",
+      "clozeDistractors": [
+        "supernova",
+        "astronaut"
+      ]
+    },
+    {
+      "word": "constellation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A traditional star pattern mapped across the night sky.",
+      "visualKey": "constellation",
+      "visualOnly": true,
+      "clozeSentence": "Navigators spotted the bright belt of the Orion ___ immediately.",
+      "clozeDistractors": [
+        "cosmos",
+        "comet"
+      ]
+    },
+    {
+      "word": "orbit",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The curved gravitational path one celestial body traces around another.",
+      "visualKey": "orbit",
+      "visualOnly": true,
+      "clozeSentence": "The probe entered a low polar ___ around the icy moon.",
+      "clozeDistractors": [
+        "satellite",
+        "black hole"
+      ]
+    },
+    {
+      "word": "crater",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A bowl-shaped depression carved by a high-speed meteorite impact.",
+      "visualKey": "crater",
+      "visualOnly": true,
+      "clozeSentence": "Binoculars reveal the dramatic bright rays around Tycho ___.",
+      "clozeDistractors": [
+        "comet",
+        "supernova"
+      ]
+    },
+    {
+      "word": "launchpad",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The reinforced steel platform from which rockets lift off.",
+      "visualKey": "launchpad",
+      "visualOnly": true,
+      "clozeSentence": "Water deluge jets cooled the ___ moments before ignition.",
+      "clozeDistractors": [
+        "galaxy",
+        "spacesuit"
+      ]
+    },
+    {
+      "word": "supernova",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The colossal luminous explosion ending a massive star's life.",
+      "visualKey": "supernova",
+      "visualOnly": true,
+      "clozeSentence": "A distant ___ briefly outshone its entire host galaxy.",
+      "clozeDistractors": [
+        "eclipse",
+        "asteroid"
+      ]
+    },
+    {
+      "word": "exoplanet",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A world orbiting a distant star outside our solar system.",
+      "visualKey": "exoplanet",
+      "visualOnly": true,
+      "clozeSentence": "Space observatories have already cataloged over five thousand ___s.",
+      "clozeDistractors": [
+        "crater",
+        "eclipse"
+      ]
+    },
+    {
+      "word": "light year",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The immense distance light travels through vacuum in one year.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The nearest star beyond our Sun lies four ___s away.",
+      "clozeDistractors": [
+        "exoplanet",
+        "supernova"
+      ]
+    },
+    {
+      "word": "cosmos",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The vast orderly universe considered as a grand unified whole.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Deep-field images reveal galaxies stretching across the entire ___.",
+      "clozeDistractors": [
+        "spacesuit",
+        "satellite"
+      ]
+    }
+  ]
+}

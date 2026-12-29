@@ -1,0 +1,250 @@
+{
+  "id": "work_jobs_1",
+  "title": "Common Jobs & Professions 1",
+  "subtitle": "Everyday occupations and community helpers",
+  "level": "A0–A1",
+  "illustration": "work_career",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "teacher",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person who educates students in a school.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Our kind science ___ made every experiment exciting.",
+      "clozeDistractors": [
+        "nurse",
+        "chef"
+      ]
+    },
+    {
+      "word": "doctor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A licensed medical professional who treats illness.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ checked his pulse and prescribed plenty of rest.",
+      "clozeDistractors": [
+        "farmer",
+        "police officer"
+      ]
+    },
+    {
+      "word": "nurse",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A trained healthcare worker caring closely for patients.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The attentive ___ comforted the child before the bandage.",
+      "clozeDistractors": [
+        "police officer",
+        "barber"
+      ]
+    },
+    {
+      "word": "chef",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A skilled professional cook leading a restaurant kitchen.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The head ___ tasted the tomato sauce before serving.",
+      "clozeDistractors": [
+        "waiter",
+        "gardener"
+      ]
+    },
+    {
+      "word": "driver",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person who operates a bus, taxi, or delivery vehicle.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The friendly bus ___ greeted every morning commuter.",
+      "clozeDistractors": [
+        "cashier",
+        "chef"
+      ]
+    },
+    {
+      "word": "farmer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Someone who grows crops or raises animals on farmland.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ harvested golden wheat before the autumn rains.",
+      "clozeDistractors": [
+        "builder",
+        "dentist"
+      ]
+    },
+    {
+      "word": "pilot",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A trained aviator who flies airplanes or helicopters.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ announced smooth skies all the way to Lisbon.",
+      "clozeDistractors": [
+        "teacher",
+        "cashier"
+      ]
+    },
+    {
+      "word": "firefighter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A brave rescuer trained to put out fires and save lives.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A heroic ___ carried the kitten safely down the ladder.",
+      "clozeDistractors": [
+        "chef",
+        "postman"
+      ]
+    },
+    {
+      "word": "police officer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A public safety official who upholds laws and helps citizens.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ directed traffic smoothly around the parade.",
+      "clozeDistractors": [
+        "pilot",
+        "driver"
+      ]
+    },
+    {
+      "word": "dentist",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A medical specialist who cares for teeth and gums.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Visit your ___ twice a year for healthy bright teeth.",
+      "clozeDistractors": [
+        "baker",
+        "barber"
+      ]
+    },
+    {
+      "word": "baker",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Someone who makes fresh bread, rolls, and pastries.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ wakes at four to pull crusty loaves from the oven.",
+      "clozeDistractors": [
+        "barber",
+        "artist"
+      ]
+    },
+    {
+      "word": "waiter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A restaurant worker who takes orders and serves meals.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The polite ___ brought extra napkins to our table.",
+      "clozeDistractors": [
+        "musician",
+        "teacher"
+      ]
+    },
+    {
+      "word": "mechanic",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A skilled technician who repairs engines and vehicles.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ replaced our worn brake pads in one hour.",
+      "clozeDistractors": [
+        "postman",
+        "farmer"
+      ]
+    },
+    {
+      "word": "barber",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Someone who cuts hair and trims beards professionally.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "My grandfather has visited the same neighborhood ___ for years.",
+      "clozeDistractors": [
+        "nurse",
+        "baker"
+      ]
+    },
+    {
+      "word": "cashier",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A store worker who scans items and handles customer payments.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The smiling ___ handed back her receipt and change.",
+      "clozeDistractors": [
+        "farmer",
+        "musician"
+      ]
+    },
+    {
+      "word": "artist",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A creative person who paints, sculpts, or illustrates.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A street ___ sketched portraits beside the sunlit fountain.",
+      "clozeDistractors": [
+        "police officer",
+        "doctor"
+      ]
+    },
+    {
+      "word": "musician",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Someone who plays instruments or composes music.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every ___ in the orchestra tuned carefully before curtain rise.",
+      "clozeDistractors": [
+        "waiter",
+        "pilot"
+      ]
+    },
+    {
+      "word": "builder",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A skilled worker who constructs houses and structures.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ stacked bricks evenly along the garden wall.",
+      "clozeDistractors": [
+        "cashier",
+        "waiter"
+      ]
+    },
+    {
+      "word": "gardener",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Someone who plants, trims, and cares for parks or gardens.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ pruned the rose bushes early each spring.",
+      "clozeDistractors": [
+        "builder",
+        "musician"
+      ]
+    },
+    {
+      "word": "postman",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A delivery worker who brings letters and parcels to homes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ dropped a handwritten postcard through our slot.",
+      "clozeDistractors": [
+        "doctor",
+        "nurse"
+      ]
+    }
+  ]
+}

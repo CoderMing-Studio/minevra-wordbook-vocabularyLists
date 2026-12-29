@@ -1,0 +1,297 @@
+{
+  "id": "work_office",
+  "title": "Office Life & Teamwork",
+  "subtitle": "Meetings, collaboration, schedules, and workplace flow",
+  "level": "B1–B2",
+  "illustration": "work_career",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "colleague",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A coworker on the same team or organization.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "My ___ kindly covered my calls while I was at the clinic.",
+      "clozeDistractors": [
+        "agenda",
+        "collaborate"
+      ],
+      "oddOneOut": {
+        "words": [
+          "colleague",
+          "coworker",
+          "teammate",
+          "customer"
+        ],
+        "odd": "customer",
+        "reason": "'Customer' buys products rather than working alongside you."
+      }
+    },
+    {
+      "word": "meeting",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A planned gathering to discuss updates and make decisions.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Keep our Monday stand-up ___ short and focused on blockers.",
+      "clozeDistractors": [
+        "feedback",
+        "overtime"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'a meeting'?",
+        "correct": [
+          "schedule",
+          "chair"
+        ],
+        "wrong": [
+          "fry",
+          "wear"
+        ]
+      }
+    },
+    {
+      "word": "agenda",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A written list of topics planned for discussion in a meeting.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Share the ___ a day early so everyone arrives prepared.",
+      "clozeDistractors": [
+        "overtime",
+        "memo"
+      ]
+    },
+    {
+      "word": "collaborate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To work jointly with others toward a shared outcome.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Designers and engineers ___ daily to refine new features.",
+      "clozeDistractors": [
+        "promotion",
+        "burnout"
+      ],
+      "wordFormation": {
+        "root": "COLLABORATE",
+        "sentence": "Cross-team ___ accelerated the entire release.",
+        "answer": "collaboration"
+      }
+    },
+    {
+      "word": "delegate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To entrust a specific task or authority to a teammate.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Good managers ___ routine tasks instead of micromanaging.",
+      "clozeDistractors": [
+        "spreadsheet",
+        "collaborate"
+      ]
+    },
+    {
+      "word": "feedback",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Constructive comments helping someone improve their work.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Actionable ___ highlights both strengths and clear next steps.",
+      "clozeDistractors": [
+        "productivity",
+        "commute"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'feedback'?",
+        "correct": [
+          "give",
+          "welcome"
+        ],
+        "wrong": [
+          "bake",
+          "kick"
+        ]
+      }
+    },
+    {
+      "word": "workflow",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The repeatable step-by-step sequence for completing tasks.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Automating invoice checks saved hours in our weekly ___.",
+      "clozeDistractors": [
+        "colleague",
+        "spreadsheet"
+      ]
+    },
+    {
+      "word": "shift",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A scheduled block of working hours in a day or night.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Hospital staff rotate carefully between morning and night ___s.",
+      "clozeDistractors": [
+        "collaborate",
+        "handover"
+      ]
+    },
+    {
+      "word": "overtime",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Extra hours worked beyond a standard scheduled workday.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Everyone received double pay for weekend ___ during launch.",
+      "clozeDistractors": [
+        "workflow",
+        "delegate"
+      ]
+    },
+    {
+      "word": "commute",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To travel regularly back and forth between home and work.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She reads audiobooks while riding the train to ___ downtown.",
+      "clozeDistractors": [
+        "remote",
+        "memo"
+      ]
+    },
+    {
+      "word": "remote",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Working from home or anywhere outside a central office.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Their fully ___ engineering team spans six time zones.",
+      "clozeDistractors": [
+        "memo",
+        "milestone"
+      ]
+    },
+    {
+      "word": "promotion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Advancement to a higher job title with greater responsibility.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her steady mentoring earned her a well-deserved ___.",
+      "clozeDistractors": [
+        "brainstorm",
+        "colleague"
+      ],
+      "wordFormation": {
+        "root": "PROMOTE",
+        "sentence": "Everyone celebrated his ___ to lead architect.",
+        "answer": "promotion"
+      }
+    },
+    {
+      "word": "supervisor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A direct manager guiding daily team progress and quality.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Check with your ___ before approving overtime budgets.",
+      "clozeDistractors": [
+        "handover",
+        "feedback"
+      ]
+    },
+    {
+      "word": "memo",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A concise internal written notice circulated within a company.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "HR sent a brief ___ explaining the holiday calendar.",
+      "clozeDistractors": [
+        "agenda",
+        "remote"
+      ]
+    },
+    {
+      "word": "spreadsheet",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A digital grid table used to organize numbers and formulas.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Track monthly department expenses in one shared ___.",
+      "clozeDistractors": [
+        "feedback",
+        "brainstorm"
+      ]
+    },
+    {
+      "word": "milestone",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A major checkpoint marking clear progress on a project.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Shipping the beta version was our biggest Q2 ___.",
+      "clozeDistractors": [
+        "overtime",
+        "meeting"
+      ]
+    },
+    {
+      "word": "brainstorm",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To generate fresh creative ideas freely as a group.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Let's ___ ten playful slogans before narrowing down our top two.",
+      "clozeDistractors": [
+        "promotion",
+        "workflow"
+      ]
+    },
+    {
+      "word": "productivity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "How efficiently valuable output is produced in given time.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Quiet focus blocks boosted team ___ noticeably.",
+      "clozeDistractors": [
+        "spreadsheet",
+        "promotion"
+      ],
+      "wordFormation": {
+        "root": "PRODUCTIVE",
+        "sentence": "Fewer unnecessary alerts improved overall ___.",
+        "answer": "productivity"
+      }
+    },
+    {
+      "word": "burnout",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Deep physical and mental exhaustion from prolonged overwork.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Taking real unplugged vacations prevents workplace ___.",
+      "clozeDistractors": [
+        "productivity",
+        "brainstorm"
+      ]
+    },
+    {
+      "word": "handover",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Passing ongoing tasks and notes cleanly to another colleague.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Write a clear ___ document before going on annual leave.",
+      "clozeDistractors": [
+        "meeting",
+        "agenda"
+      ]
+    }
+  ]
+}

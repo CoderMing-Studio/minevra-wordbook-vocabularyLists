@@ -1,0 +1,308 @@
+{
+  "id": "edu_subjects",
+  "title": "School Subjects & Exams",
+  "subtitle": "Core school subjects, grading, homework, and tests",
+  "level": "A1–A2",
+  "illustration": "education_academia",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "mathematics",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The study of numbers, shapes, formulas, and logic.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Mental arithmetic makes ___ much faster to solve.",
+      "clozeDistractors": [
+        "geography",
+        "biology"
+      ],
+      "collocations": {
+        "prompt": "Which verbs go with 'an exam'?",
+        "correct": [
+          "take",
+          "pass"
+        ],
+        "wrong": [
+          "do",
+          "cook"
+        ]
+      }
+    },
+    {
+      "word": "history",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The study of past civilizations, events, and leaders.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We studied ancient Mediterranean trade routes in ___ class.",
+      "clozeDistractors": [
+        "physics",
+        "grade"
+      ],
+      "wordFormation": {
+        "root": "HISTORIAN",
+        "sentence": "She wrote a fascinating ___ essay on Rome.",
+        "answer": "historical"
+      }
+    },
+    {
+      "word": "geography",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The study of Earth's landscapes, climates, and nations.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "In ___ we learned how mountain ranges shape rainfall.",
+      "clozeDistractors": [
+        "grade",
+        "principal"
+      ]
+    },
+    {
+      "word": "biology",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The scientific study of living plants, animals, and cells.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We viewed onion cells under lenses during ___ lab.",
+      "clozeDistractors": [
+        "diploma",
+        "memorize"
+      ]
+    },
+    {
+      "word": "chemistry",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The study of substances, elements, and how they react.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Wearing safety goggles is mandatory in ___ class.",
+      "clozeDistractors": [
+        "semester",
+        "biology"
+      ]
+    },
+    {
+      "word": "physics",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The study of motion, energy, light, and forces.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Gravity and electricity are classic topics in ___.",
+      "clozeDistractors": [
+        "revise",
+        "homework"
+      ]
+    },
+    {
+      "word": "literature",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The study of novels, poems, plays, and classic writing.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Our ___ class analyzed Shakespeare's finest sonnets.",
+      "clozeDistractors": [
+        "mathematics",
+        "semester"
+      ]
+    },
+    {
+      "word": "exam",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A formal written or spoken test checking your knowledge.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She reviewed her flashcards calmly before the final ___.",
+      "clozeDistractors": [
+        "biology",
+        "tutor"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'exam'?",
+        "correct": [
+          "pass",
+          "fail"
+        ],
+        "wrong": [
+          "eat",
+          "build"
+        ]
+      }
+    },
+    {
+      "word": "grade",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A letter or number score showing how well you performed.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Hard work earned him the highest ___ in the class.",
+      "clozeDistractors": [
+        "literature",
+        "chemistry"
+      ],
+      "oddOneOut": {
+        "words": [
+          "grade",
+          "score",
+          "mark",
+          "desk"
+        ],
+        "odd": "desk",
+        "reason": "'Desk' is classroom furniture, not a test evaluation."
+      }
+    },
+    {
+      "word": "homework",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "School tasks assigned to be completed outside class.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Finish your math ___ before playing video games.",
+      "clozeDistractors": [
+        "quiz",
+        "principal"
+      ],
+      "collocations": {
+        "prompt": "Which verb naturally goes with 'homework'?",
+        "correct": [
+          "do",
+          "finish"
+        ],
+        "wrong": [
+          "make",
+          "bake"
+        ]
+      }
+    },
+    {
+      "word": "quiz",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A short informal check of recent classroom lessons.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The teacher surprised us with a five-minute vocabulary ___.",
+      "clozeDistractors": [
+        "principal",
+        "attendance"
+      ]
+    },
+    {
+      "word": "diploma",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An official certificate proving you completed school.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She framed her high-school ___ proudly on the wall.",
+      "clozeDistractors": [
+        "assignment",
+        "mathematics"
+      ]
+    },
+    {
+      "word": "schedule",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A weekly timetable listing class hours and rooms.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Check your Monday ___ to see when art class starts.",
+      "clozeDistractors": [
+        "tutor",
+        "physics"
+      ]
+    },
+    {
+      "word": "principal",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The head leader responsible for running an entire school.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ welcomed new families at the autumn assembly.",
+      "clozeDistractors": [
+        "geography",
+        "quiz"
+      ]
+    },
+    {
+      "word": "semester",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "One half of an academic school year.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We choose two new elective courses every ___.",
+      "clozeDistractors": [
+        "physics",
+        "assignment"
+      ]
+    },
+    {
+      "word": "attendance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Regular presence in class every scheduled day.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Perfect ___ helps students never miss key explanations.",
+      "clozeDistractors": [
+        "grade",
+        "history"
+      ],
+      "wordFormation": {
+        "root": "ATTEND",
+        "sentence": "Regular ___ is required for the certificate.",
+        "answer": "attendance"
+      }
+    },
+    {
+      "word": "assignment",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A specific project or written task given by a teacher.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Submit your science ___ before Friday afternoon.",
+      "clozeDistractors": [
+        "diploma",
+        "literature"
+      ]
+    },
+    {
+      "word": "revise",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To review and study notes again before an exam.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Start early so you have time to ___ every chapter.",
+      "clozeDistractors": [
+        "semester",
+        "diploma"
+      ],
+      "wordFormation": {
+        "root": "REVISE",
+        "sentence": "Thorough ___ builds calm exam confidence.",
+        "answer": "revision"
+      }
+    },
+    {
+      "word": "memorize",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To learn facts or words by heart for quick recall.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Use stories rather than brute force to ___ new idioms.",
+      "clozeDistractors": [
+        "revise",
+        "assignment"
+      ]
+    },
+    {
+      "word": "tutor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A private teacher giving personalized one-on-one help.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A patient math ___ helped her master fractions quickly.",
+      "clozeDistractors": [
+        "history",
+        "geography"
+      ]
+    }
+  ]
+}

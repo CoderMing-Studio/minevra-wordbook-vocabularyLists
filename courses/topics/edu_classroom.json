@@ -1,0 +1,250 @@
+{
+  "id": "edu_classroom",
+  "title": "Classroom & School Supplies",
+  "subtitle": "Books, pens, stationery, and everyday classroom essentials",
+  "level": "A0–A1",
+  "illustration": "education_academia",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "book",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Printed pages bound together for reading or learning.",
+      "visualKey": "book",
+      "visualOnly": true,
+      "clozeSentence": "She borrowed an adventure ___ from the school shelf.",
+      "clozeDistractors": [
+        "pencil",
+        "pen"
+      ]
+    },
+    {
+      "word": "notebook",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A pad of lined paper for writing class notes.",
+      "visualKey": "notebook",
+      "visualOnly": true,
+      "clozeSentence": "Open your ___ and copy the main points from the board.",
+      "clozeDistractors": [
+        "ruler",
+        "chalkboard"
+      ]
+    },
+    {
+      "word": "pencil",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A wooden writing stick filled with erasable graphite.",
+      "visualKey": "pencil",
+      "visualOnly": true,
+      "clozeSentence": "Always bring a sharp ___ for sketching geometry diagrams.",
+      "clozeDistractors": [
+        "chalkboard",
+        "paperclip"
+      ]
+    },
+    {
+      "word": "pen",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A writing instrument filled with permanent liquid ink.",
+      "visualKey": "pen",
+      "visualOnly": true,
+      "clozeSentence": "Sign the permission slip neatly with a blue ___.",
+      "clozeDistractors": [
+        "highlighter",
+        "protractor"
+      ]
+    },
+    {
+      "word": "eraser",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A soft rubber block used to rub out pencil marks.",
+      "visualKey": "eraser",
+      "visualOnly": true,
+      "clozeSentence": "Use a clean ___ to fix the tiny mistake on your sketch.",
+      "clozeDistractors": [
+        "globe",
+        "pen"
+      ]
+    },
+    {
+      "word": "ruler",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A straight flat strip marked in centimeters to draw straight lines.",
+      "visualKey": "ruler",
+      "visualOnly": true,
+      "clozeSentence": "Measure the triangle carefully with a plastic ___.",
+      "clozeDistractors": [
+        "sharpener",
+        "marker"
+      ]
+    },
+    {
+      "word": "scissors",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A two-bladed cutting tool with finger loops.",
+      "visualKey": "scissors",
+      "visualOnly": true,
+      "clozeSentence": "Cut the colored paper shapes neatly using safety ___.",
+      "clozeDistractors": [
+        "book",
+        "globe"
+      ]
+    },
+    {
+      "word": "backpack",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A cloth bag worn on both shoulders to carry school gear.",
+      "visualKey": "backpack",
+      "visualOnly": true,
+      "clozeSentence": "He packed his lunchbox and books into his blue ___.",
+      "clozeDistractors": [
+        "pen",
+        "textbook"
+      ]
+    },
+    {
+      "word": "chalkboard",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large dark board mounted in class for writing with chalk.",
+      "visualKey": "chalkboard",
+      "visualOnly": true,
+      "clozeSentence": "The teacher wrote three math puzzles across the ___.",
+      "clozeDistractors": [
+        "scissors",
+        "eraser"
+      ]
+    },
+    {
+      "word": "marker",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A thick felt-tip pen producing bold colorful strokes.",
+      "visualKey": "marker",
+      "visualOnly": true,
+      "clozeSentence": "Draw the poster heading boldly with a green ___.",
+      "clozeDistractors": [
+        "crayon",
+        "paperclip"
+      ]
+    },
+    {
+      "word": "crayon",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A colorful wax stick used by children for drawing.",
+      "visualKey": "crayon",
+      "visualOnly": true,
+      "clozeSentence": "She shaded the bright sunset with an orange ___.",
+      "clozeDistractors": [
+        "paperclip",
+        "calculator"
+      ]
+    },
+    {
+      "word": "highlighter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A bright translucent pen used to mark key sentences.",
+      "visualKey": "highlighter",
+      "visualOnly": true,
+      "clozeSentence": "Mark the dates in yellow using your ___.",
+      "clozeDistractors": [
+        "folder",
+        "book"
+      ]
+    },
+    {
+      "word": "stapler",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small desk device that fastens sheets with metal staples.",
+      "visualKey": "stapler",
+      "visualOnly": true,
+      "clozeSentence": "Clip all four essay pages together using the ___.",
+      "clozeDistractors": [
+        "textbook",
+        "ruler"
+      ]
+    },
+    {
+      "word": "paperclip",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A bent wire loop holding loose papers neatly together.",
+      "visualKey": "paperclip",
+      "visualOnly": true,
+      "clozeSentence": "Fasten the receipt to the worksheet with a silver ___.",
+      "clozeDistractors": [
+        "pencil",
+        "crayon"
+      ]
+    },
+    {
+      "word": "globe",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A spinning spherical model showing Earth's continents and oceans.",
+      "visualKey": "globe",
+      "visualOnly": true,
+      "clozeSentence": "Spin the classroom ___ and point to Brazil.",
+      "clozeDistractors": [
+        "ruler",
+        "folder"
+      ]
+    },
+    {
+      "word": "calculator",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A pocket electronic keypad used to solve math operations.",
+      "visualKey": "calculator",
+      "visualOnly": true,
+      "clozeSentence": "Check the final percentages using a scientific ___.",
+      "clozeDistractors": [
+        "chalkboard",
+        "notebook"
+      ]
+    },
+    {
+      "word": "folder",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A folded cover protecting loose homework sheets.",
+      "visualKey": "folder",
+      "visualOnly": true,
+      "clozeSentence": "Keep your science handouts inside the yellow ___.",
+      "clozeDistractors": [
+        "highlighter",
+        "scissors"
+      ]
+    },
+    {
+      "word": "sharpener",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tiny bladed tool that gives dull pencils a fresh point.",
+      "visualKey": "sharpener",
+      "visualOnly": true,
+      "clozeSentence": "Empty the pencil shavings from your ___ into the bin.",
+      "clozeDistractors": [
+        "globe",
+        "highlighter"
+      ]
+    },
+    {
+      "word": "protractor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A clear half-circle tool measuring angles in degrees.",
+      "visualKey": "protractor",
+      "visualOnly": true,
+      "clozeSentence": "Measure the sixty-degree corner with your ___.",
+      "clozeDistractors": [
+        "sharpener",
+        "folder"
+      ]
+    },
+    {
+      "word": "textbook",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An official course book covering an entire school subject.",
+      "visualKey": "textbook",
+      "visualOnly": true,
+      "clozeSentence": "Turn to chapter four in your biology ___.",
+      "clozeDistractors": [
+        "notebook",
+        "pencil"
+      ]
+    }
+  ]
+}

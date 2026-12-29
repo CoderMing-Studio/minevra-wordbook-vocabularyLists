@@ -1,0 +1,281 @@
+{
+  "id": "tech_internet_2",
+  "title": "Internet, Apps & Social Media 2",
+  "subtitle": "Browsing, streaming, online accounts, and digital life",
+  "level": "A2–B1",
+  "illustration": "tech_digital",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "browser",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An application used to open and explore websites.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Update your web ___ regularly for faster speeds and safety.",
+      "clozeDistractors": [
+        "upload",
+        "stream"
+      ]
+    },
+    {
+      "word": "download",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To copy a file or app from the internet onto your device.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Remember to ___ offline maps before hiking into the canyon.",
+      "clozeDistractors": [
+        "notification",
+        "hashtag"
+      ],
+      "oddOneOut": {
+        "words": [
+          "download",
+          "save",
+          "fetch",
+          "upload"
+        ],
+        "odd": "upload",
+        "reason": "'Upload' sends files out to the server instead of pulling them down."
+      }
+    },
+    {
+      "word": "upload",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To send a photo, video, or file from your device online.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "It took just ten seconds to ___ the full holiday album.",
+      "clozeDistractors": [
+        "hashtag",
+        "cloud"
+      ]
+    },
+    {
+      "word": "stream",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To watch video or listen to audio live without saving files.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We can ___ the live rocket launch directly on our TV.",
+      "clozeDistractors": [
+        "bookmark",
+        "scroll"
+      ]
+    },
+    {
+      "word": "password",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A secret string of characters protecting an online account.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Choose a unique long ___ for every banking and email site.",
+      "clozeDistractors": [
+        "cookie",
+        "stream"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'a password'?",
+        "correct": [
+          "reset",
+          "protect"
+        ],
+        "wrong": [
+          "fry",
+          "iron"
+        ]
+      }
+    },
+    {
+      "word": "notification",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A pop-up alert telling you about a message or update.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Turning off noisy ___s helps you read peacefully.",
+      "clozeDistractors": [
+        "profile",
+        "viral"
+      ],
+      "wordFormation": {
+        "root": "NOTIFY",
+        "sentence": "A gentle ___ reminded him of his dentist appointment.",
+        "answer": "notification"
+      }
+    },
+    {
+      "word": "subscribe",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To sign up for regular updates, newsletters, or channels.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Readers can ___ to receive our Sunday science digest.",
+      "clozeDistractors": [
+        "browser",
+        "cookie"
+      ],
+      "wordFormation": {
+        "root": "SUBSCRIBE",
+        "sentence": "Check your settings to cancel an unused ___.",
+        "answer": "subscription"
+      }
+    },
+    {
+      "word": "follower",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A user who chooses to see someone's public posts regularly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her pottery channel gained ten thousand enthusiastic ___s.",
+      "clozeDistractors": [
+        "stream",
+        "offline"
+      ]
+    },
+    {
+      "word": "hashtag",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A '#' keyword label grouping related posts across a platform.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Adding a clear ___ helps travelers discover your photo guide.",
+      "clozeDistractors": [
+        "subscribe",
+        "password"
+      ]
+    },
+    {
+      "word": "viral",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Spreading explosively across the internet within hours.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The funny cat piano clip went ___ overnight worldwide.",
+      "clozeDistractors": [
+        "podcast",
+        "cloud"
+      ]
+    },
+    {
+      "word": "podcast",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An episodic audio show you can listen to anytime on demand.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She listens to a history ___ during her morning walk.",
+      "clozeDistractors": [
+        "cloud",
+        "spam"
+      ]
+    },
+    {
+      "word": "bookmark",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To save a webpage link for quick one-tap access later.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Let's ___ that sourdough recipe so we can bake it Saturday.",
+      "clozeDistractors": [
+        "meme",
+        "browser"
+      ]
+    },
+    {
+      "word": "bandwidth",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The maximum data capacity an internet link carries per second.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "High fiber ___ lets four people join HD calls smoothly.",
+      "clozeDistractors": [
+        "offline",
+        "notification"
+      ]
+    },
+    {
+      "word": "cloud",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Remote internet servers storing files accessible from any device.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Backing photos up to the ___ keeps memories safe if a phone breaks.",
+      "clozeDistractors": [
+        "upload",
+        "podcast"
+      ]
+    },
+    {
+      "word": "cookie",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tiny website data file remembering preferences or login state.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "You can clear browser ___s anytime inside privacy settings.",
+      "clozeDistractors": [
+        "notification",
+        "meme"
+      ]
+    },
+    {
+      "word": "spam",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Unwanted bulk junk messages or promotional emails.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The inbox filter automatically moves obvious ___ out of sight.",
+      "clozeDistractors": [
+        "hashtag",
+        "download"
+      ]
+    },
+    {
+      "word": "meme",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A humorous captioned image or video shared widely online.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Everyone laughed at the relatable exam-week ___ in group chat.",
+      "clozeDistractors": [
+        "bookmark",
+        "subscribe"
+      ]
+    },
+    {
+      "word": "profile",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Your personal bio page displaying name, photo, and details.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Keep your public ___ tidy without oversharing home addresses.",
+      "clozeDistractors": [
+        "cookie",
+        "bookmark"
+      ]
+    },
+    {
+      "word": "scroll",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To slide a webpage or feed smoothly up or down.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Try not to ___ endlessly late at night before sleeping.",
+      "clozeDistractors": [
+        "profile",
+        "meme"
+      ]
+    },
+    {
+      "word": "offline",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Working cleanly without needing an active internet connection.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Minevra Wordbook lets you practice flashcards completely ___.",
+      "clozeDistractors": [
+        "download",
+        "upload"
+      ]
+    }
+  ]
+}

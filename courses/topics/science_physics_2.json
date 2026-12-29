@@ -1,0 +1,291 @@
+{
+  "id": "science_physics_2",
+  "title": "Physics, Chemistry & Math Core 2",
+  "subtitle": "Forces, energy, reactions, molecules, and core equations",
+  "level": "B1–B2",
+  "illustration": "science_space",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "gravity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The universal attractive force pulling masses toward one another.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Earth's ___ holds both our oceans and the Moon in place.",
+      "clozeDistractors": [
+        "velocity",
+        "friction"
+      ]
+    },
+    {
+      "word": "energy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The capacity to perform work, produce heat, or emit light.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Solar cells convert clean sunlight directly into electrical ___.",
+      "clozeDistractors": [
+        "wavelength",
+        "compound"
+      ],
+      "collocations": {
+        "prompt": "Which adjectives pair with 'energy'?",
+        "correct": [
+          "renewable",
+          "kinetic"
+        ],
+        "wrong": [
+          "salty",
+          "sleepy"
+        ]
+      }
+    },
+    {
+      "word": "velocity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Speed measured together with its exact direction of motion.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Aerospace engineers calculate rocket ___ every millisecond.",
+      "clozeDistractors": [
+        "compound",
+        "equation"
+      ]
+    },
+    {
+      "word": "friction",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Surface resistance opposing motion when two objects rub together.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Fresh tread patterns increase tire ___ on wet asphalt.",
+      "clozeDistractors": [
+        "evaporate",
+        "density"
+      ]
+    },
+    {
+      "word": "momentum",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The mass-times-velocity tendency of a moving object to keep going.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A heavy freight train carries immense ___ even at low speed.",
+      "clozeDistractors": [
+        "fraction",
+        "friction"
+      ]
+    },
+    {
+      "word": "wavelength",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The distance between consecutive peaks of a light or sound wave.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Blue light carries a shorter ___ than warm red light.",
+      "clozeDistractors": [
+        "probability",
+        "catalyst"
+      ]
+    },
+    {
+      "word": "molecule",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Two or more atoms bonded tightly into a stable chemical unit.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Each water ___ links two hydrogen atoms to one oxygen atom.",
+      "clozeDistractors": [
+        "gravity",
+        "fraction"
+      ],
+      "wordFormation": {
+        "root": "MOLECULE",
+        "sentence": "Biochemists study ___ structure in 3D.",
+        "answer": "molecular"
+      }
+    },
+    {
+      "word": "element",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A pure fundamental substance made of only one type of atom.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Carbon is the versatile ___ forming the backbone of life.",
+      "clozeDistractors": [
+        "friction",
+        "spectrum"
+      ]
+    },
+    {
+      "word": "compound",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A substance formed when different elements chemically bond.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ordinary table salt is a crystalline ___ of sodium and chlorine.",
+      "clozeDistractors": [
+        "molecule",
+        "momentum"
+      ]
+    },
+    {
+      "word": "catalyst",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A substance speeding up a chemical reaction without being consumed.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Enzymes act as biological ___s inside every living cell.",
+      "clozeDistractors": [
+        "acid",
+        "equation"
+      ]
+    },
+    {
+      "word": "acid",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sharp proton-donating solution with a pH below seven.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Lemon juice tastes tart because it contains natural citric ___.",
+      "clozeDistractors": [
+        "equation",
+        "ratio"
+      ],
+      "oddOneOut": {
+        "words": [
+          "acid",
+          "base",
+          "solvent",
+          "triangle"
+        ],
+        "odd": "triangle",
+        "reason": "'Triangle' is a geometry shape, not a chemical substance."
+      }
+    },
+    {
+      "word": "evaporate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To transform smoothly from liquid into invisible vapor.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Morning puddles quickly ___ under the warm summer sun.",
+      "clozeDistractors": [
+        "angle",
+        "gravity"
+      ],
+      "wordFormation": {
+        "root": "EVAPORATE",
+        "sentence": "Ocean ___ powers Earth's global rain cycle.",
+        "answer": "evaporation"
+      }
+    },
+    {
+      "word": "conduct",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To allow electricity or heat to flow smoothly through a material.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Pure copper wires ___ electrical current with minimal loss.",
+      "clozeDistractors": [
+        "spectrum",
+        "wavelength"
+      ],
+      "wordFormation": {
+        "root": "CONDUCT",
+        "sentence": "Graphite is prized for its high electrical ___.",
+        "answer": "conductivity"
+      }
+    },
+    {
+      "word": "equation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A mathematical statement declaring two expressions strictly equal.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Balance both sides of the ___ carefully before solving for x.",
+      "clozeDistractors": [
+        "velocity",
+        "acid"
+      ]
+    },
+    {
+      "word": "fraction",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A numerical part of a whole expressed as one number over another.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Three quarters is an easy everyday ___ to visualize.",
+      "clozeDistractors": [
+        "wavelength",
+        "angle"
+      ]
+    },
+    {
+      "word": "ratio",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A comparison showing the relative sizes of two quantities.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The bread recipe uses a crisp three-to-two flour-to-water ___.",
+      "clozeDistractors": [
+        "compound",
+        "energy"
+      ]
+    },
+    {
+      "word": "angle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The geometric opening measured in degrees between two lines.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A right triangle always contains one ninety-degree ___.",
+      "clozeDistractors": [
+        "evaporate",
+        "molecule"
+      ]
+    },
+    {
+      "word": "probability",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The mathematical likelihood that a specific event will occur.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rolling a fair die gives each face an equal ___.",
+      "clozeDistractors": [
+        "fraction",
+        "evaporate"
+      ]
+    },
+    {
+      "word": "density",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "How tightly packed mass is inside a given volume of material.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ice floats on lakes because frozen water has lower ___.",
+      "clozeDistractors": [
+        "probability",
+        "angle"
+      ],
+      "wordFormation": {
+        "root": "DENSE",
+        "sentence": "Lead feels heavy due to its remarkably high ___.",
+        "answer": "density"
+      }
+    },
+    {
+      "word": "spectrum",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A continuous band of frequencies or colors ordered by wavelength.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Visible light is just one narrow sliver of the electromagnetic ___.",
+      "clozeDistractors": [
+        "energy",
+        "velocity"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "id": "tech_software_3",
+  "title": "Software, Coding & Hardware 3",
+  "subtitle": "Programming, databases, networks, chips, and engineering",
+  "level": "B1–B2",
+  "illustration": "tech_digital",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "algorithm",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A clear step-by-step recipe a computer follows to solve a task.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A smart spaced-repetition ___ predicts when you'll forget a word.",
+      "clozeDistractors": [
+        "bug",
+        "debug"
+      ]
+    },
+    {
+      "word": "database",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A structured digital store allowing fast saving and searching.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every vocabulary record is indexed cleanly in a local SQL ___.",
+      "clozeDistractors": [
+        "server",
+        "interface"
+      ]
+    },
+    {
+      "word": "bug",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An unintended code error causing unexpected software behavior.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A single missing check caused the subtle calendar ___.",
+      "clozeDistractors": [
+        "interface",
+        "latency"
+      ],
+      "collocations": {
+        "prompt": "Which verbs pair with 'a bug'?",
+        "correct": [
+          "fix",
+          "reproduce"
+        ],
+        "wrong": [
+          "bake",
+          "plant"
+        ]
+      }
+    },
+    {
+      "word": "debug",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To trace, diagnose, and fix errors inside software code.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Clear error logs make it ten times faster to ___ a crash.",
+      "clozeDistractors": [
+        "deploy",
+        "api"
+      ]
+    },
+    {
+      "word": "compile",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To translate human-readable source code into runnable machine code.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Always verify that all modules ___ cleanly before tagging a release.",
+      "clozeDistractors": [
+        "variable",
+        "debug"
+      ],
+      "wordFormation": {
+        "root": "COMPILE",
+        "sentence": "Incremental builds cut Kotlin ___ times in half.",
+        "answer": "compilation"
+      }
+    },
+    {
+      "word": "server",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A dedicated computer serving data and requests over a network.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The API ___ responds in under forty milliseconds globally.",
+      "clozeDistractors": [
+        "pixel",
+        "open source"
+      ]
+    },
+    {
+      "word": "processor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The central microchip executing instructions inside a device.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A modern low-power ___ runs smooth animations all day.",
+      "clozeDistractors": [
+        "algorithm",
+        "variable"
+      ]
+    },
+    {
+      "word": "memory",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Fast temporary RAM workspace holding active apps and data.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Closing unused tabs frees up valuable system ___.",
+      "clozeDistractors": [
+        "debug",
+        "refactor"
+      ]
+    },
+    {
+      "word": "interface",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The visual screens and buttons connecting humans with software.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A calm uncluttered ___ makes learning feel effortless.",
+      "clozeDistractors": [
+        "processor",
+        "compile"
+      ]
+    },
+    {
+      "word": "open source",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Software whose code is publicly readable, shareable, and auditable.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Thousands of engineers collaborate on ___ Linux tools daily.",
+      "clozeDistractors": [
+        "framework",
+        "latency"
+      ]
+    },
+    {
+      "word": "framework",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A reusable code foundation speeding up app development.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Jetpack Compose is Android's modern declarative UI ___.",
+      "clozeDistractors": [
+        "latency",
+        "repository"
+      ]
+    },
+    {
+      "word": "deploy",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To publish tested software safely into live production use.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Automated pipelines test and ___ updates with zero downtime.",
+      "clozeDistractors": [
+        "firmware",
+        "algorithm"
+      ],
+      "wordFormation": {
+        "root": "DEPLOY",
+        "sentence": "Every ___ is monitored closely for stability.",
+        "answer": "deployment"
+      }
+    },
+    {
+      "word": "backup",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A safe extra copy of data stored for quick recovery.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Automatic daily ___s guarantee you never lose word progress.",
+      "clozeDistractors": [
+        "refactor",
+        "server"
+      ]
+    },
+    {
+      "word": "latency",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The delay between sending a request and receiving a response.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Preloading audio files eliminates sound ___ completely.",
+      "clozeDistractors": [
+        "bug",
+        "framework"
+      ]
+    },
+    {
+      "word": "variable",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A named container storing a changeable value inside a program.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Give every ___ a descriptive name so teammates understand it instantly.",
+      "clozeDistractors": [
+        "server",
+        "firmware"
+      ]
+    },
+    {
+      "word": "repository",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A version-controlled folder tracking every change in a codebase.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Both developers pushed their clean commits to the main ___.",
+      "clozeDistractors": [
+        "interface",
+        "database"
+      ]
+    },
+    {
+      "word": "firmware",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Low-level embedded software permanently controlling hardware.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A quick ___ update improved the earbuds' battery life.",
+      "clozeDistractors": [
+        "deploy",
+        "processor"
+      ]
+    },
+    {
+      "word": "pixel",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The tiniest individual glowing color dot on a digital screen.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "High-density displays pack over four hundred ___s per inch.",
+      "clozeDistractors": [
+        "variable",
+        "deploy"
+      ]
+    },
+    {
+      "word": "api",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A defined contract allowing two software systems to exchange data.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The app fetches definitions via a clean REST dictionary ___.",
+      "clozeDistractors": [
+        "pixel",
+        "firmware"
+      ]
+    },
+    {
+      "word": "refactor",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To restructure messy code cleanly without changing how it behaves.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Taking an hour to ___ saved weeks of future maintenance.",
+      "clozeDistractors": [
+        "database",
+        "bug"
+      ]
+    }
+  ]
+}
