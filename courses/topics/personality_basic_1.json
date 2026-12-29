@@ -1,0 +1,335 @@
+{
+  "id": "personality_basic_1",
+  "title": "Basic Personality Traits 1",
+  "subtitle": "Essential adjectives for describing people",
+  "level": "A1–A2",
+  "illustration": "personality_character",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "kind",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Caring, gentle, and eager to help others.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "It was very ___ of you to help carry my groceries.",
+      "clozeDistractors": [
+        "polite",
+        "rude"
+      ],
+      "wordFormation": {
+        "root": "KIND",
+        "sentence": "Small acts of ___ make a big difference.",
+        "answer": "kindness"
+      }
+    },
+    {
+      "word": "friendly",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Warm, welcoming, and easy to talk to.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Our new neighbors are remarkably ___ and helpful.",
+      "clozeDistractors": [
+        "serious",
+        "hardworking"
+      ],
+      "oddOneOut": {
+        "words": [
+          "friendly",
+          "warm",
+          "welcoming",
+          "hostile"
+        ],
+        "odd": "hostile",
+        "reason": "'Hostile' means unfriendly and aggressive."
+      }
+    },
+    {
+      "word": "polite",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Showing good manners and respect for other people.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Remember to be ___ and thank your host.",
+      "clozeDistractors": [
+        "hardworking",
+        "generous"
+      ],
+      "wordFormation": {
+        "root": "POLITE",
+        "sentence": "She asked ___ if she could open the window.",
+        "answer": "politely"
+      }
+    },
+    {
+      "word": "rude",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Impolite and lacking basic respect for others.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Interrupting people mid-sentence is considered ___.",
+      "clozeDistractors": [
+        "quiet",
+        "helpful"
+      ],
+      "wordFormation": {
+        "root": "RUDE",
+        "sentence": "Nobody appreciated his unnecessary ___.",
+        "answer": "rudeness"
+      }
+    },
+    {
+      "word": "funny",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Good at making other people laugh.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He told a ___ story that cheered everyone up.",
+      "clozeDistractors": [
+        "selfish",
+        "rude"
+      ]
+    },
+    {
+      "word": "serious",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Thoughtful, focused, and not joking around.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She gave me a ___ look before sharing the news.",
+      "clozeDistractors": [
+        "creative",
+        "brave"
+      ],
+      "wordFormation": {
+        "root": "SERIOUS",
+        "sentence": "Take this safety warning ___.",
+        "answer": "seriously"
+      }
+    },
+    {
+      "word": "clever",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Quick to understand, learn, and solve puzzles.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "That was a ___ shortcut to solve the math problem.",
+      "clozeDistractors": [
+        "kind",
+        "selfish"
+      ]
+    },
+    {
+      "word": "lazy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Unwilling to work or put in effort.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Don't be ___ — wash the dishes before going out.",
+      "clozeDistractors": [
+        "rude",
+        "careful"
+      ],
+      "wordFormation": {
+        "root": "LAZY",
+        "sentence": "Pure ___ stopped him from finishing the project.",
+        "answer": "laziness"
+      }
+    },
+    {
+      "word": "hardworking",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Putting steady effort and care into every task.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She is the most ___ student in our entire class.",
+      "clozeDistractors": [
+        "clever",
+        "funny"
+      ],
+      "oddOneOut": {
+        "words": [
+          "hardworking",
+          "diligent",
+          "dedicated",
+          "lazy"
+        ],
+        "odd": "lazy",
+        "reason": "'Lazy' means avoiding work."
+      }
+    },
+    {
+      "word": "brave",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Ready to face danger or fear with courage.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ firefighter rescued the kitten from the roof.",
+      "clozeDistractors": [
+        "honest",
+        "generous"
+      ],
+      "wordFormation": {
+        "root": "BRAVE",
+        "sentence": "The medal honored her remarkable ___.",
+        "answer": "bravery"
+      }
+    },
+    {
+      "word": "honest",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Always telling the truth and never cheating.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An ___ friend tells you gently when you are wrong.",
+      "clozeDistractors": [
+        "generous",
+        "patient"
+      ],
+      "wordFormation": {
+        "root": "HONEST",
+        "sentence": "Trust is built on complete ___.",
+        "answer": "honesty"
+      }
+    },
+    {
+      "word": "quiet",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Speaking softly and preferring peaceful silence.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He is a ___ thinker who speaks only when ready.",
+      "clozeDistractors": [
+        "strict",
+        "kind"
+      ],
+      "wordFormation": {
+        "root": "QUIET",
+        "sentence": "She closed the door ___ so nobody woke up.",
+        "answer": "quietly"
+      }
+    },
+    {
+      "word": "talkative",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Enjoying chatting and talking a great deal.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The taxi driver was cheerful and very ___.",
+      "clozeDistractors": [
+        "careful",
+        "serious"
+      ]
+    },
+    {
+      "word": "generous",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Happy to share time, money, or kindness freely.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her ___ donation funded books for the whole school.",
+      "clozeDistractors": [
+        "polite",
+        "honest"
+      ],
+      "wordFormation": {
+        "root": "GENEROUS",
+        "sentence": "We thanked him for his remarkable ___.",
+        "answer": "generosity"
+      }
+    },
+    {
+      "word": "selfish",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Caring only about yourself and ignoring others' needs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Taking all the snacks without sharing is ___.",
+      "clozeDistractors": [
+        "serious",
+        "strict"
+      ],
+      "wordFormation": {
+        "root": "SELFISH",
+        "sentence": "His ___ ruined the group trip.",
+        "answer": "selfishness"
+      }
+    },
+    {
+      "word": "patient",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Able to wait calmly without getting angry or frustrated.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Teaching young children takes energy and ___.",
+      "clozeDistractors": [
+        "hardworking",
+        "friendly"
+      ],
+      "wordFormation": {
+        "root": "PATIENT",
+        "sentence": "Good teachers show endless ___.",
+        "answer": "patience"
+      }
+    },
+    {
+      "word": "strict",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Expecting rules to be followed closely without exceptions.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Our coach is ___ about arriving five minutes early.",
+      "clozeDistractors": [
+        "quiet",
+        "clever"
+      ]
+    },
+    {
+      "word": "creative",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Full of original ideas and imagination.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She found a ___ way to reuse old glass jars.",
+      "clozeDistractors": [
+        "selfish",
+        "quiet"
+      ],
+      "wordFormation": {
+        "root": "CREATE",
+        "sentence": "Music and drawing spark children's ___.",
+        "answer": "creativity"
+      }
+    },
+    {
+      "word": "helpful",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Willing to assist and make tasks easier for others.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The librarian was very ___ when I needed research books.",
+      "clozeDistractors": [
+        "creative",
+        "strict"
+      ]
+    },
+    {
+      "word": "careful",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Paying close attention to avoid mistakes or danger.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Be ___ when walking down the icy stone steps.",
+      "clozeDistractors": [
+        "friendly",
+        "polite"
+      ],
+      "wordFormation": {
+        "root": "CARE",
+        "sentence": "Read the instructions ___ before assembling it.",
+        "answer": "carefully"
+      }
+    }
+  ]
+}

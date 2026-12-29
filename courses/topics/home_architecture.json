@@ -1,0 +1,275 @@
+{
+  "id": "home_architecture",
+  "title": "Architecture & Interior Design",
+  "subtitle": "Spatial design, building craft, and aesthetics",
+  "level": "B2–C2",
+  "illustration": "home_living",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "facade",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The main outward-facing front wall of a building.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Restorers cleaned the ornate stone ___ of the museum.",
+      "clozeDistractors": [
+        "minimalist",
+        "aesthetic"
+      ]
+    },
+    {
+      "word": "blueprint",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A detailed technical architectural plan of a structure.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Engineers reviewed the updated ___ before pouring concrete.",
+      "clozeDistractors": [
+        "archway",
+        "skylight"
+      ]
+    },
+    {
+      "word": "minimalist",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Design style favoring clean lines, open space, and zero clutter.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "White walls and pale oak defined the ___ studio.",
+      "clozeDistractors": [
+        "skylight",
+        "proportion"
+      ],
+      "wordFormation": {
+        "root": "MINIMALIST",
+        "sentence": "Scandinavian homes celebrate warm ___.",
+        "answer": "minimalism"
+      }
+    },
+    {
+      "word": "aesthetic",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A consistent visual sense of beauty and artistic harmony.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The cafe blended raw brick with a cozy modern ___.",
+      "clozeDistractors": [
+        "acoustics",
+        "ambience"
+      ]
+    },
+    {
+      "word": "beam",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A long sturdy timber or steel bar supporting a roof or ceiling.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Exposed cedar ___s added warmth to the high ceiling.",
+      "clozeDistractors": [
+        "symmetry",
+        "aesthetic"
+      ]
+    },
+    {
+      "word": "archway",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A curved structural opening framing a passage.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Climbing ivy framed the historic stone ___.",
+      "clozeDistractors": [
+        "contemporary",
+        "parquet"
+      ]
+    },
+    {
+      "word": "courtyard",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An open-air garden area enclosed by walls or buildings.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Fountains cooled the shaded central ___.",
+      "clozeDistractors": [
+        "facade",
+        "symmetry"
+      ]
+    },
+    {
+      "word": "loft",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large open-plan upper floor or converted warehouse residence.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Tall factory windows flooded the artist's ___ with light.",
+      "clozeDistractors": [
+        "aesthetic",
+        "ornate"
+      ]
+    },
+    {
+      "word": "skylight",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A window set directly into a roof to bring overhead daylight.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rain pattered gently against the bedroom ___.",
+      "clozeDistractors": [
+        "courtyard",
+        "beam"
+      ]
+    },
+    {
+      "word": "parquet",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Decorative wood flooring arranged in geometric patterns.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Polished herringbone ___ gleamed in the hallway.",
+      "clozeDistractors": [
+        "ventilation",
+        "proportion"
+      ]
+    },
+    {
+      "word": "ventilation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Natural or mechanical airflow that keeps indoor air fresh.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cross-breezes provide excellent natural ___.",
+      "clozeDistractors": [
+        "proportion",
+        "ergonomic"
+      ],
+      "wordFormation": {
+        "root": "VENTILATE",
+        "sentence": "Always ___ the kitchen while searing.",
+        "answer": "ventilate"
+      }
+    },
+    {
+      "word": "acoustics",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "How sound travels, reflects, or softens inside a room.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Wood paneling gave the concert hall extraordinary ___.",
+      "clozeDistractors": [
+        "rustic",
+        "facade"
+      ]
+    },
+    {
+      "word": "layout",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The planned arrangement of rooms and spaces in a building.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An open-plan ___ connects the kitchen and dining table.",
+      "clozeDistractors": [
+        "ornate",
+        "archway"
+      ]
+    },
+    {
+      "word": "proportion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Balanced size relationship between parts of a structure.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Classical temples owe their calm beauty to careful ___.",
+      "clozeDistractors": [
+        "minimalist",
+        "ventilation"
+      ]
+    },
+    {
+      "word": "symmetry",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Exact visual balance mirrored across a central axis.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The twin staircases created striking architectural ___.",
+      "clozeDistractors": [
+        "archway",
+        "rustic"
+      ],
+      "wordFormation": {
+        "root": "SYMMETRY",
+        "sentence": "The front garden is perfectly ___.",
+        "answer": "symmetrical"
+      }
+    },
+    {
+      "word": "ergonomic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Designed to fit human posture comfortably and safely.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An ___ desk chair supports your lower back all day.",
+      "clozeDistractors": [
+        "skylight",
+        "blueprint"
+      ]
+    },
+    {
+      "word": "rustic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Charmingly simple and crafted from natural timber or stone.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The mountain cabin had a warm ___ charm.",
+      "clozeDistractors": [
+        "acoustics",
+        "courtyard"
+      ]
+    },
+    {
+      "word": "contemporary",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Reflecting clean modern present-day design trends.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Steel railings gave the staircase a crisp ___ look.",
+      "clozeDistractors": [
+        "symmetry",
+        "acoustics"
+      ]
+    },
+    {
+      "word": "ambience",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The overall mood, lighting, and sensory atmosphere of a space.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Soft lamps and jazz music created a welcoming ___.",
+      "clozeDistractors": [
+        "contemporary",
+        "rustic"
+      ]
+    },
+    {
+      "word": "ornate",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Richly decorated with intricate patterns and carvings.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Gold leaf lined the ___ ceiling of the opera house.",
+      "clozeDistractors": [
+        "blueprint",
+        "minimalist"
+      ],
+      "oddOneOut": {
+        "words": [
+          "ornate",
+          "elaborate",
+          "intricate",
+          "minimalist"
+        ],
+        "odd": "minimalist",
+        "reason": "'Minimalist' avoids heavy decoration."
+      }
+    }
+  ]
+}

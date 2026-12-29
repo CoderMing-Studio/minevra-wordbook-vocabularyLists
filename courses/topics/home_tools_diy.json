@@ -1,0 +1,226 @@
+{
+  "id": "home_tools_diy",
+  "title": "Tools & DIY",
+  "subtitle": "Hand tools, hardware, and home repair gear",
+  "level": "A2–B2",
+  "illustration": "home_living",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "hammer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Heavy-headed hand tool used to drive nails into wood.",
+      "visualKey": "hammer",
+      "visualOnly": true,
+      "clozeSentence": "Use the ___ carefully to tap the nail straight in.",
+      "clozeDistractors": [
+        "wrench",
+        "saw"
+      ]
+    },
+    {
+      "word": "screwdriver",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Tool with a shaped tip used for turning screws.",
+      "visualKey": "screwdriver",
+      "visualOnly": true,
+      "clozeSentence": "Grab a Phillips ___ to tighten the loose cabinet hinge.",
+      "clozeDistractors": [
+        "pliers",
+        "bolt"
+      ]
+    },
+    {
+      "word": "wrench",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Metal gripping tool for turning nuts, bolts, and pipes.",
+      "visualKey": "wrench",
+      "visualOnly": true,
+      "clozeSentence": "Tighten the loose bicycle wheel with an adjustable ___.",
+      "clozeDistractors": [
+        "bolt",
+        "glue"
+      ]
+    },
+    {
+      "word": "saw",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Toothed steel blade used to cut through timber or boards.",
+      "visualKey": "saw",
+      "visualOnly": true,
+      "clozeSentence": "Measure twice before cutting the plank with a hand ___.",
+      "clozeDistractors": [
+        "paintbrush",
+        "hammer"
+      ]
+    },
+    {
+      "word": "drill",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Power tool that bores neat holes or drives screws fast.",
+      "visualKey": "drill",
+      "visualOnly": true,
+      "clozeSentence": "Use a cordless ___ to mount the floating shelf.",
+      "clozeDistractors": [
+        "level",
+        "nail"
+      ]
+    },
+    {
+      "word": "pliers",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Pincer-like hand tool for gripping, bending, or cutting wire.",
+      "visualKey": "pliers",
+      "visualOnly": true,
+      "clozeSentence": "Twist the copper wire neatly with needle-nose ___.",
+      "clozeDistractors": [
+        "sandpaper",
+        "paintbrush"
+      ]
+    },
+    {
+      "word": "nail",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Slender pointed metal pin hammered into wood.",
+      "visualKey": "nail",
+      "visualOnly": true,
+      "clozeSentence": "Tap a small brass ___ into the wall to hang the frame.",
+      "clozeDistractors": [
+        "wrench",
+        "flashlight"
+      ]
+    },
+    {
+      "word": "screw",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Threaded metal fastener driven in by turning.",
+      "visualKey": "screw",
+      "visualOnly": true,
+      "clozeSentence": "One missing ___ made the table leg wobble.",
+      "clozeDistractors": [
+        "pliers",
+        "saw"
+      ]
+    },
+    {
+      "word": "bolt",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Thick threaded fastener secured tightly with a nut.",
+      "visualKey": "bolt",
+      "visualOnly": true,
+      "clozeSentence": "Check every ___ on the wooden deck frame.",
+      "clozeDistractors": [
+        "tape measure",
+        "roller"
+      ]
+    },
+    {
+      "word": "tape measure",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Retractable marked ribbon used to measure lengths accurately.",
+      "visualKey": "tape_measure",
+      "visualOnly": true,
+      "clozeSentence": "Check the doorway width with a ___ before buying a sofa.",
+      "clozeDistractors": [
+        "roller",
+        "level"
+      ]
+    },
+    {
+      "word": "ladder",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Portable frame with rungs for climbing safely to high spots.",
+      "visualKey": "ladder",
+      "visualOnly": true,
+      "clozeSentence": "Ask someone to steady the ___ while you paint the ceiling.",
+      "clozeDistractors": [
+        "toolbox",
+        "screwdriver"
+      ]
+    },
+    {
+      "word": "paintbrush",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Bristled brush for applying paint neatly along edges.",
+      "visualKey": "paintbrush",
+      "visualOnly": true,
+      "clozeSentence": "Rinse your ___ thoroughly before the paint dries.",
+      "clozeDistractors": [
+        "hammer",
+        "nail"
+      ]
+    },
+    {
+      "word": "roller",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Cylindrical sponge tool for painting wide walls smoothly.",
+      "visualKey": "roller",
+      "visualOnly": true,
+      "clozeSentence": "A foam ___ covers large living room walls fast.",
+      "clozeDistractors": [
+        "saw",
+        "paintbrush"
+      ]
+    },
+    {
+      "word": "glue",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sticky adhesive liquid that bonds wood, paper, or ceramic.",
+      "visualKey": "glue",
+      "visualOnly": true,
+      "clozeSentence": "Apply a thin line of wood ___ and clamp it overnight.",
+      "clozeDistractors": [
+        "nail",
+        "sandpaper"
+      ]
+    },
+    {
+      "word": "level",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Bubble tool showing whether a shelf is perfectly horizontal.",
+      "visualKey": "level",
+      "visualOnly": true,
+      "clozeSentence": "Place a spirit ___ on top of the frame so it hangs straight.",
+      "clozeDistractors": [
+        "tape measure",
+        "drill"
+      ]
+    },
+    {
+      "word": "toolbox",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sturdy portable case keeping tools organized.",
+      "visualKey": "toolbox",
+      "visualOnly": true,
+      "clozeSentence": "Return every wrench to the red ___ when you finish.",
+      "clozeDistractors": [
+        "roller",
+        "tape measure"
+      ]
+    },
+    {
+      "word": "flashlight",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Handheld battery light for dark closets or power outages.",
+      "visualKey": "flashlight",
+      "visualOnly": true,
+      "clozeSentence": "Shine the ___ under the sink to inspect the pipe.",
+      "clozeDistractors": [
+        "toolbox",
+        "level"
+      ]
+    },
+    {
+      "word": "sandpaper",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Rough abrasive sheet used to smooth wood surfaces before painting.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Lightly rub the table edge with fine ___.",
+      "clozeDistractors": [
+        "screwdriver",
+        "wrench"
+      ]
+    }
+  ]
+}

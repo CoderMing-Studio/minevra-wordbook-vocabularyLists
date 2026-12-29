@@ -1,0 +1,362 @@
+{
+  "id": "emotions_everyday_2",
+  "title": "Everyday Emotions & Reactions 2",
+  "subtitle": "Richer feelings and daily emotional reactions",
+  "level": "A2–B1",
+  "illustration": "emotions_moods",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "annoyed",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Slightly angry or bothered by something irritating.",
+      "visualKey": "annoyed",
+      "visualOnly": false,
+      "clozeSentence": "He felt ___ by the constant buzzing outside his window.",
+      "clozeDistractors": [
+        "embarrassed",
+        "relieved"
+      ],
+      "wordFormation": {
+        "root": "ANNOY",
+        "sentence": "That loud tapping is really ___.",
+        "answer": "annoying"
+      }
+    },
+    {
+      "word": "disappointed",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Sad because something did not turn out as hoped.",
+      "visualKey": "disappointed",
+      "visualOnly": false,
+      "clozeSentence": "Fans were ___ when the outdoor concert was canceled.",
+      "clozeDistractors": [
+        "jealous",
+        "hopeful"
+      ],
+      "wordFormation": {
+        "root": "DISAPPOINT",
+        "sentence": "Losing in the final minute was a huge ___.",
+        "answer": "disappointment"
+      }
+    },
+    {
+      "word": "embarrassed",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling awkward or shy after making a mistake in public.",
+      "visualKey": "embarrassed",
+      "visualOnly": false,
+      "clozeSentence": "She felt ___ when she tripped on the stage steps.",
+      "clozeDistractors": [
+        "hopeful",
+        "disgusted"
+      ],
+      "wordFormation": {
+        "root": "EMBARRASS",
+        "sentence": "He blushed with ___ after forgetting her name.",
+        "answer": "embarrassment"
+      }
+    },
+    {
+      "word": "relieved",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Happy and relaxed because a worry has ended.",
+      "visualKey": "relieved",
+      "visualOnly": false,
+      "clozeSentence": "I felt deeply ___ when I found my lost keys.",
+      "clozeDistractors": [
+        "ashamed",
+        "upset"
+      ],
+      "wordFormation": {
+        "root": "RELIEVE",
+        "sentence": "Hearing good news brought instant ___.",
+        "answer": "relief"
+      }
+    },
+    {
+      "word": "grateful",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling thankful for kindness or help.",
+      "visualKey": "grateful",
+      "visualOnly": false,
+      "clozeSentence": "We are ___ for all the support from our neighbors.",
+      "clozeDistractors": [
+        "cheerful",
+        "relieved"
+      ],
+      "wordFormation": {
+        "root": "GRATEFUL",
+        "sentence": "She sent flowers to express her ___.",
+        "answer": "gratitude"
+      }
+    },
+    {
+      "word": "jealous",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Unhappy because someone else has what you want.",
+      "visualKey": "jealous",
+      "visualOnly": false,
+      "clozeSentence": "Try not to feel ___ of a friend's success.",
+      "clozeDistractors": [
+        "confident",
+        "anxious"
+      ],
+      "wordFormation": {
+        "root": "JEALOUS",
+        "sentence": "Unchecked ___ can damage close friendships.",
+        "answer": "jealousy"
+      }
+    },
+    {
+      "word": "curious",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Eager to discover or learn more about something.",
+      "visualKey": "curious",
+      "visualOnly": false,
+      "clozeSentence": "Her ___ mind led her to take apart old clocks.",
+      "clozeDistractors": [
+        "annoyed",
+        "cheerful"
+      ],
+      "wordFormation": {
+        "root": "CURIOUS",
+        "sentence": "Children learn fast thanks to natural ___.",
+        "answer": "curiosity"
+      }
+    },
+    {
+      "word": "frustrated",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Upset because you cannot achieve or fix something.",
+      "visualKey": "frustrated",
+      "visualOnly": false,
+      "clozeSentence": "He grew ___ after the password failed five times.",
+      "clozeDistractors": [
+        "relieved",
+        "thrilled"
+      ],
+      "wordFormation": {
+        "root": "FRUSTRATE",
+        "sentence": "Slow Wi-Fi causes endless ___.",
+        "answer": "frustration"
+      }
+    },
+    {
+      "word": "hopeful",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Believing that good things are likely to happen.",
+      "visualKey": "hopeful",
+      "visualOnly": false,
+      "clozeSentence": "Despite the clouds, we stayed ___ for sunshine.",
+      "clozeDistractors": [
+        "curious",
+        "grateful"
+      ],
+      "oddOneOut": {
+        "words": [
+          "hopeful",
+          "optimistic",
+          "encouraged",
+          "hopeless"
+        ],
+        "odd": "hopeless",
+        "reason": "'Hopeless' means having no hope at all."
+      }
+    },
+    {
+      "word": "anxious",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Uneasy and tense about an uncertain outcome.",
+      "visualKey": "anxious",
+      "visualOnly": false,
+      "clozeSentence": "She waited in an ___ silence for the exam score.",
+      "clozeDistractors": [
+        "guilty",
+        "disgusted"
+      ],
+      "wordFormation": {
+        "root": "ANXIOUS",
+        "sentence": "Slow breathing helps calm test ___.",
+        "answer": "anxiety"
+      },
+      "shades": [
+        "uneasy",
+        "anxious",
+        "panicked"
+      ]
+    },
+    {
+      "word": "guilty",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling bad because you believe you did something wrong.",
+      "visualKey": "guilty",
+      "visualOnly": false,
+      "clozeSentence": "He felt ___ about eating the last slice of cake.",
+      "clozeDistractors": [
+        "disgusted",
+        "stressed"
+      ],
+      "wordFormation": {
+        "root": "GUILTY",
+        "sentence": "A heavy sense of ___ kept him awake.",
+        "answer": "guilt"
+      }
+    },
+    {
+      "word": "ashamed",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling deep embarrassment over bad behavior.",
+      "visualKey": "ashamed",
+      "visualOnly": false,
+      "clozeSentence": "He felt ___ of losing his temper in front of everyone.",
+      "clozeDistractors": [
+        "determined",
+        "annoyed"
+      ]
+    },
+    {
+      "word": "amazed",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Filled with great wonder and astonishment.",
+      "visualKey": "amazed",
+      "visualOnly": false,
+      "clozeSentence": "Tourists stood ___ beneath the glowing northern lights.",
+      "clozeDistractors": [
+        "thrilled",
+        "jealous"
+      ],
+      "wordFormation": {
+        "root": "AMAZE",
+        "sentence": "The view from the summit was truly ___.",
+        "answer": "amazing"
+      }
+    },
+    {
+      "word": "disgusted",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling strong revulsion at something unpleasant.",
+      "visualKey": "disgusted",
+      "visualOnly": false,
+      "clozeSentence": "She looked ___ when she opened the spoiled milk.",
+      "clozeDistractors": [
+        "embarrassed",
+        "guilty"
+      ],
+      "wordFormation": {
+        "root": "DISGUST",
+        "sentence": "That smell is completely ___.",
+        "answer": "disgusting"
+      }
+    },
+    {
+      "word": "cheerful",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Noticeably happy, bright, and pleasant.",
+      "visualKey": "cheerful",
+      "visualOnly": false,
+      "clozeSentence": "Her ___ greeting brightened the entire office.",
+      "clozeDistractors": [
+        "jealous",
+        "determined"
+      ],
+      "oddOneOut": {
+        "words": [
+          "cheerful",
+          "upbeat",
+          "sunny",
+          "gloomy"
+        ],
+        "odd": "gloomy",
+        "reason": "'Gloomy' means dark and sad, unlike the others."
+      }
+    },
+    {
+      "word": "stressed",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling mental pressure from too many demands.",
+      "visualKey": "stressed",
+      "visualOnly": false,
+      "clozeSentence": "Too many tight deadlines left the team feeling ___.",
+      "clozeDistractors": [
+        "hopeful",
+        "disappointed"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'stressed'",
+        "correct": [
+          "out",
+          "deeply"
+        ],
+        "wrong": [
+          "happy",
+          "loudly"
+        ]
+      }
+    },
+    {
+      "word": "determined",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Firmly committed to reaching a goal without quitting.",
+      "visualKey": "determined",
+      "visualOnly": false,
+      "clozeSentence": "She remained ___ to finish her first marathon.",
+      "clozeDistractors": [
+        "ashamed",
+        "curious"
+      ],
+      "wordFormation": {
+        "root": "DETERMINE",
+        "sentence": "Success takes patience and quiet ___.",
+        "answer": "determination"
+      }
+    },
+    {
+      "word": "confident",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Sure of your abilities and ready to act.",
+      "visualKey": "confident",
+      "visualOnly": false,
+      "clozeSentence": "Rehearsing twice made him feel ___ on stage.",
+      "clozeDistractors": [
+        "cheerful",
+        "ashamed"
+      ],
+      "wordFormation": {
+        "root": "CONFIDENT",
+        "sentence": "She handled the interview with calm ___.",
+        "answer": "confidence"
+      }
+    },
+    {
+      "word": "upset",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Emotionally hurt, worried, or disturbed.",
+      "visualKey": "upset",
+      "visualOnly": false,
+      "clozeSentence": "Don't get ___ over one minor mistake.",
+      "clozeDistractors": [
+        "confident",
+        "determined"
+      ]
+    },
+    {
+      "word": "thrilled",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Bursting with sudden excitement and joy.",
+      "visualKey": "thrilled",
+      "visualOnly": false,
+      "clozeSentence": "They were ___ to hear they had won the scholarship.",
+      "clozeDistractors": [
+        "disappointed",
+        "embarrassed"
+      ],
+      "shades": [
+        "pleased",
+        "happy",
+        "thrilled",
+        "ecstatic"
+      ]
+    }
+  ]
+}

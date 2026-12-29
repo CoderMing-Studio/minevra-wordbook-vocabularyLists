@@ -1,0 +1,286 @@
+{
+  "id": "health_mental",
+  "title": "Mental Health & Therapy",
+  "subtitle": "Emotional care, resilience, and psychological wellness",
+  "level": "B2–C1",
+  "illustration": "health_body",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "mindfulness",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Calmly paying full attention to the present moment without judgment.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Five minutes of morning ___ lowers daily stress.",
+      "clozeDistractors": [
+        "counseling",
+        "coping"
+      ],
+      "wordFormation": {
+        "root": "MINDFULNESS",
+        "sentence": "Try to stay ___ while walking outdoors.",
+        "answer": "mindful"
+      }
+    },
+    {
+      "word": "burnout",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Deep emotional and physical exhaustion from prolonged overwork.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Taking real unplugged weekends prevents career ___.",
+      "clozeDistractors": [
+        "self-esteem",
+        "compulsion"
+      ]
+    },
+    {
+      "word": "counseling",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Supportive professional talk guidance for working through life challenges.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "University students can access free campus ___.",
+      "clozeDistractors": [
+        "compulsion",
+        "trigger"
+      ],
+      "wordFormation": {
+        "root": "COUNSELING",
+        "sentence": "Her ___ suggested keeping a reflection journal.",
+        "answer": "counselor"
+      }
+    },
+    {
+      "word": "coping",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Healthy strategies used to handle stress or difficult emotions.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Journaling and jogging are constructive ___ habits.",
+      "clozeDistractors": [
+        "meditation",
+        "self-care"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'coping'",
+        "correct": [
+          "mechanism",
+          "strategy"
+        ],
+        "wrong": [
+          "recipe",
+          "ladder"
+        ]
+      }
+    },
+    {
+      "word": "trauma",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Deep lasting emotional distress caused by a frightening event.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Compassionate therapy helps people gently process past ___.",
+      "clozeDistractors": [
+        "overthinking",
+        "coping"
+      ],
+      "wordFormation": {
+        "root": "TRAUMA",
+        "sentence": "Support networks soften ___ experiences.",
+        "answer": "traumatic"
+      }
+    },
+    {
+      "word": "self-esteem",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Healthy respect and confidence in your own worth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Keeping small promises to yourself builds quiet ___.",
+      "clozeDistractors": [
+        "healing",
+        "phobia"
+      ]
+    },
+    {
+      "word": "panic attack",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sudden intense wave of fear with rapid heartbeat and shortness of breath.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Slow paced breathing helps calm a ___.",
+      "clozeDistractors": [
+        "mindfulness",
+        "overthinking"
+      ]
+    },
+    {
+      "word": "depression",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A persistent medical mood condition marked by deep low energy and sadness.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Reaching out early makes treating ___ much easier.",
+      "clozeDistractors": [
+        "coping",
+        "overwhelm"
+      ]
+    },
+    {
+      "word": "compulsion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A strong repetitive inner urge to perform an action.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Therapy teaches practical tools to ease anxious ___s.",
+      "clozeDistractors": [
+        "panic attack",
+        "trauma"
+      ],
+      "wordFormation": {
+        "root": "COMPULSION",
+        "sentence": "Checking locks ten times became a ___ habit.",
+        "answer": "compulsive"
+      }
+    },
+    {
+      "word": "phobia",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An intense, disproportionate fear of a specific object or situation.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Gradual exposure helps many people overcome a height ___.",
+      "clozeDistractors": [
+        "stigma",
+        "trigger"
+      ]
+    },
+    {
+      "word": "stigma",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Unfair social shame attached to something misunderstood.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Open honest conversations break the ___ around mental health.",
+      "clozeDistractors": [
+        "trigger",
+        "psychiatrist"
+      ]
+    },
+    {
+      "word": "meditation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Quiet mental practice focusing on breath or stillness.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ten minutes of guided ___ calmed her racing thoughts.",
+      "clozeDistractors": [
+        "cognitive",
+        "mindfulness"
+      ],
+      "wordFormation": {
+        "root": "MEDITATION",
+        "sentence": "He likes to ___ before checking his phone.",
+        "answer": "meditate"
+      }
+    },
+    {
+      "word": "grounding",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sensory techniques anchoring your mind back to the safe present.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Naming five things you can see is a classic ___ exercise.",
+      "clozeDistractors": [
+        "overwhelm",
+        "self-esteem"
+      ]
+    },
+    {
+      "word": "trigger",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An event, sound, or memory that sparks a strong emotional reaction.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Recognizing your stress ___s lets you respond calmly.",
+      "clozeDistractors": [
+        "counseling",
+        "stigma"
+      ]
+    },
+    {
+      "word": "overthinking",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Spinning endlessly on worries without reaching a helpful action.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Writing a quick to-do list stops late-night ___.",
+      "clozeDistractors": [
+        "self-esteem",
+        "cognitive"
+      ]
+    },
+    {
+      "word": "psychiatrist",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A medical doctor specialized in diagnosing and treating mental health conditions.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A ___ can combine talk care with medical treatment.",
+      "clozeDistractors": [
+        "compulsion",
+        "burnout"
+      ]
+    },
+    {
+      "word": "cognitive",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Relating to thinking patterns, perception, and mental processes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "___ behavioral therapy helps reframe unhelpful thought loops.",
+      "clozeDistractors": [
+        "meditation",
+        "panic attack"
+      ]
+    },
+    {
+      "word": "healing",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The gradual emotional and physical process of becoming whole again.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Patience and supportive friends nurture genuine ___.",
+      "clozeDistractors": [
+        "overthinking",
+        "meditation"
+      ]
+    },
+    {
+      "word": "self-care",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Intentional everyday actions that protect your health and peace.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Getting eight hours of sleep is foundational ___.",
+      "clozeDistractors": [
+        "healing",
+        "cognitive"
+      ]
+    },
+    {
+      "word": "overwhelm",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The heavy feeling that demands exceed your current capacity.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Breaking big goals into tiny steps dissolves ___.",
+      "clozeDistractors": [
+        "burnout",
+        "counseling"
+      ]
+    }
+  ]
+}

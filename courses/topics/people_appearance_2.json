@@ -1,0 +1,272 @@
+{
+  "id": "people_appearance_2",
+  "title": "Detailed Appearance & Gestures 2",
+  "subtitle": "Body language, expressions, and vivid descriptions",
+  "level": "B1–B2",
+  "illustration": "people_relationships",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "posture",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The position in which you hold your body when sitting or standing.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Good ___ helps prevent back pain at a desk.",
+      "clozeDistractors": [
+        "nod",
+        "shrug"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'posture'",
+        "correct": [
+          "good",
+          "upright"
+        ],
+        "wrong": [
+          "loud",
+          "sweet"
+        ]
+      }
+    },
+    {
+      "word": "gesture",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A movement of the hand or head that expresses meaning.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She made a welcoming ___ toward the empty chair.",
+      "clozeDistractors": [
+        "frown",
+        "yawn"
+      ]
+    },
+    {
+      "word": "nod",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To move your head up and down to show agreement.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He gave a quick ___ to confirm he understood.",
+      "clozeDistractors": [
+        "yawn",
+        "complexion"
+      ]
+    },
+    {
+      "word": "shrug",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To lift your shoulders to show you do not know or care.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "When asked who broke the mug, he could only ___.",
+      "clozeDistractors": [
+        "wave",
+        "scar"
+      ]
+    },
+    {
+      "word": "wink",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To briefly close one eye as a playful signal.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "My uncle gave a cheeky ___ before revealing the gift.",
+      "clozeDistractors": [
+        "stature",
+        "shrug"
+      ]
+    },
+    {
+      "word": "frown",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To knit your eyebrows together in worry or displeasure.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She began to ___ while reading the confusing bill.",
+      "clozeDistractors": [
+        "dimple",
+        "sigh"
+      ]
+    },
+    {
+      "word": "glare",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To stare sharply at someone with anger.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He shot a brief ___ at the person talking in the cinema.",
+      "clozeDistractors": [
+        "posture",
+        "stature"
+      ]
+    },
+    {
+      "word": "blush",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To turn pink in the cheeks from shyness or embarrassment.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Compliments always make her ___.",
+      "clozeDistractors": [
+        "shrug",
+        "expression"
+      ]
+    },
+    {
+      "word": "yawn",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To open your mouth wide and inhale deeply when sleepy.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Seeing someone else ___ often makes you do it too.",
+      "clozeDistractors": [
+        "glare",
+        "wink"
+      ]
+    },
+    {
+      "word": "sigh",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To let out a long audible breath from relief or tiredness.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He let out a deep ___ after finishing the final exam.",
+      "clozeDistractors": [
+        "clap",
+        "complexion"
+      ]
+    },
+    {
+      "word": "clap",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To strike your palms together to applaud.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The entire audience rose to ___ for the pianist.",
+      "clozeDistractors": [
+        "complexion",
+        "slender"
+      ]
+    },
+    {
+      "word": "wave",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To move your hand side to side as a greeting or farewell.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She gave a cheerful ___ from the train window.",
+      "clozeDistractors": [
+        "stocky",
+        "posture"
+      ]
+    },
+    {
+      "word": "stare",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To look fixedly at someone or something for a long time.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "It is impolite to ___ at strangers on the subway.",
+      "clozeDistractors": [
+        "expression",
+        "frown"
+      ]
+    },
+    {
+      "word": "complexion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The natural color and texture of the skin on a person's face.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Fresh air and sleep gave her a healthy glowing ___.",
+      "clozeDistractors": [
+        "nod",
+        "clap"
+      ]
+    },
+    {
+      "word": "stature",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person's natural height or impressive standing.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Though small in ___, she commanded the whole room.",
+      "clozeDistractors": [
+        "frown",
+        "stocky"
+      ]
+    },
+    {
+      "word": "slender",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Gracefully thin and delicate in shape.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ballerina had a tall, ___ frame.",
+      "clozeDistractors": [
+        "yawn",
+        "gesture"
+      ]
+    },
+    {
+      "word": "stocky",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Short, broad, and strongly built.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ wrestler was nearly impossible to push back.",
+      "clozeDistractors": [
+        "wave",
+        "glare"
+      ]
+    },
+    {
+      "word": "dimple",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small natural indentation that appears on the cheek when smiling.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A cute ___ appeared on her left cheek whenever she laughed.",
+      "clozeDistractors": [
+        "stature",
+        "wave"
+      ]
+    },
+    {
+      "word": "scar",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A mark left on the skin after a cut or wound heals.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He still had a tiny ___ on his chin from a childhood fall.",
+      "clozeDistractors": [
+        "dimple",
+        "stocky"
+      ]
+    },
+    {
+      "word": "expression",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The look on someone's face showing what they feel.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her calm ___ hid how excited she truly was.",
+      "clozeDistractors": [
+        "gesture",
+        "nod"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'expression'",
+        "correct": [
+          "facial",
+          "blank"
+        ],
+        "wrong": [
+          "loud",
+          "spicy"
+        ]
+      }
+    }
+  ]
+}

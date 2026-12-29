@@ -1,0 +1,347 @@
+{
+  "id": "emotions_deep_4",
+  "title": "Deep Psychological States 4",
+  "subtitle": "Advanced C1–C2 emotional and inner-state vocabulary",
+  "level": "C1–C2",
+  "illustration": "emotions_moods",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "melancholy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A quiet, thoughtful, lingering sadness without a sharp cause.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Autumn twilight often carries a gentle sense of ___.",
+      "clozeDistractors": [
+        "apathy",
+        "angst"
+      ],
+      "oddOneOut": {
+        "words": [
+          "melancholy",
+          "gloom",
+          "sorrow",
+          "euphoria"
+        ],
+        "odd": "euphoria",
+        "reason": "'Euphoria' is intense joy, not sadness."
+      }
+    },
+    {
+      "word": "euphoria",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An overwhelming rush of intense joy and wellbeing.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Crossing the finish line brought a wave of pure ___.",
+      "clozeDistractors": [
+        "catharsis",
+        "ennui"
+      ],
+      "wordFormation": {
+        "root": "EUPHORIA",
+        "sentence": "The crowd erupted in ___ celebration.",
+        "answer": "euphoric"
+      }
+    },
+    {
+      "word": "apathy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A total lack of motivation, concern, or emotional engagement.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Low voter turnout reflected growing civic ___.",
+      "clozeDistractors": [
+        "ennui",
+        "vulnerability"
+      ],
+      "wordFormation": {
+        "root": "APATHY",
+        "sentence": "Students became ___ toward repetitive drills.",
+        "answer": "apathetic"
+      }
+    },
+    {
+      "word": "angst",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Deep inner dread or restless anxiety about life's meaning.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Teenage novels often explore themes of identity and ___.",
+      "clozeDistractors": [
+        "solace",
+        "disillusionment"
+      ]
+    },
+    {
+      "word": "ambivalence",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Holding strong conflicting feelings about the same thing at once.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She felt ___ about leaving home for her dream job.",
+      "clozeDistractors": [
+        "resilience",
+        "angst"
+      ],
+      "wordFormation": {
+        "root": "AMBIVALENCE",
+        "sentence": "He remained ___ about moving abroad.",
+        "answer": "ambivalent"
+      }
+    },
+    {
+      "word": "catharsis",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Emotional release and relief after expressing pent-up feelings.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Writing in her journal gave her genuine emotional ___.",
+      "clozeDistractors": [
+        "complacency",
+        "equanimity"
+      ],
+      "wordFormation": {
+        "root": "CATHARSIS",
+        "sentence": "A good cry can feel surprisingly ___.",
+        "answer": "cathartic"
+      }
+    },
+    {
+      "word": "despair",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The complete loss of hope during dark hardship.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Even in moments of ___, one kind gesture can matter.",
+      "clozeDistractors": [
+        "melancholy",
+        "resilience"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'despair'",
+        "correct": [
+          "in",
+          "fall into"
+        ],
+        "wrong": [
+          "happy",
+          "enjoy"
+        ]
+      }
+    },
+    {
+      "word": "elation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A soaring high of joyful pride and excitement.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "News of the breakthrough filled the lab with ___.",
+      "clozeDistractors": [
+        "angst",
+        "foreboding"
+      ],
+      "wordFormation": {
+        "root": "ELATION",
+        "sentence": "She was ___ to receive the acceptance letter.",
+        "answer": "elated"
+      }
+    },
+    {
+      "word": "ennui",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A heavy weariness and emptiness born from monotony.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Endless routine without purpose can breed quiet ___.",
+      "clozeDistractors": [
+        "despair",
+        "ambivalence"
+      ]
+    },
+    {
+      "word": "equanimity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Steady mental calmness and composure even under crisis.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She met both sudden praise and criticism with ___.",
+      "clozeDistractors": [
+        "malaise",
+        "vulnerability"
+      ],
+      "oddOneOut": {
+        "words": [
+          "equanimity",
+          "composure",
+          "poise",
+          "panic"
+        ],
+        "odd": "panic",
+        "reason": "'Panic' is sudden uncontrolled fear."
+      }
+    },
+    {
+      "word": "malaise",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A vague uneasy feeling of discomfort or low spirits.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A general economic ___ lingered across the region.",
+      "clozeDistractors": [
+        "vulnerability",
+        "alienation"
+      ]
+    },
+    {
+      "word": "solace",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Comfort and quiet strength found during grief or distress.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He found ___ in long morning walks through the pine woods.",
+      "clozeDistractors": [
+        "introspection",
+        "melancholy"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'solace'",
+        "correct": [
+          "find",
+          "seek"
+        ],
+        "wrong": [
+          "cook",
+          "spend"
+        ]
+      }
+    },
+    {
+      "word": "trepidation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A trembling fear or dread about what lies ahead.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She stepped into the dark attic with obvious ___.",
+      "clozeDistractors": [
+        "foreboding",
+        "catharsis"
+      ]
+    },
+    {
+      "word": "vulnerability",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Openness to emotional hurt that also enables real connection.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Honest friendships require courage and ___.",
+      "clozeDistractors": [
+        "apathy",
+        "malaise"
+      ],
+      "wordFormation": {
+        "root": "VULNERABILITY",
+        "sentence": "He felt ___ sharing his unfinished work.",
+        "answer": "vulnerable"
+      }
+    },
+    {
+      "word": "resilience",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The inner strength to recover quickly from adversity.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her quiet ___ carried her family through difficult years.",
+      "clozeDistractors": [
+        "catharsis",
+        "introspection"
+      ],
+      "wordFormation": {
+        "root": "RESILIENCE",
+        "sentence": "Communities proved remarkably ___ after the storm.",
+        "answer": "resilient"
+      }
+    },
+    {
+      "word": "alienation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The painful feeling of being disconnected from people around you.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Modern screens can sometimes deepen social ___.",
+      "clozeDistractors": [
+        "ennui",
+        "euphoria"
+      ],
+      "wordFormation": {
+        "root": "ALIENATION",
+        "sentence": "His harsh tone began to ___ longtime allies.",
+        "answer": "alienate"
+      }
+    },
+    {
+      "word": "introspection",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Careful inward examination of your own thoughts and feelings.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Quiet weekends invite calm ___ and clarity.",
+      "clozeDistractors": [
+        "solace",
+        "despair"
+      ],
+      "wordFormation": {
+        "root": "INTROSPECTION",
+        "sentence": "Her songs have a deeply ___ tone.",
+        "answer": "introspective"
+      }
+    },
+    {
+      "word": "complacency",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Smug self-satisfaction that blinds you to real risks.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Early success must never lead to ___.",
+      "clozeDistractors": [
+        "resilience",
+        "solace"
+      ],
+      "wordFormation": {
+        "root": "COMPLACENCY",
+        "sentence": "The defending champions grew ___ and lost focus.",
+        "answer": "complacent"
+      }
+    },
+    {
+      "word": "disillusionment",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Bitter disappointment upon discovering something isn't as good as believed.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Broken promises sparked widespread ___ among fans.",
+      "clozeDistractors": [
+        "complacency",
+        "introspection"
+      ],
+      "wordFormation": {
+        "root": "DISILLUSION",
+        "sentence": "Many idealistic graduates felt ___ by office politics.",
+        "answer": "disillusioned"
+      }
+    },
+    {
+      "word": "foreboding",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A heavy inner sense that something bad is about to happen.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Dark silence before the storm filled them with ___.",
+      "clozeDistractors": [
+        "euphoria",
+        "apathy"
+      ]
+    }
+  ]
+}

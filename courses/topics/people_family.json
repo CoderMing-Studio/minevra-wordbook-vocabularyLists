@@ -1,0 +1,261 @@
+{
+  "id": "people_family",
+  "title": "Family & Relatives",
+  "subtitle": "Core immediate and extended family members",
+  "level": "A0–A1",
+  "illustration": "people_relationships",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "mother",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A female parent.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "My ___ taught me how to bake bread when I was eight.",
+      "clozeDistractors": [
+        "parents",
+        "sister"
+      ]
+    },
+    {
+      "word": "father",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A male parent.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her ___ drives her to soccer practice every Saturday.",
+      "clozeDistractors": [
+        "grandmother",
+        "uncle"
+      ]
+    },
+    {
+      "word": "parents",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Your mother and father together.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "My ___ live in a small coastal town.",
+      "clozeDistractors": [
+        "uncle",
+        "wife"
+      ]
+    },
+    {
+      "word": "sister",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A girl or woman who shares your parents.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "My younger ___ just started high school.",
+      "clozeDistractors": [
+        "nephew",
+        "relative"
+      ]
+    },
+    {
+      "word": "brother",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A boy or man who shares your parents.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "His older ___ works as an architect.",
+      "clozeDistractors": [
+        "daughter",
+        "sister"
+      ]
+    },
+    {
+      "word": "grandmother",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The mother of your mother or father.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We visit my ___ every Sunday for warm soup.",
+      "clozeDistractors": [
+        "baby",
+        "cousin"
+      ]
+    },
+    {
+      "word": "grandfather",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The father of your mother or father.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "My ___ loves telling stories about his youth.",
+      "clozeDistractors": [
+        "mother",
+        "daughter"
+      ]
+    },
+    {
+      "word": "aunt",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The sister of your mother or father, or uncle's wife.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "My ___ brought fresh pastries from her bakery.",
+      "clozeDistractors": [
+        "sister",
+        "family"
+      ]
+    },
+    {
+      "word": "uncle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The brother of your mother or father, or aunt's husband.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her ___ taught her how to play chess.",
+      "clozeDistractors": [
+        "grandfather",
+        "brother"
+      ]
+    },
+    {
+      "word": "cousin",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The child of your aunt or uncle.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "My ___ and I grew up in the same neighborhood.",
+      "clozeDistractors": [
+        "niece",
+        "wife"
+      ]
+    },
+    {
+      "word": "niece",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The daughter of your brother or sister.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He bought a picture book for his little ___.",
+      "clozeDistractors": [
+        "wife",
+        "son"
+      ]
+    },
+    {
+      "word": "nephew",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The son of your brother or sister.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "My ___ just learned how to ride a bicycle.",
+      "clozeDistractors": [
+        "twin",
+        "mother"
+      ]
+    },
+    {
+      "word": "husband",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The man someone is married to.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She and her ___ celebrated ten years together.",
+      "clozeDistractors": [
+        "family",
+        "grandmother"
+      ]
+    },
+    {
+      "word": "wife",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The woman someone is married to.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He cooked a surprise anniversary dinner for his ___.",
+      "clozeDistractors": [
+        "parents",
+        "niece"
+      ]
+    },
+    {
+      "word": "daughter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A female child of her parents.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Their ___ graduated from medical school this spring.",
+      "clozeDistractors": [
+        "grandmother",
+        "twin"
+      ]
+    },
+    {
+      "word": "son",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A male child of his parents.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Their ___ plays violin in the school orchestra.",
+      "clozeDistractors": [
+        "uncle",
+        "father"
+      ]
+    },
+    {
+      "word": "twin",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "One of two children born at the same birth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "People often mix up my ___ brother and me.",
+      "clozeDistractors": [
+        "nephew",
+        "grandfather"
+      ]
+    },
+    {
+      "word": "baby",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A very young child who cannot yet walk or talk.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Speak softly — the ___ just fell asleep.",
+      "clozeDistractors": [
+        "daughter",
+        "nephew"
+      ]
+    },
+    {
+      "word": "relative",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Any member of your extended family.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every ___ gathered at the farm for the holiday.",
+      "clozeDistractors": [
+        "baby",
+        "twin"
+      ]
+    },
+    {
+      "word": "family",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A group of parents, children, and close relatives.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Spending Sunday dinner with ___ is my favorite tradition.",
+      "clozeDistractors": [
+        "father",
+        "parents"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'family'",
+        "correct": [
+          "member",
+          "tree"
+        ],
+        "wrong": [
+          "ticket",
+          "flavor"
+        ]
+      }
+    }
+  ]
+}

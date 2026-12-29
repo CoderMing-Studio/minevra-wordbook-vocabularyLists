@@ -1,0 +1,347 @@
+{
+  "id": "emotions_basic_1",
+  "title": "Basic Feelings 1",
+  "subtitle": "Core everyday emotions and physical feelings",
+  "level": "A0–A1",
+  "illustration": "emotions_moods",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "happy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling joy, pleasure, or gladness.",
+      "visualKey": "happy",
+      "visualOnly": true,
+      "clozeSentence": "She felt ___ when her friends threw a surprise party.",
+      "clozeDistractors": [
+        "angry",
+        "scared"
+      ],
+      "wordFormation": {
+        "root": "HAPPY",
+        "sentence": "Her face glowed with pure ___.",
+        "answer": "happiness"
+      },
+      "oddOneOut": {
+        "words": [
+          "happy",
+          "glad",
+          "joyful",
+          "sad"
+        ],
+        "odd": "sad",
+        "reason": "'Sad' expresses unhappiness, unlike the others."
+      }
+    },
+    {
+      "word": "sad",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling unhappy, sorrowful, or down.",
+      "visualKey": "sad",
+      "visualOnly": true,
+      "clozeSentence": "He looked ___ after saying goodbye at the airport.",
+      "clozeDistractors": [
+        "tired",
+        "shy"
+      ],
+      "wordFormation": {
+        "root": "SAD",
+        "sentence": "A wave of ___ passed over the quiet room.",
+        "answer": "sadness"
+      }
+    },
+    {
+      "word": "angry",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling strong displeasure or wanting to shout.",
+      "visualKey": "angry",
+      "visualOnly": true,
+      "clozeSentence": "She became ___ when someone broke her phone on purpose.",
+      "clozeDistractors": [
+        "shy",
+        "lonely"
+      ],
+      "wordFormation": {
+        "root": "ANGRY",
+        "sentence": "He spoke ___ after the unfair decision.",
+        "answer": "angrily"
+      },
+      "shades": [
+        "annoyed",
+        "angry",
+        "furious"
+      ]
+    },
+    {
+      "word": "scared",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling fear or fright about danger.",
+      "visualKey": "scared",
+      "visualOnly": true,
+      "clozeSentence": "The little puppy was ___ of the loud thunder.",
+      "clozeDistractors": [
+        "worried",
+        "nervous"
+      ],
+      "oddOneOut": {
+        "words": [
+          "scared",
+          "afraid",
+          "frightened",
+          "brave"
+        ],
+        "odd": "brave",
+        "reason": "'Brave' means showing courage rather than fear."
+      }
+    },
+    {
+      "word": "surprised",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling sudden wonder at something unexpected.",
+      "visualKey": "surprised",
+      "visualOnly": true,
+      "clozeSentence": "We were ___ to see snow falling in late April.",
+      "clozeDistractors": [
+        "hungry",
+        "scared"
+      ]
+    },
+    {
+      "word": "tired",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Needing rest after hard work or a long day.",
+      "visualKey": "tired",
+      "visualOnly": true,
+      "clozeSentence": "After walking ten miles, everyone felt completely ___.",
+      "clozeDistractors": [
+        "sleepy",
+        "proud"
+      ],
+      "shades": [
+        "tired",
+        "weary",
+        "exhausted"
+      ]
+    },
+    {
+      "word": "excited",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling very eager and full of happy energy.",
+      "visualKey": "excited",
+      "visualOnly": true,
+      "clozeSentence": "The children were ___ about visiting the amusement park.",
+      "clozeDistractors": [
+        "happy",
+        "hungry"
+      ],
+      "wordFormation": {
+        "root": "EXCITE",
+        "sentence": "The room buzzed with ___ before kickoff.",
+        "answer": "excitement"
+      }
+    },
+    {
+      "word": "bored",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling uninterested when nothing fun is happening.",
+      "visualKey": "bored",
+      "visualOnly": true,
+      "clozeSentence": "He got ___ waiting three hours for the delayed bus.",
+      "clozeDistractors": [
+        "scared",
+        "love"
+      ],
+      "wordFormation": {
+        "root": "BORE",
+        "sentence": "To escape ___, she picked up a sketchpad.",
+        "answer": "boredom"
+      }
+    },
+    {
+      "word": "shy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling quiet or nervous around new people.",
+      "visualKey": "shy",
+      "visualOnly": true,
+      "clozeSentence": "The ___ boy hid behind his mother at first.",
+      "clozeDistractors": [
+        "excited",
+        "surprised"
+      ]
+    },
+    {
+      "word": "proud",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling pleased about an achievement or effort.",
+      "visualKey": "proud",
+      "visualOnly": true,
+      "clozeSentence": "Her parents were deeply ___ when she won the medal.",
+      "clozeDistractors": [
+        "calm",
+        "lonely"
+      ],
+      "wordFormation": {
+        "root": "PROUD",
+        "sentence": "He smiled with quiet ___ at his finished painting.",
+        "answer": "pride"
+      }
+    },
+    {
+      "word": "calm",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Peaceful, relaxed, and free from worry.",
+      "visualKey": "calm",
+      "visualOnly": true,
+      "clozeSentence": "Take a slow deep breath to stay ___ before speaking.",
+      "clozeDistractors": [
+        "lonely",
+        "thirsty"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'calm'",
+        "correct": [
+          "voice",
+          "down"
+        ],
+        "wrong": [
+          "panic",
+          "shout"
+        ]
+      }
+    },
+    {
+      "word": "worried",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Thinking anxiously that something bad might happen.",
+      "visualKey": "worried",
+      "visualOnly": true,
+      "clozeSentence": "She felt ___ when her brother didn't answer his phone.",
+      "clozeDistractors": [
+        "sick",
+        "happy"
+      ]
+    },
+    {
+      "word": "confused",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Unable to understand something clearly.",
+      "visualKey": "confused",
+      "visualOnly": true,
+      "clozeSentence": "I felt ___ by the complicated street signs.",
+      "clozeDistractors": [
+        "love",
+        "tired"
+      ],
+      "wordFormation": {
+        "root": "CONFUSE",
+        "sentence": "The unclear map caused a lot of ___.",
+        "answer": "confusion"
+      }
+    },
+    {
+      "word": "lonely",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling sad because you are alone or miss company.",
+      "visualKey": "lonely",
+      "visualOnly": true,
+      "clozeSentence": "Moving to a new town can feel ___ during the first week.",
+      "clozeDistractors": [
+        "angry",
+        "calm"
+      ],
+      "wordFormation": {
+        "root": "LONELY",
+        "sentence": "Adopting a dog helped cure his ___.",
+        "answer": "loneliness"
+      }
+    },
+    {
+      "word": "hungry",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Wanting or needing food to eat.",
+      "visualKey": "hungry",
+      "visualOnly": true,
+      "clozeSentence": "Skip breakfast and you will be very ___ by ten.",
+      "clozeDistractors": [
+        "tired",
+        "sick"
+      ],
+      "wordFormation": {
+        "root": "HUNGRY",
+        "sentence": "A warm bowl of soup satisfied his ___.",
+        "answer": "hunger"
+      }
+    },
+    {
+      "word": "thirsty",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Needing water or something to drink.",
+      "visualKey": "thirsty",
+      "visualOnly": true,
+      "clozeSentence": "Running in summer heat makes you immediately ___.",
+      "clozeDistractors": [
+        "shy",
+        "sad"
+      ]
+    },
+    {
+      "word": "sick",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Not feeling well physically; ill.",
+      "visualKey": "sick",
+      "visualOnly": true,
+      "clozeSentence": "Stay home and rest in bed if you feel ___.",
+      "clozeDistractors": [
+        "worried",
+        "excited"
+      ]
+    },
+    {
+      "word": "sleepy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Ready to fall asleep and struggling to keep eyes open.",
+      "visualKey": "sleepy",
+      "visualOnly": true,
+      "clozeSentence": "Warm milk always makes me feel ___ at night.",
+      "clozeDistractors": [
+        "hungry",
+        "worried"
+      ]
+    },
+    {
+      "word": "nervous",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling shaky or tense before an important moment.",
+      "visualKey": "nervous",
+      "visualOnly": true,
+      "clozeSentence": "Actors still feel ___ right before walking on stage.",
+      "clozeDistractors": [
+        "sleepy",
+        "sick"
+      ]
+    },
+    {
+      "word": "love",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A deep warm feeling of affection and care.",
+      "visualKey": "love",
+      "visualOnly": true,
+      "clozeSentence": "She sent a letter full of warmth and ___.",
+      "clozeDistractors": [
+        "sad",
+        "angry"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'love'",
+        "correct": [
+          "fall in",
+          "deep"
+        ],
+        "wrong": [
+          "make a mistake",
+          "do"
+        ]
+      }
+    }
+  ]
+}

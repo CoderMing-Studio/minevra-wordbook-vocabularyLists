@@ -97,36 +97,36 @@
               "id": "emotions_basic_1",
               "title": "Basic Feelings 1",
               "level": "A0–A1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/emotions_basic_1.json"
             },
             {
               "id": "emotions_everyday_2",
               "title": "Everyday Emotions & Reactions 2",
               "level": "A2–B1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/emotions_everyday_2.json"
             },
             {
               "id": "emotions_complex_3",
               "title": "Complex & Nuanced Emotions 3",
               "level": "B2–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/emotions_complex_3.json"
             },
             {
               "id": "emotions_deep_4",
               "title": "Deep Psychological States 4",
               "level": "C1–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/emotions_deep_4.json"
             }
           ]
@@ -142,27 +142,27 @@
               "id": "personality_basic_1",
               "title": "Basic Personality Traits 1",
               "level": "A1–A2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/personality_basic_1.json"
             },
             {
               "id": "personality_behavior_2",
               "title": "Describing Character & Behavior 2",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/personality_behavior_2.json"
             },
             {
               "id": "personality_virtues_3",
               "title": "Virtues, Flaws & Subtle Traits 3",
               "level": "C1–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/personality_virtues_3.json"
             }
           ]
@@ -178,63 +178,63 @@
               "id": "people_family",
               "title": "Family & Relatives",
               "level": "A0–A1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/people_family.json"
             },
             {
               "id": "people_appearance_1",
               "title": "Physical Appearance 1",
               "level": "A1–A2",
-              "wordCount": 0,
+              "wordCount": 18,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/people_appearance_1.json"
             },
             {
               "id": "people_appearance_2",
               "title": "Detailed Appearance & Gestures 2",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/people_appearance_2.json"
             },
             {
               "id": "people_friendship",
               "title": "Friendship & Socializing",
               "level": "A2–B1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/people_friendship.json"
             },
             {
               "id": "people_dating_marriage",
               "title": "Dating, Marriage & Family Life",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/people_dating_marriage.json"
             },
             {
               "id": "people_conflict",
               "title": "Interpersonal Dynamics & Conflict",
               "level": "C1–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/people_conflict.json"
             },
             {
               "id": "people_life_stages",
               "title": "Life Stages & Events",
               "level": "A2–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/people_life_stages.json"
             }
           ]
@@ -250,54 +250,54 @@
               "id": "home_rooms_1",
               "title": "Rooms & Basic Furniture 1",
               "level": "A0–A1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/home_rooms_1.json"
             },
             {
               "id": "home_appliances_2",
               "title": "Household Items & Appliances 2",
               "level": "A1–A2",
-              "wordCount": 0,
+              "wordCount": 18,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/home_appliances_2.json"
             },
             {
               "id": "home_routines",
               "title": "Daily Routines & Chores",
               "level": "A1–A2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/home_routines.json"
             },
             {
               "id": "home_housing",
               "title": "Housing, Renting & Maintenance",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/home_housing.json"
             },
             {
               "id": "home_architecture",
               "title": "Architecture & Interior Design",
               "level": "B2–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/home_architecture.json"
             },
             {
               "id": "home_tools_diy",
               "title": "Tools & DIY",
               "level": "A2–B2",
-              "wordCount": 0,
+              "wordCount": 18,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/home_tools_diy.json"
             }
           ]
@@ -313,36 +313,36 @@
               "id": "clothes_basic_1",
               "title": "Basic Clothes & Accessories 1",
               "level": "A0–A1",
-              "wordCount": 0,
+              "wordCount": 22,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/clothes_basic_1.json"
             },
             {
               "id": "clothes_fabrics_2",
               "title": "Fabrics, Patterns & Styles 2",
               "level": "A2–B1",
-              "wordCount": 0,
+              "wordCount": 16,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/clothes_fabrics_2.json"
             },
             {
               "id": "clothes_shopping_stores",
               "title": "Shopping, Prices & Stores",
               "level": "A1–B1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/clothes_shopping_stores.json"
             },
             {
               "id": "clothes_fashion",
               "title": "Fashion Industry & Aesthetics",
               "level": "B2–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/clothes_fashion.json"
             }
           ]
@@ -358,72 +358,72 @@
               "id": "health_body_parts_1",
               "title": "Body Parts 1",
               "level": "A0–A1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/health_body_parts_1.json"
             },
             {
               "id": "health_organs_2",
               "title": "Internal Organs & Anatomy 2",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 14,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/health_organs_2.json"
             },
             {
               "id": "health_illnesses",
               "title": "Common Illnesses & Symptoms",
               "level": "A1–A2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/health_illnesses.json"
             },
             {
               "id": "health_doctor",
               "title": "At the Doctor & Treatments",
               "level": "A2–B1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/health_doctor.json"
             },
             {
               "id": "health_fitness",
               "title": "Fitness, Nutrition & Sleep",
               "level": "B1–B2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/health_fitness.json"
             },
             {
               "id": "health_mental",
               "title": "Mental Health & Therapy",
               "level": "B2–C1",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/health_mental.json"
             },
             {
               "id": "health_clinical",
               "title": "Clinical & Medical Terminology",
               "level": "C1–C2",
-              "wordCount": 0,
+              "wordCount": 20,
               "visualMode": false,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/health_clinical.json"
             },
             {
               "id": "health_hygiene",
               "title": "Personal Care & Hygiene",
               "level": "A1–B1",
-              "wordCount": 0,
+              "wordCount": 16,
               "visualMode": true,
-              "ready": false,
+              "ready": true,
               "file": "courses/topics/health_hygiene.json"
             }
           ]

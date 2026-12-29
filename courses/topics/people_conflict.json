@@ -1,0 +1,339 @@
+{
+  "id": "people_conflict",
+  "title": "Interpersonal Dynamics & Conflict",
+  "subtitle": "Resolving tension, boundaries, and human dynamics",
+  "level": "C1–C2",
+  "illustration": "people_relationships",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "reconciliation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Restoring warm friendly relations after a serious disagreement.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An honest conversation opened the door to ___.",
+      "clozeDistractors": [
+        "resentment",
+        "friction"
+      ],
+      "wordFormation": {
+        "root": "RECONCILE",
+        "sentence": "After years apart, the sisters finally ___d.",
+        "answer": "reconcile"
+      }
+    },
+    {
+      "word": "compromise",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An agreement where each side gives a little to find common ground.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Healthy teamwork relies on thoughtful ___.",
+      "clozeDistractors": [
+        "empathy",
+        "estranged"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'compromise'",
+        "correct": [
+          "reach a",
+          "fair"
+        ],
+        "wrong": [
+          "cook a",
+          "tall"
+        ]
+      }
+    },
+    {
+      "word": "resentment",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Bitter indignation lingering after feeling treated unfairly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Unspoken ___ can slowly erode even close friendships.",
+      "clozeDistractors": [
+        "estranged",
+        "betrayal"
+      ]
+    },
+    {
+      "word": "friction",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Subtle conflict or tension caused by clashing styles or goals.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Unclear roles created unnecessary ___ between departments.",
+      "clozeDistractors": [
+        "grievance",
+        "solidarity"
+      ]
+    },
+    {
+      "word": "mediation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Neutral third-party help guiding two sides toward agreement.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Both neighbors agreed to try ___ before going to court.",
+      "clozeDistractors": [
+        "diplomacy",
+        "friction"
+      ],
+      "wordFormation": {
+        "root": "MEDIATE",
+        "sentence": "A trained ___ helped calm the discussion.",
+        "answer": "mediator"
+      }
+    },
+    {
+      "word": "empathy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The capacity to step inside another person's perspective and feel with them.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Listening without rushing to judge builds real ___.",
+      "clozeDistractors": [
+        "reciprocity",
+        "rapport"
+      ],
+      "wordFormation": {
+        "root": "EMPATHY",
+        "sentence": "She offered a genuinely ___ response.",
+        "answer": "empathetic"
+      }
+    },
+    {
+      "word": "boundary",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A healthy personal limit defining acceptable behavior.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Setting a clear ___ protects your time and energy.",
+      "clozeDistractors": [
+        "reconciliation",
+        "diplomacy"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'boundary'",
+        "correct": [
+          "set a",
+          "respect a"
+        ],
+        "wrong": [
+          "eat a",
+          "paint a"
+        ]
+      }
+    },
+    {
+      "word": "manipulation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Cleverly influencing someone unfairly for selfish gain.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Guilt-tripping is a subtle form of emotional ___.",
+      "clozeDistractors": [
+        "friction",
+        "discord"
+      ],
+      "wordFormation": {
+        "root": "MANIPULATE",
+        "sentence": "Watch out for ___ tactics in negotiations.",
+        "answer": "manipulative"
+      }
+    },
+    {
+      "word": "estranged",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "No longer close or speaking after a long rift.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The film follows two ___ brothers reconnecting after ten years.",
+      "clozeDistractors": [
+        "boundary",
+        "mediation"
+      ]
+    },
+    {
+      "word": "rapport",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Warm, natural mutual understanding and easy connection.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Great interviewers build instant ___ within minutes.",
+      "clozeDistractors": [
+        "confrontation",
+        "betrayal"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'rapport'",
+        "correct": [
+          "build",
+          "establish"
+        ],
+        "wrong": [
+          "break a bone",
+          "boil"
+        ]
+      }
+    },
+    {
+      "word": "confrontation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A direct, tense clash between opposing people or views.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She stayed calm to avoid an angry ___.",
+      "clozeDistractors": [
+        "betrayal",
+        "animosity"
+      ],
+      "wordFormation": {
+        "root": "CONFRONT",
+        "sentence": "It takes courage to ___ a tough issue kindly.",
+        "answer": "confront"
+      }
+    },
+    {
+      "word": "grievance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A formal or deeply felt complaint about unfair treatment.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Workers met to air their long-standing ___s.",
+      "clozeDistractors": [
+        "consensus",
+        "reconciliation"
+      ]
+    },
+    {
+      "word": "allegiance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Steadfast loyalty and commitment to a person or group.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Friends tested their ___ during the crisis.",
+      "clozeDistractors": [
+        "discord",
+        "empathy"
+      ]
+    },
+    {
+      "word": "betrayal",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Breaking someone's deep trust through disloyalty.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Leaking a private secret felt like an unforgivable ___.",
+      "clozeDistractors": [
+        "resentment",
+        "confrontation"
+      ],
+      "wordFormation": {
+        "root": "BETRAY",
+        "sentence": "He swore he would never ___ a friend's confidence.",
+        "answer": "betray"
+      }
+    },
+    {
+      "word": "diplomacy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Tactful skill in managing sensitive human relationships.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Handling both strong personalities required quiet ___.",
+      "clozeDistractors": [
+        "empathy",
+        "consensus"
+      ]
+    },
+    {
+      "word": "animosity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Strong, active hostility or bitter ill-will.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Years later, no ___ remained between the former rivals.",
+      "clozeDistractors": [
+        "estranged",
+        "compromise"
+      ],
+      "oddOneOut": {
+        "words": [
+          "animosity",
+          "hostility",
+          "bitterness",
+          "rapport"
+        ],
+        "odd": "rapport",
+        "reason": "'Rapport' is warm connection, not hostility."
+      }
+    },
+    {
+      "word": "consensus",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "General agreement shared by everyone in a group.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "After an hour of debate, the committee reached a ___.",
+      "clozeDistractors": [
+        "grievance",
+        "boundary"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'consensus'",
+        "correct": [
+          "reach a",
+          "broad"
+        ],
+        "wrong": [
+          "buy a",
+          "sour"
+        ]
+      }
+    },
+    {
+      "word": "reciprocity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Mutual exchange of kindness, respect, or support.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Lasting relationships thrive on fairness and ___.",
+      "clozeDistractors": [
+        "diplomacy",
+        "grievance"
+      ],
+      "wordFormation": {
+        "root": "RECIPROCITY",
+        "sentence": "They shared a ___ respect for each other's craft.",
+        "answer": "reciprocal"
+      }
+    },
+    {
+      "word": "solidarity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Unity and mutual support among people with shared values.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Neighbors stood in ___ to help rebuild the community hall.",
+      "clozeDistractors": [
+        "reciprocity",
+        "consensus"
+      ]
+    },
+    {
+      "word": "discord",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Lack of harmony or ongoing disagreement within a group.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rumors sowed needless ___ across the team.",
+      "clozeDistractors": [
+        "compromise",
+        "resentment"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "id": "health_body_parts_1",
+  "title": "Body Parts 1",
+  "subtitle": "Essential external parts of the human body",
+  "level": "A0–A1",
+  "illustration": "health_body",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "head",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The top part of the body holding the brain and face.",
+      "visualKey": "head",
+      "visualOnly": true,
+      "clozeSentence": "Wear a helmet to protect your ___ when cycling.",
+      "clozeDistractors": [
+        "ear",
+        "nose"
+      ]
+    },
+    {
+      "word": "eye",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The organ of sight on your face.",
+      "visualKey": "eye",
+      "visualOnly": true,
+      "clozeSentence": "Close your ___s and make a birthday wish.",
+      "clozeDistractors": [
+        "tooth",
+        "finger"
+      ]
+    },
+    {
+      "word": "ear",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The organ on the side of your head used for hearing.",
+      "visualKey": "ear",
+      "visualOnly": true,
+      "clozeSentence": "Soft headphones fit comfortably over your ___s.",
+      "clozeDistractors": [
+        "finger",
+        "back"
+      ]
+    },
+    {
+      "word": "nose",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The feature in the center of your face used for smelling.",
+      "visualKey": "nose",
+      "visualOnly": true,
+      "clozeSentence": "The sweet scent of fresh bread hit my ___ immediately.",
+      "clozeDistractors": [
+        "knee",
+        "wrist"
+      ]
+    },
+    {
+      "word": "mouth",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The opening in your face used for speaking and eating.",
+      "visualKey": "mouth",
+      "visualOnly": true,
+      "clozeSentence": "Cover your ___ with your elbow when you cough.",
+      "clozeDistractors": [
+        "neck",
+        "nose"
+      ]
+    },
+    {
+      "word": "tooth",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A hard white structure in the mouth used for chewing.",
+      "visualKey": "tooth",
+      "visualOnly": true,
+      "clozeSentence": "Visit the dentist twice a year to keep every ___ strong.",
+      "clozeDistractors": [
+        "ankle",
+        "arm"
+      ]
+    },
+    {
+      "word": "hand",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The end of your arm with five fingers for holding things.",
+      "visualKey": "hand",
+      "visualOnly": true,
+      "clozeSentence": "Wash your ___s thoroughly before preparing dinner.",
+      "clozeDistractors": [
+        "head",
+        "neck"
+      ]
+    },
+    {
+      "word": "foot",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The lower end of your leg that you stand and walk on.",
+      "visualKey": "foot",
+      "visualOnly": true,
+      "clozeSentence": "Comfortable shoes keep every ___ happy on city tours.",
+      "clozeDistractors": [
+        "nose",
+        "thumb"
+      ]
+    },
+    {
+      "word": "finger",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "One of the five movable digits on each hand.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Be careful not to nick your ___ while chopping carrots.",
+      "clozeDistractors": [
+        "hand",
+        "mouth"
+      ]
+    },
+    {
+      "word": "arm",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The upper limb between shoulder and hand.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She carried a stack of library books under one ___.",
+      "clozeDistractors": [
+        "leg",
+        "back"
+      ]
+    },
+    {
+      "word": "leg",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The lower limb used for walking, standing, and running.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Stretch each ___ gently after a long run.",
+      "clozeDistractors": [
+        "back",
+        "hair"
+      ]
+    },
+    {
+      "word": "knee",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The hinge joint in the middle of your leg.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He wore pads to protect each ___ while skateboarding.",
+      "clozeDistractors": [
+        "elbow",
+        "head"
+      ]
+    },
+    {
+      "word": "shoulder",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The joint connecting your arm to your upper torso.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Roll each ___ back to release desk tension.",
+      "clozeDistractors": [
+        "thumb",
+        "tooth"
+      ]
+    },
+    {
+      "word": "back",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The rear side of your body from neck to waist.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Lifting heavy boxes properly protects your lower ___.",
+      "clozeDistractors": [
+        "ear",
+        "leg"
+      ]
+    },
+    {
+      "word": "neck",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The part of the body connecting your head and shoulders.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A warm scarf keeps your ___ cozy in winter wind.",
+      "clozeDistractors": [
+        "tooth",
+        "elbow"
+      ]
+    },
+    {
+      "word": "hair",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Fine strands growing from the top of your head.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The sea breeze tousled her dark ___.",
+      "clozeDistractors": [
+        "finger",
+        "eye"
+      ]
+    },
+    {
+      "word": "elbow",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The bending joint halfway down your arm.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Don't rest your ___s on the formal dinner table.",
+      "clozeDistractors": [
+        "knee",
+        "hand"
+      ]
+    },
+    {
+      "word": "ankle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The joint connecting your foot to your lower leg.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She twisted her ___ jogging on an uneven path.",
+      "clozeDistractors": [
+        "neck",
+        "knee"
+      ]
+    },
+    {
+      "word": "wrist",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The narrow joint connecting your hand and forearm.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He strapped his fitness tracker around his left ___.",
+      "clozeDistractors": [
+        "ankle",
+        "elbow"
+      ]
+    },
+    {
+      "word": "thumb",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The short sturdy digit opposite the other four fingers.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She gave a cheerful ___s-up from across the room.",
+      "clozeDistractors": [
+        "eye",
+        "ear"
+      ]
+    }
+  ]
+}

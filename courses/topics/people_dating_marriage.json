@@ -1,0 +1,302 @@
+{
+  "id": "people_dating_marriage",
+  "title": "Dating, Marriage & Family Life",
+  "subtitle": "Romance, commitment, weddings, and household life",
+  "level": "B1–B2",
+  "illustration": "people_relationships",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "partner",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The person with whom you share a committed romantic life.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She introduced her ___ to the whole family at dinner.",
+      "clozeDistractors": [
+        "bride",
+        "groom"
+      ]
+    },
+    {
+      "word": "fiance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person to whom someone is formally engaged to be married.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her ___ surprised her with tickets to Rome.",
+      "clozeDistractors": [
+        "anniversary",
+        "honeymoon"
+      ]
+    },
+    {
+      "word": "bride",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A woman on her wedding day.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ walked down the aisle carrying white lilies.",
+      "clozeDistractors": [
+        "honeymoon",
+        "upbringing"
+      ]
+    },
+    {
+      "word": "groom",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A man on his wedding day.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The smiling ___ waited nervously beside the arch.",
+      "clozeDistractors": [
+        "romance",
+        "spouse"
+      ]
+    },
+    {
+      "word": "wedding",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The ceremony celebrating two people getting married.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Their outdoor summer ___ took place in an olive grove.",
+      "clozeDistractors": [
+        "household",
+        "groom"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'wedding'",
+        "correct": [
+          "ceremony",
+          "ring"
+        ],
+        "wrong": [
+          "homework",
+          "receipt"
+        ]
+      }
+    },
+    {
+      "word": "anniversary",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The yearly date marking a special event like a wedding.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "My grandparents celebrated their fiftieth ___ this year.",
+      "clozeDistractors": [
+        "in-law",
+        "affection"
+      ]
+    },
+    {
+      "word": "engagement",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A formal promise and period before getting married.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They announced their ___ with a joyful family photo.",
+      "clozeDistractors": [
+        "partner",
+        "household"
+      ],
+      "wordFormation": {
+        "root": "ENGAGE",
+        "sentence": "They got ___ during a hike in the Alps.",
+        "answer": "engaged"
+      }
+    },
+    {
+      "word": "proposal",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The act of asking someone to marry you.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "His sunset beach ___ left her speechless.",
+      "clozeDistractors": [
+        "groom",
+        "devoted"
+      ],
+      "wordFormation": {
+        "root": "PROPOSE",
+        "sentence": "He plans to ___ on her birthday.",
+        "answer": "propose"
+      }
+    },
+    {
+      "word": "honeymoon",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A celebratory holiday taken by newlyweds right after marriage.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They spent a peaceful two-week ___ in Kyoto.",
+      "clozeDistractors": [
+        "engagement",
+        "wedding"
+      ]
+    },
+    {
+      "word": "affection",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A warm, gentle feeling of fondness and tenderness.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Small daily gestures show real ___.",
+      "clozeDistractors": [
+        "commitment",
+        "upbringing"
+      ],
+      "wordFormation": {
+        "root": "AFFECTION",
+        "sentence": "Our dog is playful and deeply ___.",
+        "answer": "affectionate"
+      }
+    },
+    {
+      "word": "commitment",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A serious long-term promise to stay dedicated.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Building a happy home takes patience and ___.",
+      "clozeDistractors": [
+        "upbringing",
+        "parenting"
+      ],
+      "wordFormation": {
+        "root": "COMMIT",
+        "sentence": "Both partners were fully ___ to the plan.",
+        "answer": "committed"
+      }
+    },
+    {
+      "word": "romance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A feeling of love, excitement, and heartfelt devotion.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Candlelit dinners keep everyday ___ alive.",
+      "clozeDistractors": [
+        "generation",
+        "partner"
+      ],
+      "wordFormation": {
+        "root": "ROMANCE",
+        "sentence": "They watched a classic ___ comedy.",
+        "answer": "romantic"
+      }
+    },
+    {
+      "word": "divorce",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The legal ending of a marriage.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They stayed respectful co-parents after their ___.",
+      "clozeDistractors": [
+        "devoted",
+        "anniversary"
+      ]
+    },
+    {
+      "word": "upbringing",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The way a child is cared for and taught while growing up.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A warm ___ shaped her confidence and kindness.",
+      "clozeDistractors": [
+        "bride",
+        "commitment"
+      ]
+    },
+    {
+      "word": "household",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Everyone living together in a single home.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Everyone in the ___ shares the weekend chores.",
+      "clozeDistractors": [
+        "anniversary",
+        "generation"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'household'",
+        "correct": [
+          "chores",
+          "budget"
+        ],
+        "wrong": [
+          "flight",
+          "stadium"
+        ]
+      }
+    },
+    {
+      "word": "parenting",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The ongoing care and guidance of raising children.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Gentle ___ balances clear limits with warmth.",
+      "clozeDistractors": [
+        "honeymoon",
+        "fiance"
+      ]
+    },
+    {
+      "word": "generation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "All people born and living around the same era.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Recipes passed from ___ to ___ carry family history.",
+      "clozeDistractors": [
+        "romance",
+        "engagement"
+      ]
+    },
+    {
+      "word": "in-law",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A relative gained through marriage, such as a mother-in-law.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We spent the holidays with my brother-___.",
+      "clozeDistractors": [
+        "household",
+        "romance"
+      ]
+    },
+    {
+      "word": "spouse",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A formal term for a husband or wife.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The form asks for your name and your ___'s name.",
+      "clozeDistractors": [
+        "in-law",
+        "generation"
+      ]
+    },
+    {
+      "word": "devoted",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Deeply loving, loyal, and dedicated to someone.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He was a ___ father who never missed a recital.",
+      "clozeDistractors": [
+        "fiance",
+        "bride"
+      ],
+      "wordFormation": {
+        "root": "DEVOTE",
+        "sentence": "Her lifelong ___ to family inspired everyone.",
+        "answer": "devotion"
+      }
+    }
+  ]
+}

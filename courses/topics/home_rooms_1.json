@@ -1,0 +1,250 @@
+{
+  "id": "home_rooms_1",
+  "title": "Rooms & Basic Furniture 1",
+  "subtitle": "Everyday rooms, furniture, and cozy home essentials",
+  "level": "A0–A1",
+  "illustration": "home_living",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "bed",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Furniture with a soft mattress where you sleep.",
+      "visualKey": "bed",
+      "visualOnly": true,
+      "clozeSentence": "She fluffed the pillows on her cozy ___.",
+      "clozeDistractors": [
+        "table",
+        "sofa"
+      ]
+    },
+    {
+      "word": "chair",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A seat for one person with a back and four legs.",
+      "visualKey": "chair",
+      "visualOnly": true,
+      "clozeSentence": "Pull up a wooden ___ next to the table.",
+      "clozeDistractors": [
+        "lamp",
+        "window"
+      ]
+    },
+    {
+      "word": "table",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Flat furniture on legs for eating or working.",
+      "visualKey": "table",
+      "visualOnly": true,
+      "clozeSentence": "Set the warm soup plates on the dining ___.",
+      "clozeDistractors": [
+        "window",
+        "pillow"
+      ]
+    },
+    {
+      "word": "sofa",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A long soft cushioned seat for several people.",
+      "visualKey": "sofa",
+      "visualOnly": true,
+      "clozeSentence": "Everyone curled up on the ___ for movie night.",
+      "clozeDistractors": [
+        "carpet",
+        "kitchen"
+      ]
+    },
+    {
+      "word": "desk",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A work table with drawers for studying or using a laptop.",
+      "visualKey": "desk",
+      "visualOnly": true,
+      "clozeSentence": "Keep your lamp and notebooks tidy on your ___.",
+      "clozeDistractors": [
+        "blanket",
+        "sofa"
+      ]
+    },
+    {
+      "word": "lamp",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A light with a shade placed on a desk or bedside table.",
+      "visualKey": "lamp",
+      "visualOnly": true,
+      "clozeSentence": "Turn on the bedside ___ to read before sleeping.",
+      "clozeDistractors": [
+        "garden",
+        "bookshelf"
+      ]
+    },
+    {
+      "word": "mirror",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Reflective glass showing your image.",
+      "visualKey": "mirror",
+      "visualOnly": true,
+      "clozeSentence": "He checked his collar in the hallway ___.",
+      "clozeDistractors": [
+        "bed",
+        "blanket"
+      ]
+    },
+    {
+      "word": "door",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A hinged panel used to enter or close a room.",
+      "visualKey": "door",
+      "visualOnly": true,
+      "clozeSentence": "Please close the front ___ softly behind you.",
+      "clozeDistractors": [
+        "sofa",
+        "bathroom"
+      ]
+    },
+    {
+      "word": "window",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A glass opening in a wall that lets in daylight and air.",
+      "visualKey": "window",
+      "visualOnly": true,
+      "clozeSentence": "Open the ___ to let in the fresh morning breeze.",
+      "clozeDistractors": [
+        "mirror",
+        "desk"
+      ]
+    },
+    {
+      "word": "bookshelf",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Shelves built to store and display books.",
+      "visualKey": "bookshelf",
+      "visualOnly": true,
+      "clozeSentence": "The wooden ___ overflowed with travel novels.",
+      "clozeDistractors": [
+        "wardrobe",
+        "pillow"
+      ]
+    },
+    {
+      "word": "wardrobe",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A tall cupboard for hanging clothes.",
+      "visualKey": "wardrobe",
+      "visualOnly": true,
+      "clozeSentence": "Hang your winter coat neatly inside the ___.",
+      "clozeDistractors": [
+        "pillow",
+        "stairs"
+      ]
+    },
+    {
+      "word": "carpet",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Soft woven fabric covering the floor.",
+      "visualKey": "carpet",
+      "visualOnly": true,
+      "clozeSentence": "A colorful wool ___ warmed up the living room.",
+      "clozeDistractors": [
+        "balcony",
+        "bed"
+      ]
+    },
+    {
+      "word": "curtain",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Hanging cloth drawn across a window for shade or privacy.",
+      "visualKey": "curtain",
+      "visualOnly": true,
+      "clozeSentence": "Pull open the ___s to welcome the sunrise.",
+      "clozeDistractors": [
+        "bathroom",
+        "lamp"
+      ]
+    },
+    {
+      "word": "pillow",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A soft stuffed cushion supporting your head in bed.",
+      "visualKey": "pillow",
+      "visualOnly": true,
+      "clozeSentence": "Her head barely hit the ___ before she fell asleep.",
+      "clozeDistractors": [
+        "table",
+        "wardrobe"
+      ]
+    },
+    {
+      "word": "blanket",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A warm woven cover used on a bed or sofa.",
+      "visualKey": "blanket",
+      "visualOnly": true,
+      "clozeSentence": "Drape a soft ___ over your shoulders on chilly nights.",
+      "clozeDistractors": [
+        "lamp",
+        "balcony"
+      ]
+    },
+    {
+      "word": "stairs",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A series of steps connecting floors inside a building.",
+      "visualKey": "stairs",
+      "visualOnly": true,
+      "clozeSentence": "She ran quickly up the wooden ___.",
+      "clozeDistractors": [
+        "window",
+        "chair"
+      ]
+    },
+    {
+      "word": "balcony",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An outdoor platform attached to an upper floor.",
+      "visualKey": "balcony",
+      "visualOnly": true,
+      "clozeSentence": "They sipped morning coffee on the sunny ___.",
+      "clozeDistractors": [
+        "carpet",
+        "mirror"
+      ]
+    },
+    {
+      "word": "garden",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An outdoor yard planted with flowers, grass, or vegetables.",
+      "visualKey": "garden",
+      "visualOnly": true,
+      "clozeSentence": "Bright tulips bloomed across the back ___.",
+      "clozeDistractors": [
+        "blanket",
+        "carpet"
+      ]
+    },
+    {
+      "word": "kitchen",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The room where meals are cooked and prepared.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Warm cinnamon smells drifted out of the ___.",
+      "clozeDistractors": [
+        "garden",
+        "balcony"
+      ]
+    },
+    {
+      "word": "bathroom",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The room with a sink, shower, or bathtub.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Clean towels are folded neatly in the ___.",
+      "clozeDistractors": [
+        "chair",
+        "table"
+      ]
+    }
+  ]
+}

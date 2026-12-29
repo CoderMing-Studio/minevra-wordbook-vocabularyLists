@@ -1,0 +1,350 @@
+{
+  "id": "personality_behavior_2",
+  "title": "Describing Character & Behavior 2",
+  "subtitle": "Nuanced traits for school, work, and life",
+  "level": "B1–B2",
+  "illustration": "personality_character",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "reliable",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Dependable and consistently doing what you promise.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A ___ teammate never misses a shared deadline.",
+      "clozeDistractors": [
+        "ambitious",
+        "modest"
+      ],
+      "wordFormation": {
+        "root": "RELY",
+        "sentence": "The engine is famous for its ___.",
+        "answer": "reliability"
+      }
+    },
+    {
+      "word": "stubborn",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Refusing to change your mind even with good reasons.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He was too ___ to admit he had taken the wrong road.",
+      "clozeDistractors": [
+        "loyal",
+        "optimistic"
+      ],
+      "wordFormation": {
+        "root": "STUBBORN",
+        "sentence": "Pure ___ delayed the compromise.",
+        "answer": "stubbornness"
+      }
+    },
+    {
+      "word": "ambitious",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having a strong desire to achieve big goals.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She set an ___ goal to launch her own studio.",
+      "clozeDistractors": [
+        "optimistic",
+        "tolerant"
+      ],
+      "wordFormation": {
+        "root": "AMBITIOUS",
+        "sentence": "His lifelong ___ was to sail across the ocean.",
+        "answer": "ambition"
+      }
+    },
+    {
+      "word": "modest",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Not boasting about your talents or achievements.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Despite winning three awards, he stayed remarkably ___.",
+      "clozeDistractors": [
+        "mature",
+        "enthusiastic"
+      ],
+      "wordFormation": {
+        "root": "MODEST",
+        "sentence": "Her quiet ___ earned everyone's respect.",
+        "answer": "modesty"
+      }
+    },
+    {
+      "word": "arrogant",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Acting as if you are smarter or more important than others.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Nobody enjoyed working with the ___ manager.",
+      "clozeDistractors": [
+        "thoughtful",
+        "modest"
+      ],
+      "wordFormation": {
+        "root": "ARROGANT",
+        "sentence": "His ___ cost him valuable allies.",
+        "answer": "arrogance"
+      },
+      "oddOneOut": {
+        "words": [
+          "arrogant",
+          "conceited",
+          "boastful",
+          "humble"
+        ],
+        "odd": "humble",
+        "reason": "'Humble' is modest, the opposite of arrogant."
+      }
+    },
+    {
+      "word": "loyal",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Remaining faithful and supportive through hard times.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A ___ friend stands beside you when plans fall apart.",
+      "clozeDistractors": [
+        "cautious",
+        "pessimistic"
+      ],
+      "wordFormation": {
+        "root": "LOYAL",
+        "sentence": "Years of ___ built an unbreakable bond.",
+        "answer": "loyalty"
+      }
+    },
+    {
+      "word": "outgoing",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Energetic, sociable, and enjoying meeting new people.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her ___ nature helped her make friends on day one.",
+      "clozeDistractors": [
+        "reliable",
+        "thoughtful"
+      ]
+    },
+    {
+      "word": "sensitive",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Easily affected by emotions or attentive to subtle feelings.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Be gentle; he is quite ___ about his artwork.",
+      "clozeDistractors": [
+        "modest",
+        "decisive"
+      ],
+      "wordFormation": {
+        "root": "SENSITIVE",
+        "sentence": "Handle that topic with care and ___.",
+        "answer": "sensitivity"
+      }
+    },
+    {
+      "word": "optimistic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Expecting hopeful and positive results in the future.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Even after setbacks, she remained bright and ___.",
+      "clozeDistractors": [
+        "outgoing",
+        "arrogant"
+      ],
+      "wordFormation": {
+        "root": "OPTIMISTIC",
+        "sentence": "His ___ lifted the whole team's spirit.",
+        "answer": "optimism"
+      }
+    },
+    {
+      "word": "pessimistic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Tending to expect the worst possible outcome.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Try not to be so ___ before you even try.",
+      "clozeDistractors": [
+        "independent",
+        "tolerant"
+      ],
+      "wordFormation": {
+        "root": "PESSIMISTIC",
+        "sentence": "Constant ___ drains motivation.",
+        "answer": "pessimism"
+      }
+    },
+    {
+      "word": "independent",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Able to think and live confidently without relying on others.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Living abroad made her much more ___.",
+      "clozeDistractors": [
+        "tolerant",
+        "impulsive"
+      ],
+      "wordFormation": {
+        "root": "INDEPENDENT",
+        "sentence": "Financial ___ gives you real freedom.",
+        "answer": "independence"
+      }
+    },
+    {
+      "word": "mature",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Behaving sensibly and responsibly like a wise adult.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She handled the disagreement in a calm, ___ way.",
+      "clozeDistractors": [
+        "organized",
+        "reliable"
+      ],
+      "wordFormation": {
+        "root": "MATURE",
+        "sentence": "Admitting mistakes is a sign of true ___.",
+        "answer": "maturity"
+      }
+    },
+    {
+      "word": "sincere",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Honest, heartfelt, and free from pretending.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Everyone could tell his apology was completely ___.",
+      "clozeDistractors": [
+        "decisive",
+        "loyal"
+      ],
+      "wordFormation": {
+        "root": "SINCERE",
+        "sentence": "She thanked us with unmistakable ___.",
+        "answer": "sincerity"
+      }
+    },
+    {
+      "word": "tolerant",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Willing to accept opinions and lifestyles different from yours.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Healthy cities thrive on ___ and open-minded citizens.",
+      "clozeDistractors": [
+        "ambitious",
+        "independent"
+      ],
+      "wordFormation": {
+        "root": "TOLERANT",
+        "sentence": "Travel often expands cultural ___.",
+        "answer": "tolerance"
+      }
+    },
+    {
+      "word": "thoughtful",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Showing careful attention to what other people need.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Bringing soup when I had a cold was so ___.",
+      "clozeDistractors": [
+        "loyal",
+        "organized"
+      ]
+    },
+    {
+      "word": "impulsive",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Acting suddenly on urge without thinking ahead.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Buying that expensive jacket on a whim was ___.",
+      "clozeDistractors": [
+        "optimistic",
+        "stubborn"
+      ],
+      "wordFormation": {
+        "root": "IMPULSIVE",
+        "sentence": "He regretted his ___ decision the next day.",
+        "answer": "impulsive"
+      }
+    },
+    {
+      "word": "organized",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Planning tasks and belongings in a neat, tidy way.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Keeping an ___ calendar prevents last-minute stress.",
+      "clozeDistractors": [
+        "mature",
+        "outgoing"
+      ],
+      "wordFormation": {
+        "root": "ORGANIZE",
+        "sentence": "Good ___ saves hours every week.",
+        "answer": "organization"
+      }
+    },
+    {
+      "word": "cautious",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Carefully avoiding unnecessary risks or danger.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Investors stayed ___ until the full report arrived.",
+      "clozeDistractors": [
+        "thoughtful",
+        "mature"
+      ],
+      "wordFormation": {
+        "root": "CAUTION",
+        "sentence": "Drive ___ through thick mountain fog.",
+        "answer": "cautiously"
+      }
+    },
+    {
+      "word": "enthusiastic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Showing lively excitement and genuine passion.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The volunteers were wonderfully ___ from start to finish.",
+      "clozeDistractors": [
+        "cautious",
+        "organized"
+      ],
+      "wordFormation": {
+        "root": "ENTHUSIASTIC",
+        "sentence": "Her ___ inspired everyone to join.",
+        "answer": "enthusiasm"
+      }
+    },
+    {
+      "word": "decisive",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Able to choose clearly and quickly under pressure.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "In an emergency, a calm and ___ leader matters most.",
+      "clozeDistractors": [
+        "stubborn",
+        "ambitious"
+      ],
+      "wordFormation": {
+        "root": "DECIDE",
+        "sentence": "Making the right ___ took careful thought.",
+        "answer": "decision"
+      }
+    }
+  ]
+}

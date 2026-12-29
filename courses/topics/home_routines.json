@@ -1,0 +1,332 @@
+{
+  "id": "home_routines",
+  "title": "Daily Routines & Chores",
+  "subtitle": "Everyday habits and keeping a home running smoothly",
+  "level": "A1–A2",
+  "illustration": "home_living",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "wake up",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To stop sleeping and open your eyes in the morning.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "I usually ___ at seven without needing snooze.",
+      "clozeDistractors": [
+        "shower",
+        "get dressed"
+      ]
+    },
+    {
+      "word": "brush",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To clean teeth or hair using a brush.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Always ___ your teeth for two full minutes.",
+      "clozeDistractors": [
+        "sweep",
+        "laundry"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'brush'",
+        "correct": [
+          "your teeth",
+          "your hair"
+        ],
+        "wrong": [
+          "the floor",
+          "soup"
+        ]
+      }
+    },
+    {
+      "word": "shower",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A quick wash standing beneath a spray of warm water.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A morning ___ wakes me up immediately.",
+      "clozeDistractors": [
+        "laundry",
+        "grocery"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'shower'",
+        "correct": [
+          "take a",
+          "warm"
+        ],
+        "wrong": [
+          "make a",
+          "crispy"
+        ]
+      }
+    },
+    {
+      "word": "get dressed",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To put on your clothes for the day.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He drank coffee right after he managed to ___.",
+      "clozeDistractors": [
+        "tidy",
+        "declutter"
+      ]
+    },
+    {
+      "word": "commute",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To travel regularly between home and work or school.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She takes the train to ___ downtown every weekday.",
+      "clozeDistractors": [
+        "nap",
+        "get dressed"
+      ]
+    },
+    {
+      "word": "sweep",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To clean dust or crumbs from a floor with a broom.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Please ___ the porch after the windy night.",
+      "clozeDistractors": [
+        "schedule",
+        "fold"
+      ]
+    },
+    {
+      "word": "mop",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To wash a hard floor using a wet mop.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Wait ten minutes to walk in after I ___ the kitchen.",
+      "clozeDistractors": [
+        "wake up",
+        "nap"
+      ]
+    },
+    {
+      "word": "dust",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To wipe fine gray powder off shelves and furniture.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We ___ the bookshelves every Sunday morning.",
+      "clozeDistractors": [
+        "get dressed",
+        "chore"
+      ]
+    },
+    {
+      "word": "laundry",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Clothes and linens that need washing or folding.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Saturday morning is my dedicated time to do the ___.",
+      "clozeDistractors": [
+        "mop",
+        "commute"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'laundry'",
+        "correct": [
+          "do the",
+          "fold"
+        ],
+        "wrong": [
+          "cook the",
+          "drive"
+        ]
+      }
+    },
+    {
+      "word": "fold",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To bend clean clothes neatly before putting them away.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Please ___ the warm towels before they wrinkle.",
+      "clozeDistractors": [
+        "wash up",
+        "grocery"
+      ]
+    },
+    {
+      "word": "wash up",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To clean dirty plates and pans after eating.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "If you cook tonight, I will gladly ___.",
+      "clozeDistractors": [
+        "grocery",
+        "bedtime"
+      ]
+    },
+    {
+      "word": "tidy",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To make a room neat by putting items back in place.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Take five minutes each evening to ___ your desk.",
+      "clozeDistractors": [
+        "alarm",
+        "wake up"
+      ],
+      "wordFormation": {
+        "root": "TIDY",
+        "sentence": "She keeps a remarkably ___ workspace.",
+        "answer": "tidy"
+      }
+    },
+    {
+      "word": "errand",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A short practical trip to handle tasks like mailing or shopping.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "I need to run two quick ___s before lunch.",
+      "clozeDistractors": [
+        "chore",
+        "sweep"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'errand'",
+        "correct": [
+          "run an",
+          "quick"
+        ],
+        "wrong": [
+          "eat an",
+          "tall"
+        ]
+      }
+    },
+    {
+      "word": "grocery",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Food and everyday household supplies bought at a market.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We wrote a ___ list before heading to the store.",
+      "clozeDistractors": [
+        "shower",
+        "wash up"
+      ]
+    },
+    {
+      "word": "nap",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A brief restorative daytime sleep.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A twenty-minute afternoon ___ restores sharp focus.",
+      "clozeDistractors": [
+        "sweep",
+        "alarm"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'nap'",
+        "correct": [
+          "take a",
+          "short"
+        ],
+        "wrong": [
+          "do a",
+          "loud"
+        ]
+      }
+    },
+    {
+      "word": "bedtime",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The usual hour when you go to sleep.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Reading a quiet book is her favorite ___ ritual.",
+      "clozeDistractors": [
+        "laundry",
+        "brush"
+      ]
+    },
+    {
+      "word": "alarm",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A clock sound set to wake you at a chosen time.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He set his ___ for six to catch the early train.",
+      "clozeDistractors": [
+        "tidy",
+        "mop"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'alarm'",
+        "correct": [
+          "set an",
+          "turn off the"
+        ],
+        "wrong": [
+          "cook an",
+          "peel"
+        ]
+      }
+    },
+    {
+      "word": "schedule",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A planned timetable listing daily activities.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sticking to a steady sleep ___ boosts energy.",
+      "clozeDistractors": [
+        "nap",
+        "tidy"
+      ]
+    },
+    {
+      "word": "declutter",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To remove unused items so a space feels calm and open.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Spring is the best season to ___ old closets.",
+      "clozeDistractors": [
+        "schedule",
+        "alarm"
+      ]
+    },
+    {
+      "word": "chore",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A regular everyday household task like taking out trash.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Splitting every ___ fairly keeps roommates happy.",
+      "clozeDistractors": [
+        "brush",
+        "shower"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'chore'",
+        "correct": [
+          "do a",
+          "household"
+        ],
+        "wrong": [
+          "make a",
+          "sweet"
+        ]
+      }
+    }
+  ]
+}

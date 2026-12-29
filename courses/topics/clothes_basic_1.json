@@ -1,0 +1,274 @@
+{
+  "id": "clothes_basic_1",
+  "title": "Basic Clothes & Accessories 1",
+  "subtitle": "Essential everyday garments, footwear, and accessories",
+  "level": "A0–A1",
+  "illustration": "clothes_shopping",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "shirt",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Button-front garment with a collar worn on the upper body.",
+      "visualKey": "shirt",
+      "visualOnly": true,
+      "clozeSentence": "He ironed a crisp blue ___ for the interview.",
+      "clozeDistractors": [
+        "pants",
+        "jeans"
+      ]
+    },
+    {
+      "word": "t-shirt",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Casual short-sleeved cotton pullover top.",
+      "visualKey": "t_shirt",
+      "visualOnly": true,
+      "clozeSentence": "She wore a soft red ___ with shorts at the park.",
+      "clozeDistractors": [
+        "skirt",
+        "sweater"
+      ]
+    },
+    {
+      "word": "pants",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Garment covering both legs from waist to ankles.",
+      "visualKey": "pants",
+      "visualOnly": true,
+      "clozeSentence": "Dark gray ___ go well with almost any jacket.",
+      "clozeDistractors": [
+        "sweater",
+        "boots"
+      ]
+    },
+    {
+      "word": "jeans",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Durable everyday blue denim trousers.",
+      "visualKey": "jeans",
+      "visualOnly": true,
+      "clozeSentence": "His favorite faded ___ are comfortable on long flights.",
+      "clozeDistractors": [
+        "socks",
+        "gloves"
+      ]
+    },
+    {
+      "word": "dress",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "One-piece garment combining a top and a skirt.",
+      "visualKey": "dress",
+      "visualOnly": true,
+      "clozeSentence": "She wore a bright pink summer ___ to the picnic.",
+      "clozeDistractors": [
+        "sneakers",
+        "t-shirt"
+      ]
+    },
+    {
+      "word": "skirt",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Garment hanging from the waist around the legs.",
+      "visualKey": "skirt",
+      "visualOnly": true,
+      "clozeSentence": "The pleated purple ___ twirled as she danced.",
+      "clozeDistractors": [
+        "scarf",
+        "coat"
+      ]
+    },
+    {
+      "word": "jacket",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Short outer garment worn for light warmth.",
+      "visualKey": "jacket",
+      "visualOnly": true,
+      "clozeSentence": "Bring a light ___ in case the evening gets breezy.",
+      "clozeDistractors": [
+        "bag",
+        "shoes"
+      ]
+    },
+    {
+      "word": "coat",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Heavy long outer garment worn in winter cold.",
+      "visualKey": "coat",
+      "visualOnly": true,
+      "clozeSentence": "Button up your warm wool ___ before stepping into the snow.",
+      "clozeDistractors": [
+        "t-shirt",
+        "scarf"
+      ]
+    },
+    {
+      "word": "sweater",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Warm knitted long-sleeved pullover top.",
+      "visualKey": "sweater",
+      "visualOnly": true,
+      "clozeSentence": "A thick green ___ feels wonderful in November.",
+      "clozeDistractors": [
+        "dress",
+        "shirt"
+      ]
+    },
+    {
+      "word": "hoodie",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Cozy casual sweatshirt with an attached hood.",
+      "visualKey": "hoodie",
+      "visualOnly": true,
+      "clozeSentence": "He pulled on his purple ___ for an early morning walk.",
+      "clozeDistractors": [
+        "coat",
+        "skirt"
+      ]
+    },
+    {
+      "word": "shorts",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Brief trousers ending above the knee for warm weather.",
+      "visualKey": "shorts",
+      "visualOnly": true,
+      "clozeSentence": "Pack lightweight ___ for the beach trip.",
+      "clozeDistractors": [
+        "socks",
+        "sneakers"
+      ]
+    },
+    {
+      "word": "socks",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Soft knitted foot coverings worn inside shoes.",
+      "visualKey": "socks",
+      "visualOnly": true,
+      "clozeSentence": "Always pack an extra pair of warm ___ when hiking.",
+      "clozeDistractors": [
+        "sneakers",
+        "cap"
+      ]
+    },
+    {
+      "word": "shoes",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sturdy footwear protecting the feet outdoors.",
+      "visualKey": "shoes",
+      "visualOnly": true,
+      "clozeSentence": "Please leave muddy ___ on the hallway mat.",
+      "clozeDistractors": [
+        "scarf",
+        "watch"
+      ]
+    },
+    {
+      "word": "boots",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Tall sturdy footwear covering the ankle or lower leg.",
+      "visualKey": "boots",
+      "visualOnly": true,
+      "clozeSentence": "Waterproof leather ___ keep your feet dry in rain.",
+      "clozeDistractors": [
+        "bag",
+        "dress"
+      ]
+    },
+    {
+      "word": "sneakers",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Comfortable rubber-soled athletic shoes for walking or sports.",
+      "visualKey": "sneakers",
+      "visualOnly": true,
+      "clozeSentence": "Fresh red ___ made walking ten miles effortless.",
+      "clozeDistractors": [
+        "t-shirt",
+        "hoodie"
+      ]
+    },
+    {
+      "word": "hat",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Brimmed head covering shielding against sun or cold.",
+      "visualKey": "hat",
+      "visualOnly": true,
+      "clozeSentence": "A wide straw ___ protects your face at the beach.",
+      "clozeDistractors": [
+        "dress",
+        "sneakers"
+      ]
+    },
+    {
+      "word": "cap",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Casual soft hat with a curved front visor.",
+      "visualKey": "cap",
+      "visualOnly": true,
+      "clozeSentence": "He pulled on his blue baseball ___ before heading out.",
+      "clozeDistractors": [
+        "coat",
+        "bag"
+      ]
+    },
+    {
+      "word": "scarf",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Long strip of warm fabric wrapped around the neck.",
+      "visualKey": "scarf",
+      "visualOnly": true,
+      "clozeSentence": "Wrap a warm red ___ around your neck in frosty wind.",
+      "clozeDistractors": [
+        "shorts",
+        "jeans"
+      ]
+    },
+    {
+      "word": "gloves",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Warm coverings protecting the hands and fingers.",
+      "visualKey": "gloves",
+      "visualOnly": true,
+      "clozeSentence": "Put on thick ___ before building a snowman.",
+      "clozeDistractors": [
+        "boots",
+        "sweater"
+      ]
+    },
+    {
+      "word": "belt",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Leather or woven strap buckled around the waist.",
+      "visualKey": "belt",
+      "visualOnly": true,
+      "clozeSentence": "A classic brown leather ___ completed the outfit.",
+      "clozeDistractors": [
+        "cap",
+        "boots"
+      ]
+    },
+    {
+      "word": "bag",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Carry-all container with handles or a strap.",
+      "visualKey": "bag",
+      "visualOnly": true,
+      "clozeSentence": "She tucked her notebook and keys into her purple ___.",
+      "clozeDistractors": [
+        "belt",
+        "gloves"
+      ]
+    },
+    {
+      "word": "watch",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Small timepiece strapped neatly around the wrist.",
+      "visualKey": "watch",
+      "visualOnly": true,
+      "clozeSentence": "He glanced at his ___ to make sure he wasn't late.",
+      "clozeDistractors": [
+        "t-shirt",
+        "pants"
+      ]
+    }
+  ]
+}

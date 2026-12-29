@@ -1,0 +1,226 @@
+{
+  "id": "home_appliances_2",
+  "title": "Household Items & Appliances 2",
+  "subtitle": "Useful home machines and cleaning essentials",
+  "level": "A1–A2",
+  "illustration": "home_living",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "fridge",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Cold appliance that keeps food and drinks fresh.",
+      "visualKey": "fridge",
+      "visualOnly": true,
+      "clozeSentence": "Put the milk right back into the ___.",
+      "clozeDistractors": [
+        "microwave",
+        "toaster"
+      ]
+    },
+    {
+      "word": "washing machine",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Appliance that washes dirty clothes automatically.",
+      "visualKey": "washing_machine",
+      "visualOnly": true,
+      "clozeSentence": "Load the sports jerseys into the ___.",
+      "clozeDistractors": [
+        "iron",
+        "clock"
+      ]
+    },
+    {
+      "word": "microwave",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Compact oven that heats food quickly using waves.",
+      "visualKey": "microwave",
+      "visualOnly": true,
+      "clozeSentence": "Reheat the leftover soup in the ___ for two minutes.",
+      "clozeDistractors": [
+        "clock",
+        "trash can"
+      ]
+    },
+    {
+      "word": "toaster",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Small countertop appliance that browns slices of bread.",
+      "visualKey": "toaster",
+      "visualOnly": true,
+      "clozeSentence": "Two golden slices popped up from the ___.",
+      "clozeDistractors": [
+        "towel",
+        "fridge"
+      ]
+    },
+    {
+      "word": "vacuum",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Electric cleaner that sucks dust from floors and rugs.",
+      "visualKey": "vacuum",
+      "visualOnly": true,
+      "clozeSentence": "Run the ___ over the living room rug.",
+      "clozeDistractors": [
+        "dishwasher",
+        "fan"
+      ]
+    },
+    {
+      "word": "iron",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Heated flat appliance used to press wrinkles out of clothes.",
+      "visualKey": "iron",
+      "visualOnly": true,
+      "clozeSentence": "Use a warm steam ___ on your linen shirt.",
+      "clozeDistractors": [
+        "remote",
+        "towel"
+      ]
+    },
+    {
+      "word": "fan",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Spinning-blade device that circulates cool air.",
+      "visualKey": "fan",
+      "visualOnly": true,
+      "clozeSentence": "Switch on the ___ during humid summer afternoons.",
+      "clozeDistractors": [
+        "microwave",
+        "dryer"
+      ]
+    },
+    {
+      "word": "heater",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Appliance that warms up a cold room.",
+      "visualKey": "heater",
+      "visualOnly": true,
+      "clozeSentence": "The electric ___ warmed the cabin within minutes.",
+      "clozeDistractors": [
+        "iron",
+        "toaster"
+      ]
+    },
+    {
+      "word": "clock",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Device displaying the current time.",
+      "visualKey": "clock",
+      "visualOnly": true,
+      "clozeSentence": "The wall ___ chimed softly at noon.",
+      "clozeDistractors": [
+        "broom",
+        "hanger"
+      ]
+    },
+    {
+      "word": "broom",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Long-handled brush for sweeping floors.",
+      "visualKey": "broom",
+      "visualOnly": true,
+      "clozeSentence": "Grab the ___ to sweep up the bread crumbs.",
+      "clozeDistractors": [
+        "hanger",
+        "dishwasher"
+      ]
+    },
+    {
+      "word": "bucket",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Deep round container with a handle for carrying water.",
+      "visualKey": "bucket",
+      "visualOnly": true,
+      "clozeSentence": "Fill the blue ___ with warm soapy water.",
+      "clozeDistractors": [
+        "air conditioner",
+        "washing machine"
+      ]
+    },
+    {
+      "word": "towel",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Soft absorbent cloth used for drying hands or body.",
+      "visualKey": "towel",
+      "visualOnly": true,
+      "clozeSentence": "Hang the wet beach ___ over the railing.",
+      "clozeDistractors": [
+        "fridge",
+        "fan"
+      ]
+    },
+    {
+      "word": "hanger",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Shaped hook used to suspend jackets or shirts in a closet.",
+      "visualKey": "hanger",
+      "visualOnly": true,
+      "clozeSentence": "Put your blazer on a sturdy wooden ___.",
+      "clozeDistractors": [
+        "toaster",
+        "towel"
+      ]
+    },
+    {
+      "word": "trash can",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Bin for collecting household waste.",
+      "visualKey": "trash_can",
+      "visualOnly": true,
+      "clozeSentence": "Empty the kitchen ___ before leaving for the weekend.",
+      "clozeDistractors": [
+        "fan",
+        "remote"
+      ]
+    },
+    {
+      "word": "dishwasher",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Machine that washes and rinses plates and utensils.",
+      "visualKey": "dishwasher",
+      "visualOnly": true,
+      "clozeSentence": "Rinse the plates before loading the ___.",
+      "clozeDistractors": [
+        "broom",
+        "vacuum"
+      ]
+    },
+    {
+      "word": "air conditioner",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Cooling unit that lowers indoor room temperature.",
+      "visualKey": "air_conditioner",
+      "visualOnly": true,
+      "clozeSentence": "Set the ___ to twenty-four degrees to save power.",
+      "clozeDistractors": [
+        "hanger",
+        "broom"
+      ]
+    },
+    {
+      "word": "dryer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Machine that tumbles wet laundry dry with warm air.",
+      "visualKey": "dryer",
+      "visualOnly": true,
+      "clozeSentence": "Take the warm socks out of the ___.",
+      "clozeDistractors": [
+        "air conditioner",
+        "dishwasher"
+      ]
+    },
+    {
+      "word": "remote",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Handheld wireless controller for a TV or device.",
+      "visualKey": "remote",
+      "visualOnly": true,
+      "clozeSentence": "Did the TV ___ slip between the sofa cushions again?",
+      "clozeDistractors": [
+        "washing machine",
+        "microwave"
+      ]
+    }
+  ]
+}

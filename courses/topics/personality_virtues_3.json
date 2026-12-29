@@ -1,0 +1,335 @@
+{
+  "id": "personality_virtues_3",
+  "title": "Virtues, Flaws & Subtle Traits 3",
+  "subtitle": "Sophisticated C1–C2 character vocabulary",
+  "level": "C1–C2",
+  "illustration": "personality_character",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "altruistic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Selflessly concerned for the wellbeing of others.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her ___ volunteer work inspired the whole neighborhood.",
+      "clozeDistractors": [
+        "meticulous",
+        "candid"
+      ],
+      "wordFormation": {
+        "root": "ALTRUISTIC",
+        "sentence": "Pure ___ expects nothing in return.",
+        "answer": "altruism"
+      }
+    },
+    {
+      "word": "pragmatic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Focused on practical realistic solutions rather than ideal theory.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They took a ___ approach to cut costs without layoffs.",
+      "clozeDistractors": [
+        "pretentious",
+        "eccentric"
+      ],
+      "wordFormation": {
+        "root": "PRAGMATIC",
+        "sentence": "Her quiet ___ kept the project on schedule.",
+        "answer": "pragmatism"
+      }
+    },
+    {
+      "word": "meticulous",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Showing extreme care and precision for tiny details.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The watchmaker's ___ craftsmanship took decades to master.",
+      "clozeDistractors": [
+        "eccentric",
+        "charismatic"
+      ],
+      "wordFormation": {
+        "root": "METICULOUS",
+        "sentence": "Every page was checked ___ before printing.",
+        "answer": "meticulously"
+      }
+    },
+    {
+      "word": "candid",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Refreshingly frank, open, and completely truthful.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "I really appreciated her ___ feedback on my draft.",
+      "clozeDistractors": [
+        "obstinate",
+        "resourceful"
+      ],
+      "wordFormation": {
+        "root": "CANDID",
+        "sentence": "He spoke ___ about his early failures.",
+        "answer": "candidly"
+      }
+    },
+    {
+      "word": "cynical",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Distrustful and assuming people act only from selfish motives.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Years of broken promises left some voters ___.",
+      "clozeDistractors": [
+        "gregarious",
+        "candid"
+      ],
+      "wordFormation": {
+        "root": "CYNICAL",
+        "sentence": "Healthy doubt shouldn't harden into bitter ___.",
+        "answer": "cynicism"
+      }
+    },
+    {
+      "word": "pretentious",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Trying to appear smarter or fancier than you truly are.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The review mocked the film's ___ dialogue.",
+      "clozeDistractors": [
+        "vindictive",
+        "humble"
+      ],
+      "oddOneOut": {
+        "words": [
+          "pretentious",
+          "pompous",
+          "snobbish",
+          "humble"
+        ],
+        "odd": "humble",
+        "reason": "'Humble' means modest and down-to-earth."
+      }
+    },
+    {
+      "word": "tenacious",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Refusing to let go or quit despite repeated obstacles.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A ___ journalist kept digging until the truth emerged.",
+      "clozeDistractors": [
+        "altruistic",
+        "gregarious"
+      ],
+      "wordFormation": {
+        "root": "TENACIOUS",
+        "sentence": "Her quiet ___ eventually paid off.",
+        "answer": "tenacity"
+      }
+    },
+    {
+      "word": "diplomatic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Skilled at handling tense situations with tact and grace.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She gave a ___ answer that avoided offending anyone.",
+      "clozeDistractors": [
+        "candid",
+        "empathetic"
+      ],
+      "wordFormation": {
+        "root": "DIPLOMATIC",
+        "sentence": "Resolving the dispute took patience and ___.",
+        "answer": "diplomacy"
+      }
+    },
+    {
+      "word": "eccentric",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Unconventional and quirky in an interesting, harmless way.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ inventor wore mismatched socks and rode a unicycle.",
+      "clozeDistractors": [
+        "tenacious",
+        "cynical"
+      ],
+      "wordFormation": {
+        "root": "ECCENTRIC",
+        "sentence": "His charming ___ made him unforgettable.",
+        "answer": "eccentricity"
+      }
+    },
+    {
+      "word": "humble",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having a modest view of your own importance.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Great masters often remain surprisingly ___.",
+      "clozeDistractors": [
+        "magnanimous",
+        "charismatic"
+      ],
+      "wordFormation": {
+        "root": "HUMBLE",
+        "sentence": "True leadership combines strength with ___.",
+        "answer": "humility"
+      }
+    },
+    {
+      "word": "magnanimous",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Generous and forgiving, especially toward a defeated rival.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "In a ___ gesture, the winner praised his opponent's skill.",
+      "clozeDistractors": [
+        "charismatic",
+        "eloquent"
+      ]
+    },
+    {
+      "word": "obstinate",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Stubbornly refusing to bend or listen to reason.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An ___ refusal to update outdated tools slowed growth.",
+      "clozeDistractors": [
+        "stoic",
+        "altruistic"
+      ]
+    },
+    {
+      "word": "conscientious",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Thorough, responsible, and guided by a strong sense of duty.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A ___ nurse double-checks every single dosage.",
+      "clozeDistractors": [
+        "empathetic",
+        "pretentious"
+      ]
+    },
+    {
+      "word": "charismatic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Naturally magnetic and inspiring warm admiration in others.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ speaker held the entire hall spellbound.",
+      "clozeDistractors": [
+        "meticulous",
+        "magnanimous"
+      ],
+      "wordFormation": {
+        "root": "CHARISMATIC",
+        "sentence": "Her natural ___ drew people to the cause.",
+        "answer": "charisma"
+      }
+    },
+    {
+      "word": "gregarious",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Naturally fond of company and thriving in lively groups.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "My ___ uncle knows the name of every shopkeeper on the street.",
+      "clozeDistractors": [
+        "pretentious",
+        "stoic"
+      ],
+      "oddOneOut": {
+        "words": [
+          "gregarious",
+          "sociable",
+          "outgoing",
+          "reclusive"
+        ],
+        "odd": "reclusive",
+        "reason": "'Reclusive' means preferring solitude."
+      }
+    },
+    {
+      "word": "eloquent",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Expressing ideas clearly, smoothly, and persuasively.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She delivered an ___ speech that moved the audience.",
+      "clozeDistractors": [
+        "eccentric",
+        "pragmatic"
+      ],
+      "wordFormation": {
+        "root": "ELOQUENT",
+        "sentence": "He spoke with remarkable ___.",
+        "answer": "eloquence"
+      }
+    },
+    {
+      "word": "stoic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Enduring pain or hardship calmly without complaining.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He kept a ___ expression throughout the grueling race.",
+      "clozeDistractors": [
+        "obstinate",
+        "tenacious"
+      ],
+      "wordFormation": {
+        "root": "STOIC",
+        "sentence": "Her quiet ___ steadied everyone else.",
+        "answer": "stoicism"
+      }
+    },
+    {
+      "word": "vindictive",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Driven by a strong desire for revenge over past slights.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Holding ___ grudges only harms your own peace.",
+      "clozeDistractors": [
+        "gregarious",
+        "obstinate"
+      ]
+    },
+    {
+      "word": "resourceful",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Clever at finding quick solutions using whatever is available.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "When the projector died, the ___ teacher sketched diagrams live.",
+      "clozeDistractors": [
+        "vindictive",
+        "stoic"
+      ],
+      "wordFormation": {
+        "root": "RESOURCEFUL",
+        "sentence": "Camping tests your ___.",
+        "answer": "resourcefulness"
+      }
+    },
+    {
+      "word": "empathetic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Deeply tuned in to what other people feel and experience.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Good design starts with an ___ understanding of users.",
+      "clozeDistractors": [
+        "pragmatic",
+        "meticulous"
+      ]
+    }
+  ]
+}

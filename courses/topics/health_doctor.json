@@ -1,0 +1,296 @@
+{
+  "id": "health_doctor",
+  "title": "At the Doctor & Treatments",
+  "subtitle": "Clinics, medicines, diagnoses, and healing",
+  "level": "A2–B1",
+  "illustration": "health_body",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "prescription",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A doctor's official order authorizing specific medicine.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Bring your paper ___ to the corner pharmacy.",
+      "clozeDistractors": [
+        "pharmacy",
+        "pill"
+      ],
+      "wordFormation": {
+        "root": "PRESCRIBE",
+        "sentence": "The doctor will ___ gentle eye drops.",
+        "answer": "prescribe"
+      }
+    },
+    {
+      "word": "appointment",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A scheduled time to see a doctor or specialist.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She booked a morning dentist ___ for next Tuesday.",
+      "clozeDistractors": [
+        "syrup",
+        "bandage"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'appointment'",
+        "correct": [
+          "book an",
+          "make an"
+        ],
+        "wrong": [
+          "cook an",
+          "do an"
+        ]
+      }
+    },
+    {
+      "word": "pharmacy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A shop where medicines and health supplies are dispensed.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The twenty-four-hour ___ is two blocks away.",
+      "clozeDistractors": [
+        "bandage",
+        "recovery"
+      ]
+    },
+    {
+      "word": "pill",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small round dose of medicine swallowed with water.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Take one ___ with a full glass of water after breakfast.",
+      "clozeDistractors": [
+        "checkup",
+        "surgeon"
+      ]
+    },
+    {
+      "word": "tablet",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small flat compressed disc of medicine.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Dissolve the vitamin C ___ in cold water.",
+      "clozeDistractors": [
+        "clinic",
+        "pill"
+      ]
+    },
+    {
+      "word": "syrup",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A thick sweet liquid medicine, often for coughs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "One spoonful of cough ___ helped him sleep peacefully.",
+      "clozeDistractors": [
+        "patient",
+        "ointment"
+      ]
+    },
+    {
+      "word": "injection",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Medicine delivered directly into the body using a syringe.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The quick flu ___ barely felt like a tiny pinch.",
+      "clozeDistractors": [
+        "prescription",
+        "clinic"
+      ],
+      "wordFormation": {
+        "root": "INJECT",
+        "sentence": "Nurses carefully ___ the vaccine.",
+        "answer": "inject"
+      }
+    },
+    {
+      "word": "vaccine",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A safe preparation that trains the immune system against disease.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Childhood ___s have saved millions of lives.",
+      "clozeDistractors": [
+        "pill",
+        "therapist"
+      ],
+      "wordFormation": {
+        "root": "VACCINE",
+        "sentence": "Clinics ___ travelers before tropical trips.",
+        "answer": "vaccinate"
+      }
+    },
+    {
+      "word": "bandage",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A clean strip of cloth wrapped around a wound to protect it.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Wrap an elastic ___ gently around the sprained ankle.",
+      "clozeDistractors": [
+        "injection",
+        "tablet"
+      ]
+    },
+    {
+      "word": "ointment",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A soothing medicated cream applied directly to skin.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Dab soothing aloe ___ onto the minor kitchen burn.",
+      "clozeDistractors": [
+        "diagnosis",
+        "recovery"
+      ]
+    },
+    {
+      "word": "diagnosis",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A doctor's identification of an illness from tests and symptoms.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Early ___ makes most treatments far more effective.",
+      "clozeDistractors": [
+        "recovery",
+        "ward"
+      ],
+      "wordFormation": {
+        "root": "DIAGNOSE",
+        "sentence": "The specialist quickly ___d the allergy.",
+        "answer": "diagnose"
+      }
+    },
+    {
+      "word": "checkup",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A routine yearly exam to verify overall good health.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Don't skip your annual dental and medical ___.",
+      "clozeDistractors": [
+        "ambulance",
+        "prescription"
+      ]
+    },
+    {
+      "word": "surgery",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Medical operation performed to repair an injury or condition.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Modern knee ___ allows athletes to walk the very next day.",
+      "clozeDistractors": [
+        "therapist",
+        "syrup"
+      ],
+      "wordFormation": {
+        "root": "SURGERY",
+        "sentence": "The skilled ___ explained every step clearly.",
+        "answer": "surgeon"
+      }
+    },
+    {
+      "word": "recovery",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The gradual process of returning to full health.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rest and physiotherapy sped up his full ___.",
+      "clozeDistractors": [
+        "pharmacy",
+        "diagnosis"
+      ],
+      "wordFormation": {
+        "root": "RECOVER",
+        "sentence": "She took two weeks to ___ completely.",
+        "answer": "recover"
+      }
+    },
+    {
+      "word": "clinic",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A local medical center offering outpatient consultations.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The neighborhood walk-in ___ handles minor injuries quickly.",
+      "clozeDistractors": [
+        "syrup",
+        "ambulance"
+      ]
+    },
+    {
+      "word": "ward",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A dedicated wing or room inside a hospital.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Volunteers brought storybooks to the children's ___.",
+      "clozeDistractors": [
+        "bandage",
+        "appointment"
+      ]
+    },
+    {
+      "word": "ambulance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An emergency medical vehicle equipped to rush patients to hospital.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cars pulled over immediately when the ___ siren sounded.",
+      "clozeDistractors": [
+        "checkup",
+        "injection"
+      ]
+    },
+    {
+      "word": "patient",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person receiving medical care from a doctor or nurse.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The doctor listened carefully to every ___'s questions.",
+      "clozeDistractors": [
+        "clinic",
+        "checkup"
+      ]
+    },
+    {
+      "word": "surgeon",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A specialist doctor trained to perform operations.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The heart ___ led a six-person operating team.",
+      "clozeDistractors": [
+        "patient",
+        "ambulance"
+      ]
+    },
+    {
+      "word": "therapist",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A trained professional guiding physical or mental healing.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her physical ___ designed gentle daily shoulder exercises.",
+      "clozeDistractors": [
+        "appointment",
+        "pharmacy"
+      ],
+      "wordFormation": {
+        "root": "THERAPIST",
+        "sentence": "Weekly ___ helped him rebuild strength.",
+        "answer": "therapy"
+      }
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "id": "people_life_stages",
+  "title": "Life Stages & Events",
+  "subtitle": "Growing up, milestones, and chapters of human life",
+  "level": "A2–B2",
+  "illustration": "people_relationships",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "infancy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The earliest stage of human life as a newborn and baby.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rapid brain growth happens throughout early ___.",
+      "clozeDistractors": [
+        "adolescence",
+        "adulthood"
+      ]
+    },
+    {
+      "word": "childhood",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The years of being a child before becoming a teenager.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Summers by the lake are my fondest ___ memories.",
+      "clozeDistractors": [
+        "graduation",
+        "funeral"
+      ]
+    },
+    {
+      "word": "adolescence",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The transitional years between childhood and adulthood.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Identity and independence take center stage during ___.",
+      "clozeDistractors": [
+        "funeral",
+        "coming of age"
+      ],
+      "wordFormation": {
+        "root": "ADOLESCENCE",
+        "sentence": "Many ___ programs focus on mentorship.",
+        "answer": "adolescent"
+      }
+    },
+    {
+      "word": "adulthood",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The stage of life when a person is fully grown and independent.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Stepping into ___ brings both freedom and responsibility.",
+      "clozeDistractors": [
+        "youth",
+        "memory"
+      ]
+    },
+    {
+      "word": "retirement",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Leaving full-time work after a long career to enjoy later life.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "In ___, my uncle took up woodworking and travel.",
+      "clozeDistractors": [
+        "career",
+        "adulthood"
+      ],
+      "wordFormation": {
+        "root": "RETIRE",
+        "sentence": "She plans to ___ at sixty-five.",
+        "answer": "retire"
+      }
+    },
+    {
+      "word": "graduation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The ceremony celebrating completion of school or university.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Caps flew into the air at the end of ___.",
+      "clozeDistractors": [
+        "legacy",
+        "inheritance"
+      ],
+      "wordFormation": {
+        "root": "GRADUATE",
+        "sentence": "He will ___ with honors in June.",
+        "answer": "graduate"
+      }
+    },
+    {
+      "word": "milestone",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A major turning point or significant achievement in life.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Buying their first home was an exciting ___.",
+      "clozeDistractors": [
+        "infancy",
+        "career"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'milestone'",
+        "correct": [
+          "reach a",
+          "major"
+        ],
+        "wrong": [
+          "drink a",
+          "crispy"
+        ]
+      }
+    },
+    {
+      "word": "birth",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The arrival of a newborn baby into the world.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Friends celebrated the ___ of their baby girl.",
+      "clozeDistractors": [
+        "adulthood",
+        "birthday"
+      ]
+    },
+    {
+      "word": "funeral",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A solemn ceremony honoring someone who has passed away.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Hundreds attended the ___ to celebrate her generous life.",
+      "clozeDistractors": [
+        "milestone",
+        "retirement"
+      ]
+    },
+    {
+      "word": "inheritance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Money, property, or heirlooms passed down after a relative passes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She used her modest ___ to fund her studies.",
+      "clozeDistractors": [
+        "maturity",
+        "coming of age"
+      ],
+      "wordFormation": {
+        "root": "INHERIT",
+        "sentence": "He will ___ his grandfather's violin.",
+        "answer": "inherit"
+      }
+    },
+    {
+      "word": "maturity",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Emotional wisdom and balanced judgment developed over time.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Handling criticism calmly reflects genuine ___.",
+      "clozeDistractors": [
+        "coming of age",
+        "promotion"
+      ]
+    },
+    {
+      "word": "youth",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The energetic early period of life between childhood and full adulthood.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He spent his ___ exploring mountain trails.",
+      "clozeDistractors": [
+        "relocation",
+        "infancy"
+      ],
+      "wordFormation": {
+        "root": "YOUTH",
+        "sentence": "She kept a ___ curiosity well into her eighties.",
+        "answer": "youthful"
+      }
+    },
+    {
+      "word": "elder",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A respected older member of a family or community.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Villagers often turned to the ___s for calm advice.",
+      "clozeDistractors": [
+        "birthday",
+        "graduation"
+      ]
+    },
+    {
+      "word": "coming of age",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The moment a young person steps into adult responsibility.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The novel is a touching ___ story set in the 1990s.",
+      "clozeDistractors": [
+        "adolescence",
+        "maturity"
+      ]
+    },
+    {
+      "word": "career",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A long-term professional journey across your working life.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She built a rewarding twenty-year ___ in medicine.",
+      "clozeDistractors": [
+        "graduation",
+        "relocation"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'career'",
+        "correct": [
+          "path",
+          "build a"
+        ],
+        "wrong": [
+          "cook a",
+          "peel"
+        ]
+      }
+    },
+    {
+      "word": "promotion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Moving up to a higher rank or role at work.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We toasted her well-earned ___ to lead engineer.",
+      "clozeDistractors": [
+        "funeral",
+        "childhood"
+      ],
+      "wordFormation": {
+        "root": "PROMOTE",
+        "sentence": "The board decided to ___ her last month.",
+        "answer": "promote"
+      }
+    },
+    {
+      "word": "relocation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Moving your home or work to a new city or country.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The job offer included full support for ___.",
+      "clozeDistractors": [
+        "youth",
+        "milestone"
+      ],
+      "wordFormation": {
+        "root": "RELOCATE",
+        "sentence": "They chose to ___ closer to family.",
+        "answer": "relocate"
+      }
+    },
+    {
+      "word": "legacy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The lasting positive impact someone leaves behind for future generations.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her community library stands as a proud ___.",
+      "clozeDistractors": [
+        "career",
+        "youth"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'legacy'",
+        "correct": [
+          "leave a",
+          "lasting"
+        ],
+        "wrong": [
+          "boil a",
+          "spicy"
+        ]
+      }
+    },
+    {
+      "word": "memory",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A treasured experience stored in the mind from the past.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "That starry camping night remains a vivid ___.",
+      "clozeDistractors": [
+        "legacy",
+        "relocation"
+      ],
+      "wordFormation": {
+        "root": "MEMORY",
+        "sentence": "It was a truly ___ summer.",
+        "answer": "memorable"
+      }
+    },
+    {
+      "word": "birthday",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The annual celebration of the day you were born.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We baked a chocolate cake for his thirtieth ___.",
+      "clozeDistractors": [
+        "childhood",
+        "adolescence"
+      ]
+    }
+  ]
+}

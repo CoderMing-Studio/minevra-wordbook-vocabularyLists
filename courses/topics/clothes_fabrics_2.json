@@ -1,0 +1,212 @@
+{
+  "id": "clothes_fabrics_2",
+  "title": "Fabrics, Patterns & Styles 2",
+  "subtitle": "Visual fabric patterns, materials, and dressing styles",
+  "level": "A2–B1",
+  "illustration": "clothes_shopping",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "striped",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Decorated with parallel lines or bands of color.",
+      "visualKey": "striped",
+      "visualOnly": true,
+      "clozeSentence": "He wore a classic blue-and-white ___ sailor shirt.",
+      "clozeDistractors": [
+        "plaid",
+        "floral"
+      ]
+    },
+    {
+      "word": "polka dot",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Covered in neat evenly spaced round dots.",
+      "visualKey": "polka_dot",
+      "visualOnly": true,
+      "clozeSentence": "She picked out a cheerful pink ___ umbrella.",
+      "clozeDistractors": [
+        "denim",
+        "cotton"
+      ]
+    },
+    {
+      "word": "plaid",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Woven with crossing horizontal and vertical colored bands.",
+      "visualKey": "plaid",
+      "visualOnly": true,
+      "clozeSentence": "A warm red ___ flannel shirt is perfect for autumn.",
+      "clozeDistractors": [
+        "cotton",
+        "formal"
+      ]
+    },
+    {
+      "word": "floral",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Printed with colorful flowers and botanical motifs.",
+      "visualKey": "floral",
+      "visualOnly": true,
+      "clozeSentence": "Her breezy ___ sundress suited the garden party.",
+      "clozeDistractors": [
+        "linen",
+        "plaid"
+      ]
+    },
+    {
+      "word": "checkered",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Patterned in alternating squares like a chessboard.",
+      "visualKey": "checkered",
+      "visualOnly": true,
+      "clozeSentence": "The race ended with a waving ___ flag.",
+      "clozeDistractors": [
+        "vintage",
+        "cotton"
+      ]
+    },
+    {
+      "word": "denim",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sturdy blue twilled cotton fabric used for jeans and jackets.",
+      "visualKey": "denim",
+      "visualOnly": true,
+      "clozeSentence": "A classic ___ jacket never goes out of style.",
+      "clozeDistractors": [
+        "polka dot",
+        "formal"
+      ]
+    },
+    {
+      "word": "leather",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Tough smooth material crafted from animal hide.",
+      "visualKey": "leather",
+      "visualOnly": true,
+      "clozeSentence": "Good ___ boots grow softer with every year.",
+      "clozeDistractors": [
+        "checkered",
+        "plaid"
+      ]
+    },
+    {
+      "word": "wool",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Warm natural fleece yarn spun from sheep.",
+      "visualKey": "wool",
+      "visualOnly": true,
+      "clozeSentence": "Pure merino ___ keeps you warm even in damp weather.",
+      "clozeDistractors": [
+        "cotton",
+        "linen"
+      ]
+    },
+    {
+      "word": "cotton",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Soft breathable natural fiber ideal for everyday wear.",
+      "visualKey": "cotton",
+      "visualOnly": true,
+      "clozeSentence": "Light 100% ___ shirts stay cool in summer heat.",
+      "clozeDistractors": [
+        "linen",
+        "formal"
+      ]
+    },
+    {
+      "word": "silk",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Smooth, glossy, luxurious natural fabric woven from fine threads.",
+      "visualKey": "silk",
+      "visualOnly": true,
+      "clozeSentence": "The hand-painted ___ scarf felt weightless.",
+      "clozeDistractors": [
+        "vintage",
+        "plaid"
+      ]
+    },
+    {
+      "word": "velvet",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Plush soft fabric with a rich dense sheen.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Deep emerald ___ curtains framed the theater stage.",
+      "clozeDistractors": [
+        "polka dot",
+        "wool"
+      ]
+    },
+    {
+      "word": "linen",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Crisp, airy woven flax fabric prized in hot summers.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Wrinkled white ___ trousers look effortlessly relaxed.",
+      "clozeDistractors": [
+        "checkered",
+        "formal"
+      ]
+    },
+    {
+      "word": "casual",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Relaxed, comfortable everyday clothing rather than dressy.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Fridays have a ___ dress code at our studio.",
+      "clozeDistractors": [
+        "wool",
+        "plaid"
+      ],
+      "oddOneOut": {
+        "words": [
+          "casual",
+          "relaxed",
+          "informal",
+          "formal"
+        ],
+        "odd": "formal",
+        "reason": "'Formal' is dressy evening or business wear."
+      }
+    },
+    {
+      "word": "formal",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Elegant, traditional attire worn for ceremonies or events.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The wedding invitation requested ___ evening attire.",
+      "clozeDistractors": [
+        "velvet",
+        "wool"
+      ]
+    },
+    {
+      "word": "vintage",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Classic style from an earlier era appreciated for its charm.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She found an authentic 1970s ___ jacket at the flea market.",
+      "clozeDistractors": [
+        "formal",
+        "casual"
+      ]
+    },
+    {
+      "word": "tailored",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Custom-fitted neatly to the wearer's exact shape.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A sharply ___ blazer elevates even simple jeans.",
+      "clozeDistractors": [
+        "polka dot",
+        "plaid"
+      ]
+    }
+  ]
+}

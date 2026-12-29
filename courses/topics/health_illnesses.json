@@ -1,0 +1,303 @@
+{
+  "id": "health_illnesses",
+  "title": "Common Illnesses & Symptoms",
+  "subtitle": "Everyday aches, colds, and describing how you feel",
+  "level": "A1–A2",
+  "illustration": "health_body",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "fever",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An abnormally high body temperature during an infection.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Drink fluids and rest if your ___ rises above 38°C.",
+      "clozeDistractors": [
+        "sneeze",
+        "headache"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'fever'",
+        "correct": [
+          "high",
+          "have a"
+        ],
+        "wrong": [
+          "crispy",
+          "loud"
+        ]
+      }
+    },
+    {
+      "word": "cough",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sudden noisy burst of air from the throat and lungs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Warm honey tea soothed her dry winter ___.",
+      "clozeDistractors": [
+        "sore throat",
+        "allergy"
+      ]
+    },
+    {
+      "word": "sneeze",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To forcefully expel air through the nose from irritation.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Spring pollen makes me ___ all morning.",
+      "clozeDistractors": [
+        "allergy",
+        "nausea"
+      ]
+    },
+    {
+      "word": "headache",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A dull or throbbing pain inside the head.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Staring at screens without breaks gave me a splitting ___.",
+      "clozeDistractors": [
+        "swelling",
+        "sunburn"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'headache'",
+        "correct": [
+          "splitting",
+          "have a"
+        ],
+        "wrong": [
+          "make a",
+          "sweet"
+        ]
+      }
+    },
+    {
+      "word": "stomachache",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Pain or cramping in the belly area.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Eating way too fast left him with a mild ___.",
+      "clozeDistractors": [
+        "fatigue",
+        "headache"
+      ]
+    },
+    {
+      "word": "sore throat",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Scratchy or painful feeling inside the throat when swallowing.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Gargling warm salt water helps calm a ___.",
+      "clozeDistractors": [
+        "earache",
+        "rash"
+      ]
+    },
+    {
+      "word": "cold",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A mild common viral infection causing sniffles and sneezing.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Bundle up and rest if you catch a winter ___.",
+      "clozeDistractors": [
+        "fever",
+        "fatigue"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'cold'",
+        "correct": [
+          "catch a",
+          "common"
+        ],
+        "wrong": [
+          "cook a",
+          "tall"
+        ]
+      }
+    },
+    {
+      "word": "flu",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A stronger viral illness causing fever, body aches, and fatigue.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She stayed home for five days recovering from the ___.",
+      "clozeDistractors": [
+        "headache",
+        "sprain"
+      ]
+    },
+    {
+      "word": "allergy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An immune overreaction to harmless triggers like pollen or nuts.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Always mention a severe peanut ___ at restaurants.",
+      "clozeDistractors": [
+        "cold",
+        "stomachache"
+      ],
+      "wordFormation": {
+        "root": "ALLERGY",
+        "sentence": "He is mildly ___ to cat fur.",
+        "answer": "allergic"
+      }
+    },
+    {
+      "word": "rash",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An itchy patch of red spots or bumps on the skin.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Poison ivy left an itchy red ___ on his arm.",
+      "clozeDistractors": [
+        "bruise",
+        "nausea"
+      ]
+    },
+    {
+      "word": "bruise",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A purple-blue mark on skin after a bump or knock.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A tiny ___ appeared where he bumped the table.",
+      "clozeDistractors": [
+        "nausea",
+        "chills"
+      ]
+    },
+    {
+      "word": "swelling",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Puffy enlargement of tissue after an injury or sprain.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An ice pack quickly reduced the ___ around her ankle.",
+      "clozeDistractors": [
+        "toothache",
+        "fever"
+      ],
+      "wordFormation": {
+        "root": "SWELL",
+        "sentence": "Her sprained wrist looked visibly ___.",
+        "answer": "swollen"
+      }
+    },
+    {
+      "word": "dizzy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling lightheaded as if the room is spinning.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Standing up too quickly can make you feel briefly ___.",
+      "clozeDistractors": [
+        "sprain",
+        "sore throat"
+      ],
+      "wordFormation": {
+        "root": "DIZZY",
+        "sentence": "Sit down immediately if you feel sudden ___.",
+        "answer": "dizziness"
+      }
+    },
+    {
+      "word": "nausea",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An uneasy sick feeling in the stomach.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ginger tea is famous for easing mild ___.",
+      "clozeDistractors": [
+        "sneeze",
+        "bruise"
+      ],
+      "wordFormation": {
+        "root": "NAUSEA",
+        "sentence": "Winding mountain roads make him feel ___.",
+        "answer": "nauseous"
+      }
+    },
+    {
+      "word": "fatigue",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Deep lingering physical or mental exhaustion.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Skipping sleep all week led to heavy daytime ___.",
+      "clozeDistractors": [
+        "sore throat",
+        "toothache"
+      ]
+    },
+    {
+      "word": "chills",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Sudden shivering sensations of coldness, often with a fever.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She pulled on two blankets when the ___ began.",
+      "clozeDistractors": [
+        "allergy",
+        "cough"
+      ]
+    },
+    {
+      "word": "toothache",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A sharp or throbbing ache inside a tooth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Call the dentist right away for a persistent ___.",
+      "clozeDistractors": [
+        "swelling",
+        "cold"
+      ]
+    },
+    {
+      "word": "earache",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Pain inside the ear, often from infection or cabin pressure.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Chewing gum during landing helped prevent an ___.",
+      "clozeDistractors": [
+        "fatigue",
+        "swelling"
+      ]
+    },
+    {
+      "word": "sunburn",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Red painful skin damaged by too much direct sunlight.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Skipping sunscreen at noon caused a nasty ___.",
+      "clozeDistractors": [
+        "earache",
+        "toothache"
+      ]
+    },
+    {
+      "word": "sprain",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A painful stretch or tear of ligaments around a joint.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Rest and ice heal a mild ankle ___ within two weeks.",
+      "clozeDistractors": [
+        "cough",
+        "sneeze"
+      ]
+    }
+  ]
+}

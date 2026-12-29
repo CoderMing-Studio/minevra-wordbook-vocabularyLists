@@ -1,0 +1,280 @@
+{
+  "id": "health_fitness",
+  "title": "Fitness, Nutrition & Sleep",
+  "subtitle": "Healthy habits, exercise science, and rest",
+  "level": "B1–B2",
+  "illustration": "health_body",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "metabolism",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The chemical process by which your body turns food into energy.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Regular strength training supports a healthy ___.",
+      "clozeDistractors": [
+        "carbohydrate",
+        "vitamin"
+      ]
+    },
+    {
+      "word": "protein",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Essential nutrient that builds and repairs muscles and tissues.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Eggs, lentils, and fish are rich sources of ___.",
+      "clozeDistractors": [
+        "hydration",
+        "stamina"
+      ]
+    },
+    {
+      "word": "carbohydrate",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Energy-providing nutrient found in oats, fruit, and whole grains.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Runners eat complex ___s the evening before a race.",
+      "clozeDistractors": [
+        "stamina",
+        "insomnia"
+      ]
+    },
+    {
+      "word": "vitamin",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Vital micronutrient needed in small amounts for immunity and growth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Citrus fruits are packed with natural ___ C.",
+      "clozeDistractors": [
+        "warm-up",
+        "well-being"
+      ]
+    },
+    {
+      "word": "mineral",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Inorganic nutrient like iron, calcium, or magnesium essential for health.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Leafy greens provide iron and other key ___s.",
+      "clozeDistractors": [
+        "circadian",
+        "vitamin"
+      ]
+    },
+    {
+      "word": "hydration",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Keeping enough water in your body to function smoothly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Proper ___ prevents afternoon headaches and fatigue.",
+      "clozeDistractors": [
+        "supplement",
+        "flexibility"
+      ],
+      "wordFormation": {
+        "root": "HYDRATION",
+        "sentence": "Stay well ___ during hot summer runs.",
+        "answer": "hydrated"
+      }
+    },
+    {
+      "word": "calorie",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A unit measuring the energy supplied by food.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Whole nuts are nutrient-dense and rich in healthy ___s.",
+      "clozeDistractors": [
+        "metabolism",
+        "circadian"
+      ]
+    },
+    {
+      "word": "endurance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The ability to sustain physical effort over a long period.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Long slow jogs steadily build aerobic ___.",
+      "clozeDistractors": [
+        "vitamin",
+        "nutrition"
+      ],
+      "wordFormation": {
+        "root": "ENDURE",
+        "sentence": "Marathoners train for months to ___ 42 kilometers.",
+        "answer": "endure"
+      }
+    },
+    {
+      "word": "stamina",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Lasting physical and mental staying power without tiring fast.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Swimming laps three times a week boosted her ___.",
+      "clozeDistractors": [
+        "calorie",
+        "mineral"
+      ]
+    },
+    {
+      "word": "flexibility",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The ease with which joints and muscles move through full range.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ten minutes of daily yoga improves hip ___.",
+      "clozeDistractors": [
+        "cardio",
+        "insomnia"
+      ],
+      "wordFormation": {
+        "root": "FLEXIBILITY",
+        "sentence": "Daily stretching keeps your back ___.",
+        "answer": "flexible"
+      }
+    },
+    {
+      "word": "cardio",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Heart-pumping aerobic exercise like cycling, swimming, or running.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Thirty minutes of brisk ___ lifts mood immediately.",
+      "clozeDistractors": [
+        "insomnia",
+        "balanced"
+      ]
+    },
+    {
+      "word": "warm-up",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Light gentle movements preparing muscles before intense exercise.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Never skip a five-minute ___ before sprinting.",
+      "clozeDistractors": [
+        "sedentary",
+        "metabolism"
+      ]
+    },
+    {
+      "word": "stretch",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To gently lengthen muscles to improve mobility and prevent stiffness.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Take a minute to ___ your shoulders between study blocks.",
+      "clozeDistractors": [
+        "nutrition",
+        "hydration"
+      ]
+    },
+    {
+      "word": "insomnia",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Ongoing difficulty falling asleep or staying asleep through the night.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Late-night caffeine often triggers frustrating ___.",
+      "clozeDistractors": [
+        "carbohydrate",
+        "cardio"
+      ]
+    },
+    {
+      "word": "circadian",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Relating to the body's natural 24-hour sleep-wake clock.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Morning sunlight helps reset your ___ rhythm.",
+      "clozeDistractors": [
+        "hydration",
+        "sedentary"
+      ]
+    },
+    {
+      "word": "balanced",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Combining the right variety and amounts of healthy foods.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A ___ plate includes colorful vegetables, grains, and protein.",
+      "clozeDistractors": [
+        "stamina",
+        "protein"
+      ]
+    },
+    {
+      "word": "sedentary",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Involving too much sitting and very little physical movement.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Short hourly walks break up a ___ office day.",
+      "clozeDistractors": [
+        "warm-up",
+        "calorie"
+      ],
+      "oddOneOut": {
+        "words": [
+          "sedentary",
+          "inactive",
+          "stationary",
+          "active"
+        ],
+        "odd": "active",
+        "reason": "'Active' means moving regularly."
+      }
+    },
+    {
+      "word": "supplement",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A concentrated nutrient taken alongside regular meals.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Many people take a vitamin D ___ in dark winters.",
+      "clozeDistractors": [
+        "circadian",
+        "warm-up"
+      ]
+    },
+    {
+      "word": "well-being",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An overall state of feeling physically healthy and emotionally steady.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Time outdoors in nature supports everyday ___.",
+      "clozeDistractors": [
+        "supplement",
+        "sedentary"
+      ]
+    },
+    {
+      "word": "nutrition",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The nourishment your body gets from wholesome food.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Good ___ fuels both focus and athletic performance.",
+      "clozeDistractors": [
+        "protein",
+        "carbohydrate"
+      ],
+      "wordFormation": {
+        "root": "NUTRITION",
+        "sentence": "Oats and berries make a ___ breakfast.",
+        "answer": "nutritious"
+      }
+    }
+  ]
+}

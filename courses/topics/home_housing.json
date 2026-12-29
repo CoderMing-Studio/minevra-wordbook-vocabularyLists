@@ -1,0 +1,312 @@
+{
+  "id": "home_housing",
+  "title": "Housing, Renting & Maintenance",
+  "subtitle": "Leases, mortgages, repairs, and finding a home",
+  "level": "B1–B2",
+  "illustration": "home_living",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "landlord",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The owner who rents out a house or apartment.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We called the ___ as soon as the heating stopped.",
+      "clozeDistractors": [
+        "lease",
+        "deposit"
+      ]
+    },
+    {
+      "word": "tenant",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person who pays rent to live in someone else's property.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every ___ must give thirty days' notice before moving.",
+      "clozeDistractors": [
+        "mortgage",
+        "apartment"
+      ]
+    },
+    {
+      "word": "lease",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A legal written contract setting the terms of renting.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Read every page before you sign a one-year ___.",
+      "clozeDistractors": [
+        "apartment",
+        "plumber"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'lease'",
+        "correct": [
+          "sign a",
+          "renew a"
+        ],
+        "wrong": [
+          "cook a",
+          "peel"
+        ]
+      }
+    },
+    {
+      "word": "deposit",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Refundable upfront money held against potential damage.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They got their full security ___ back after moving out.",
+      "clozeDistractors": [
+        "renovate",
+        "spacious"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'deposit'",
+        "correct": [
+          "security",
+          "pay a"
+        ],
+        "wrong": [
+          "crispy",
+          "loud"
+        ]
+      }
+    },
+    {
+      "word": "rent",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Regular monthly payment made to live in a property.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Utility bills are included in our monthly ___.",
+      "clozeDistractors": [
+        "electrician",
+        "deposit"
+      ]
+    },
+    {
+      "word": "mortgage",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A long-term bank loan used to purchase a home.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They compared three banks to find the lowest ___ rate.",
+      "clozeDistractors": [
+        "maintenance",
+        "flatmate"
+      ]
+    },
+    {
+      "word": "utilities",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Essential home services such as water, electricity, and gas.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Remember to budget for winter heating and ___.",
+      "clozeDistractors": [
+        "landlord",
+        "electrician"
+      ]
+    },
+    {
+      "word": "suburb",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A quieter residential district outside the busy city center.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Many families move to a leafy ___ for larger yards.",
+      "clozeDistractors": [
+        "deposit",
+        "cramped"
+      ],
+      "wordFormation": {
+        "root": "SUBURB",
+        "sentence": "They chose a peaceful ___ neighborhood.",
+        "answer": "suburban"
+      }
+    },
+    {
+      "word": "apartment",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A self-contained living unit inside a larger building.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Their bright third-floor ___ overlooks the park.",
+      "clozeDistractors": [
+        "utilities",
+        "rent"
+      ]
+    },
+    {
+      "word": "flatmate",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person sharing an apartment and living costs with you.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "My ___ and I rotate cleaning the kitchen weekly.",
+      "clozeDistractors": [
+        "evict",
+        "plumber"
+      ]
+    },
+    {
+      "word": "evict",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To legally require a tenant to leave a rented property.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The owner cannot ___ anyone without proper legal notice.",
+      "clozeDistractors": [
+        "plumber",
+        "insulation"
+      ],
+      "wordFormation": {
+        "root": "EVICT",
+        "sentence": "The court paused the ___ order.",
+        "answer": "eviction"
+      }
+    },
+    {
+      "word": "renovate",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To repair and modernize an older home or room.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They plan to ___ the old kitchen this autumn.",
+      "clozeDistractors": [
+        "furnish",
+        "landlord"
+      ],
+      "wordFormation": {
+        "root": "RENOVATE",
+        "sentence": "The bathroom ___ took three weeks.",
+        "answer": "renovation"
+      }
+    },
+    {
+      "word": "leak",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Water escaping through a tiny crack or loose pipe.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A bucket caught the slow ___ under the sink.",
+      "clozeDistractors": [
+        "cramped",
+        "mortgage"
+      ]
+    },
+    {
+      "word": "plumber",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A skilled tradesperson who installs and repairs water pipes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ fixed the dripping faucet in twenty minutes.",
+      "clozeDistractors": [
+        "lease",
+        "evict"
+      ]
+    },
+    {
+      "word": "electrician",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A certified specialist who installs and repairs electrical wiring.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Call a licensed ___ before changing ceiling fixtures.",
+      "clozeDistractors": [
+        "mortgage",
+        "furnish"
+      ]
+    },
+    {
+      "word": "insulation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Material in walls or roofs that keeps heat inside during winter.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Better attic ___ cut their heating bill in half.",
+      "clozeDistractors": [
+        "apartment",
+        "tenant"
+      ],
+      "wordFormation": {
+        "root": "INSULATE",
+        "sentence": "Thick glass helps ___ against street noise.",
+        "answer": "insulate"
+      }
+    },
+    {
+      "word": "furnish",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To equip a home with furniture and fittings.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We rented a fully ___ed flat for the semester.",
+      "clozeDistractors": [
+        "renovate",
+        "utilities"
+      ],
+      "wordFormation": {
+        "root": "FURNISH",
+        "sentence": "The studio came completely ___.",
+        "answer": "furnished"
+      }
+    },
+    {
+      "word": "maintenance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Regular upkeep needed to keep a building in safe condition.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Yearly roof ___ prevents costly winter leaks.",
+      "clozeDistractors": [
+        "electrician",
+        "renovate"
+      ],
+      "wordFormation": {
+        "root": "MAINTAIN",
+        "sentence": "Good owners ___ their buildings carefully.",
+        "answer": "maintain"
+      }
+    },
+    {
+      "word": "spacious",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having generous open room to move comfortably.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "High ceilings made the living room feel bright and ___.",
+      "clozeDistractors": [
+        "maintenance",
+        "furnish"
+      ],
+      "oddOneOut": {
+        "words": [
+          "spacious",
+          "airy",
+          "roomy",
+          "cramped"
+        ],
+        "odd": "cramped",
+        "reason": "'Cramped' means tight and lacking space."
+      }
+    },
+    {
+      "word": "cramped",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Uncomfortably small and crowded with too little space.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Four suitcases made the tiny hallway feel ___.",
+      "clozeDistractors": [
+        "tenant",
+        "lease"
+      ]
+    }
+  ]
+}

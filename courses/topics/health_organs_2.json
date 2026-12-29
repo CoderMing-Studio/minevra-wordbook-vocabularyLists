@@ -1,0 +1,178 @@
+{
+  "id": "health_organs_2",
+  "title": "Internal Organs & Anatomy 2",
+  "subtitle": "Vital internal organs and skeletal structure",
+  "level": "B1–B2",
+  "illustration": "health_body",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "heart",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The muscular organ that pumps blood throughout the body.",
+      "visualKey": "heart",
+      "visualOnly": false,
+      "clozeSentence": "Cardio exercise keeps your ___ strong and steady.",
+      "clozeDistractors": [
+        "lungs",
+        "stomach"
+      ]
+    },
+    {
+      "word": "brain",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The command organ inside your skull controlling thought and movement.",
+      "visualKey": "brain",
+      "visualOnly": false,
+      "clozeSentence": "Deep sleep helps your ___ consolidate new memories.",
+      "clozeDistractors": [
+        "muscle",
+        "kidney"
+      ]
+    },
+    {
+      "word": "lungs",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The pair of spongy chest organs that bring oxygen into your blood.",
+      "visualKey": "lungs",
+      "visualOnly": false,
+      "clozeSentence": "Mountain air felt crisp filling our ___.",
+      "clozeDistractors": [
+        "kidney",
+        "nerve"
+      ]
+    },
+    {
+      "word": "stomach",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The digestive pouch that breaks down food you eat.",
+      "visualKey": "stomach",
+      "visualOnly": false,
+      "clozeSentence": "Never take strong painkillers on an empty ___.",
+      "clozeDistractors": [
+        "vein",
+        "muscle"
+      ]
+    },
+    {
+      "word": "bone",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Hard white living tissue forming the body's internal framework.",
+      "visualKey": "bone",
+      "visualOnly": false,
+      "clozeSentence": "Calcium and vitamin D help keep every ___ dense.",
+      "clozeDistractors": [
+        "heart",
+        "rib"
+      ]
+    },
+    {
+      "word": "muscle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Fibrous tissue that contracts to produce movement and strength.",
+      "visualKey": "muscle",
+      "visualOnly": false,
+      "clozeSentence": "Warming up protects every ___ before heavy lifting.",
+      "clozeDistractors": [
+        "stomach",
+        "brain"
+      ]
+    },
+    {
+      "word": "spine",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The column of linked vertebrae supporting the back.",
+      "visualKey": "spine",
+      "visualOnly": false,
+      "clozeSentence": "An ergonomic chair keeps your ___ aligned.",
+      "clozeDistractors": [
+        "liver",
+        "rib"
+      ]
+    },
+    {
+      "word": "liver",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Large vital organ that filters blood and supports metabolism.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Drinking plenty of water supports healthy ___ function.",
+      "clozeDistractors": [
+        "rib",
+        "artery"
+      ]
+    },
+    {
+      "word": "kidney",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Bean-shaped organ that filters waste from blood to maintain fluid balance.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Each ___ filters gallons of blood every single day.",
+      "clozeDistractors": [
+        "nerve",
+        "stomach"
+      ]
+    },
+    {
+      "word": "skeleton",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The complete set of 206 bones supporting the human body.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The biology lab displayed a life-size model ___.",
+      "clozeDistractors": [
+        "lungs",
+        "kidney"
+      ]
+    },
+    {
+      "word": "rib",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Curved chest bone forming a protective cage around heart and lungs.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The sturdy ___ cage shields your vital organs.",
+      "clozeDistractors": [
+        "muscle",
+        "heart"
+      ]
+    },
+    {
+      "word": "vein",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Blood vessel carrying blood back toward the heart.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Nurses gently check a ___ before drawing a blood sample.",
+      "clozeDistractors": [
+        "kidney",
+        "muscle"
+      ]
+    },
+    {
+      "word": "artery",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Strong blood vessel carrying oxygen-rich blood away from the heart.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Regular walking helps keep every ___ flexible.",
+      "clozeDistractors": [
+        "vein",
+        "rib"
+      ]
+    },
+    {
+      "word": "nerve",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Microscopic fiber transmitting electrical signals between brain and body.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A pinched ___ in the neck can cause tingling.",
+      "clozeDistractors": [
+        "brain",
+        "lungs"
+      ]
+    }
+  ]
+}

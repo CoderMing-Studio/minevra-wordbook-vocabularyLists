@@ -1,0 +1,285 @@
+{
+  "id": "health_clinical",
+  "title": "Clinical & Medical Terminology",
+  "subtitle": "Precision C1–C2 vocabulary for healthcare and science",
+  "level": "C1–C2",
+  "illustration": "health_body",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "chronic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Developing slowly and persisting over a long period of time.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Regular monitoring keeps ___ conditions well managed.",
+      "clozeDistractors": [
+        "benign",
+        "malignant"
+      ],
+      "oddOneOut": {
+        "words": [
+          "chronic",
+          "persistent",
+          "long-term",
+          "acute"
+        ],
+        "odd": "acute",
+        "reason": "'Acute' means sudden and severe rather than long-lasting."
+      }
+    },
+    {
+      "word": "acute",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Sudden, sharp, and intense in onset.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Patients with ___ chest pain need immediate evaluation.",
+      "clozeDistractors": [
+        "pathogen",
+        "antibiotic"
+      ]
+    },
+    {
+      "word": "benign",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Harmless and non-cancerous; not threatening life.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Everyone exhaled in relief when the scan came back ___.",
+      "clozeDistractors": [
+        "antibiotic",
+        "congenital"
+      ],
+      "oddOneOut": {
+        "words": [
+          "benign",
+          "harmless",
+          "non-invasive",
+          "malignant"
+        ],
+        "odd": "malignant",
+        "reason": "'Malignant' means dangerously spreading."
+      }
+    },
+    {
+      "word": "malignant",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Cancerous and tending to grow aggressively if untreated.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Early screening catches ___ cells when treatment works best.",
+      "clozeDistractors": [
+        "remission",
+        "pathology"
+      ]
+    },
+    {
+      "word": "prognosis",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A doctor's informed forecast of how an illness will progress.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Thanks to swift care, her ___ for full mobility is excellent.",
+      "clozeDistractors": [
+        "dosage",
+        "malignant"
+      ]
+    },
+    {
+      "word": "pathogen",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A microscopic organism such as a virus or bacterium that causes disease.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Handwashing removes most surface ___s quickly.",
+      "clozeDistractors": [
+        "syndrome",
+        "placebo"
+      ]
+    },
+    {
+      "word": "inflammation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The body's protective swelling and redness response to injury.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Cold compresses help reduce joint ___.",
+      "clozeDistractors": [
+        "chronic",
+        "dosage"
+      ],
+      "wordFormation": {
+        "root": "INFLAMMATION",
+        "sentence": "Turmeric has mild anti-___ properties.",
+        "answer": "inflammatory"
+      }
+    },
+    {
+      "word": "immune",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Protected against a particular infection by the body's defenses.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Vaccines train the ___ system to recognize threats fast.",
+      "clozeDistractors": [
+        "malignant",
+        "epidemic"
+      ],
+      "wordFormation": {
+        "root": "IMMUNE",
+        "sentence": "Sleep deprivation weakens natural ___.",
+        "answer": "immunity"
+      }
+    },
+    {
+      "word": "antibiotic",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Medicine that specifically treats bacterial infections, not viruses.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Always finish your full prescribed course of ___s.",
+      "clozeDistractors": [
+        "inflammation",
+        "prognosis"
+      ]
+    },
+    {
+      "word": "placebo",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An inactive control treatment used in clinical trials for comparison.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Half the volunteers received the new drug and half a ___.",
+      "clozeDistractors": [
+        "biopsy",
+        "congenital"
+      ]
+    },
+    {
+      "word": "biopsy",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Taking a tiny sample of tissue to examine closely under a microscope.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The outpatient ___ took less than fifteen minutes.",
+      "clozeDistractors": [
+        "congenital",
+        "anesthesia"
+      ]
+    },
+    {
+      "word": "remission",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A period when signs and symptoms of a serious disease disappear.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She celebrated five full years in complete ___.",
+      "clozeDistractors": [
+        "symptom",
+        "chronic"
+      ]
+    },
+    {
+      "word": "contagious",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Able to spread easily from one person to another.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Stay home while a respiratory virus is still ___.",
+      "clozeDistractors": [
+        "epidemic",
+        "pathogen"
+      ]
+    },
+    {
+      "word": "congenital",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Present from the time of birth rather than acquired later.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Pediatric specialists repaired the mild ___ heart valve.",
+      "clozeDistractors": [
+        "benign",
+        "biopsy"
+      ]
+    },
+    {
+      "word": "dosage",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The exact measured amount and schedule of a medicine.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Double-check the child's ___ on the pharmacy label.",
+      "clozeDistractors": [
+        "pathogen",
+        "symptom"
+      ]
+    },
+    {
+      "word": "anesthesia",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Controlled temporary loss of pain sensation during surgery.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Modern ___ keeps surgical patients completely comfortable.",
+      "clozeDistractors": [
+        "antibiotic",
+        "acute"
+      ]
+    },
+    {
+      "word": "symptom",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A noticeable physical or mental sign pointing to a health issue.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Keep a brief log of every ___ before your visit.",
+      "clozeDistractors": [
+        "remission",
+        "inflammation"
+      ],
+      "wordFormation": {
+        "root": "SYMPTOM",
+        "sentence": "Some mild infections remain completely a___.",
+        "answer": "symptomatic"
+      }
+    },
+    {
+      "word": "syndrome",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A recognized cluster of symptoms that consistently occur together.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Ergonomic keyboards help prevent carpal tunnel ___.",
+      "clozeDistractors": [
+        "dosage",
+        "remission"
+      ]
+    },
+    {
+      "word": "pathology",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The scientific study of the causes and effects of disease.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ lab delivered the blood test results within hours.",
+      "clozeDistractors": [
+        "syndrome",
+        "symptom"
+      ]
+    },
+    {
+      "word": "epidemic",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A rapid widespread outbreak of disease across a community.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Clean water infrastructure stopped the cholera ___.",
+      "clozeDistractors": [
+        "acute",
+        "benign"
+      ]
+    }
+  ]
+}

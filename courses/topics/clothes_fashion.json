@@ -1,0 +1,265 @@
+{
+  "id": "clothes_fashion",
+  "title": "Fashion Industry & Aesthetics",
+  "subtitle": "Design, runway culture, and sustainable style",
+  "level": "B2–C2",
+  "illustration": "clothes_shopping",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "haute couture",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Exclusive hand-sewn high fashion created by top design houses.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Each ___ gown requires hundreds of hours of hand stitching.",
+      "clozeDistractors": [
+        "silhouette",
+        "ensemble"
+      ]
+    },
+    {
+      "word": "runway",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Long raised stage where models present new fashion collections.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Bold autumn coats debuted on the Paris ___.",
+      "clozeDistractors": [
+        "avant-garde",
+        "sustainable"
+      ]
+    },
+    {
+      "word": "silhouette",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The overall outline and shape of a garment on the body.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Long belted coats created a clean, elongated ___.",
+      "clozeDistractors": [
+        "sustainable",
+        "understated"
+      ]
+    },
+    {
+      "word": "ensemble",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A complete coordinated outfit worn together as one look.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A silk scarf tied her entire monochrome ___ together.",
+      "clozeDistractors": [
+        "chic",
+        "atelier"
+      ]
+    },
+    {
+      "word": "bespoke",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Custom-made from scratch specifically for one client.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The Savile Row tailor crafted a ___ wool suit.",
+      "clozeDistractors": [
+        "accessory",
+        "ensemble"
+      ]
+    },
+    {
+      "word": "avant-garde",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Daringly experimental and pushing beyond conventional style.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Her ___ sculptural hats stole the fashion show.",
+      "clozeDistractors": [
+        "drape",
+        "textile"
+      ]
+    },
+    {
+      "word": "minimalism",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Timeless style built on neutral tones, quality cuts, and simplicity.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Capsule wardrobes embrace quiet ___ over excess.",
+      "clozeDistractors": [
+        "haute couture",
+        "accessory"
+      ]
+    },
+    {
+      "word": "fast fashion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Rapidly mass-produced cheap clothing driven by short trends.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Critics warn that ___ creates massive textile waste.",
+      "clozeDistractors": [
+        "ensemble",
+        "timeless"
+      ]
+    },
+    {
+      "word": "sustainable",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Produced ethically with minimal harm to the planet.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "More young designers now choose ___ organic fabrics.",
+      "clozeDistractors": [
+        "minimalism",
+        "bespoke"
+      ],
+      "wordFormation": {
+        "root": "SUSTAIN",
+        "sentence": "Environmental ___ is reshaping the clothing industry.",
+        "answer": "sustainability"
+      }
+    },
+    {
+      "word": "textile",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Any woven or knitted cloth material.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The museum exhibits rare hand-dyed ___s from across Asia.",
+      "clozeDistractors": [
+        "wardrobe",
+        "understated"
+      ]
+    },
+    {
+      "word": "wardrobe",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person's entire collection of clothing.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A versatile ___ relies on pieces that mix effortlessly.",
+      "clozeDistractors": [
+        "understated",
+        "trendsetter"
+      ]
+    },
+    {
+      "word": "chic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Effortlessly stylish, polished, and refined.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A trench coat and loafers always look timelessly ___.",
+      "clozeDistractors": [
+        "garment",
+        "haute couture"
+      ]
+    },
+    {
+      "word": "flamboyant",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Bold, showy, and attracting immediate attention.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The rock star wore a ___ sequined velvet cape.",
+      "clozeDistractors": [
+        "timeless",
+        "avant-garde"
+      ],
+      "oddOneOut": {
+        "words": [
+          "flamboyant",
+          "ostentatious",
+          "extravagant",
+          "understated"
+        ],
+        "odd": "understated",
+        "reason": "'Understated' is subtle and restrained."
+      }
+    },
+    {
+      "word": "understated",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Subtle, refined, and elegant without being loud.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She favors ___ silver jewelry over bulky pieces.",
+      "clozeDistractors": [
+        "silhouette",
+        "wardrobe"
+      ]
+    },
+    {
+      "word": "accessory",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A finishing accent such as a belt, scarf, or watch.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "One bold ___ can transform a simple black dress.",
+      "clozeDistractors": [
+        "avant-garde",
+        "garment"
+      ]
+    },
+    {
+      "word": "trendsetter",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Someone whose fresh style inspires others to follow.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Street photographers always watch every young ___.",
+      "clozeDistractors": [
+        "sustainable",
+        "runway"
+      ]
+    },
+    {
+      "word": "garment",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A formal or industry term for any single piece of clothing.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Always check the care tag inside each ___.",
+      "clozeDistractors": [
+        "chic",
+        "minimalism"
+      ]
+    },
+    {
+      "word": "drape",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To fall or hang in graceful soft folds of fabric.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Heavy silk tends to ___ smoothly over the shoulders.",
+      "clozeDistractors": [
+        "accessory",
+        "chic"
+      ]
+    },
+    {
+      "word": "atelier",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A designer's creative workshop where garments are handcrafted.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every wedding dress is sewn inside her sunlit ___.",
+      "clozeDistractors": [
+        "drape",
+        "garment"
+      ]
+    },
+    {
+      "word": "timeless",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Remaining stylish and admired across decades.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A crisp white shirt is a truly ___ staple.",
+      "clozeDistractors": [
+        "runway",
+        "silhouette"
+      ]
+    }
+  ]
+}

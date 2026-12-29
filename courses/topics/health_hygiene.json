@@ -1,0 +1,202 @@
+{
+  "id": "health_hygiene",
+  "title": "Personal Care & Hygiene",
+  "subtitle": "Everyday grooming and cleanliness essentials",
+  "level": "A1–B1",
+  "illustration": "health_body",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "toothbrush",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Small bristled brush for cleaning teeth daily.",
+      "visualKey": "toothbrush",
+      "visualOnly": true,
+      "clozeSentence": "Replace your soft ___ every three months.",
+      "clozeDistractors": [
+        "soap",
+        "shampoo"
+      ]
+    },
+    {
+      "word": "toothpaste",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Minty cleaning paste squeezed onto a toothbrush.",
+      "visualKey": "toothpaste",
+      "visualOnly": true,
+      "clozeSentence": "A pea-sized dab of fluoride ___ is all you need.",
+      "clozeDistractors": [
+        "hairbrush",
+        "deodorant"
+      ]
+    },
+    {
+      "word": "soap",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Cleansing bar or liquid that washes away dirt and germs.",
+      "visualKey": "soap",
+      "visualOnly": true,
+      "clozeSentence": "Lather your hands with warm water and ___ for twenty seconds.",
+      "clozeDistractors": [
+        "deodorant",
+        "mirror"
+      ]
+    },
+    {
+      "word": "shampoo",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Liquid cleanser formulated to wash hair and scalp.",
+      "visualKey": "shampoo",
+      "visualOnly": true,
+      "clozeSentence": "Pack travel-sized ___ in your carry-on bag.",
+      "clozeDistractors": [
+        "perfume",
+        "soap"
+      ]
+    },
+    {
+      "word": "comb",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Flat toothed tool for untangling and neatly parting hair.",
+      "visualKey": "comb",
+      "visualOnly": true,
+      "clozeSentence": "He slipped a pocket ___ into his jacket.",
+      "clozeDistractors": [
+        "floss",
+        "deodorant"
+      ]
+    },
+    {
+      "word": "hairbrush",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Bristled brush for smoothing and styling hair.",
+      "visualKey": "hairbrush",
+      "visualOnly": true,
+      "clozeSentence": "Gentle strokes with a wide ___ reduce tangles.",
+      "clozeDistractors": [
+        "toothpaste",
+        "mirror"
+      ]
+    },
+    {
+      "word": "razor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Bladed grooming tool used for shaving.",
+      "visualKey": "razor",
+      "visualOnly": true,
+      "clozeSentence": "Rinse the ___ under warm water after every stroke.",
+      "clozeDistractors": [
+        "comb",
+        "soap"
+      ]
+    },
+    {
+      "word": "sunscreen",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Protective lotion that shields skin from UV sun rays.",
+      "visualKey": "sunscreen",
+      "visualOnly": true,
+      "clozeSentence": "Reapply SPF 50 ___ every two hours at the beach.",
+      "clozeDistractors": [
+        "deodorant",
+        "perfume"
+      ]
+    },
+    {
+      "word": "deodorant",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Daily product that keeps underarms feeling fresh.",
+      "visualKey": "deodorant",
+      "visualOnly": true,
+      "clozeSentence": "Toss a mini ___ stick into your gym bag.",
+      "clozeDistractors": [
+        "perfume",
+        "mirror"
+      ]
+    },
+    {
+      "word": "lotion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Moisturizing cream that keeps dry skin soft and smooth.",
+      "visualKey": "lotion",
+      "visualOnly": true,
+      "clozeSentence": "Cold winter wind calls for rich hand ___.",
+      "clozeDistractors": [
+        "floss",
+        "soap"
+      ]
+    },
+    {
+      "word": "tissue",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Soft disposable paper sheet for blowing your nose.",
+      "visualKey": "tissue",
+      "visualOnly": true,
+      "clozeSentence": "Keep a box of soft ___s on your desk during allergy season.",
+      "clozeDistractors": [
+        "toothpaste",
+        "sunscreen"
+      ]
+    },
+    {
+      "word": "perfume",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Fragrant scented liquid sprayed lightly on skin or clothes.",
+      "visualKey": "perfume",
+      "visualOnly": true,
+      "clozeSentence": "One subtle spritz of citrus ___ lasts all afternoon.",
+      "clozeDistractors": [
+        "comb",
+        "mirror"
+      ]
+    },
+    {
+      "word": "sponge",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Soft porous pad used with soap for bathing or washing.",
+      "visualKey": "sponge",
+      "visualOnly": true,
+      "clozeSentence": "Rinse the bath ___ clean and let it air dry.",
+      "clozeDistractors": [
+        "sunscreen",
+        "soap"
+      ]
+    },
+    {
+      "word": "mirror",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Reflective glass used while brushing teeth or grooming.",
+      "visualKey": "mirror",
+      "visualOnly": true,
+      "clozeSentence": "Wipe the steam off the bathroom ___ after your shower.",
+      "clozeDistractors": [
+        "tissue",
+        "sunscreen"
+      ]
+    },
+    {
+      "word": "floss",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Thin waxed thread used to clean neatly between teeth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Dentists recommend using dental ___ every evening.",
+      "clozeDistractors": [
+        "mirror",
+        "sponge"
+      ]
+    },
+    {
+      "word": "nail clipper",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Small hinged metal tool for trimming fingernails neatly.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Keep a clean ___ in your travel grooming pouch.",
+      "clozeDistractors": [
+        "toothpaste",
+        "soap"
+      ]
+    }
+  ]
+}

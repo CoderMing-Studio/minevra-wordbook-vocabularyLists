@@ -1,0 +1,330 @@
+{
+  "id": "people_friendship",
+  "title": "Friendship & Socializing",
+  "subtitle": "Building connections, hospitality, and social life",
+  "level": "A2–B1",
+  "illustration": "people_relationships",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "acquaintance",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Someone you know slightly, but who is not a close friend.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He isn't a close friend — just a friendly ___ from work.",
+      "clozeDistractors": [
+        "neighbor",
+        "colleague"
+      ],
+      "oddOneOut": {
+        "words": [
+          "acquaintance",
+          "colleague",
+          "neighbor",
+          "stranger"
+        ],
+        "odd": "stranger",
+        "reason": "'Stranger' is someone you have never met at all."
+      }
+    },
+    {
+      "word": "companion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person or pet who spends time or travels with you.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A good travel ___ makes long delays enjoyable.",
+      "clozeDistractors": [
+        "host",
+        "gathering"
+      ]
+    },
+    {
+      "word": "neighbor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Someone who lives right next door or on your street.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Our friendly ___ watered our plants while we traveled.",
+      "clozeDistractors": [
+        "gathering",
+        "hang out"
+      ]
+    },
+    {
+      "word": "colleague",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person you work with in the same team or company.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "I grabbed lunch with a ___ from the design team.",
+      "clozeDistractors": [
+        "trust",
+        "apology"
+      ]
+    },
+    {
+      "word": "classmate",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A fellow student in the same class at school.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She borrowed lecture notes from a helpful ___.",
+      "clozeDistractors": [
+        "get along",
+        "colleague"
+      ]
+    },
+    {
+      "word": "host",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The person who welcomes and takes care of guests.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Our generous ___ made sure every cup stayed full.",
+      "clozeDistractors": [
+        "compliment",
+        "chat"
+      ]
+    },
+    {
+      "word": "guest",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person invited to visit someone's home or event.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Every ___ brought a homemade dish to share.",
+      "clozeDistractors": [
+        "acquaintance",
+        "get along"
+      ]
+    },
+    {
+      "word": "invitation",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A written or spoken request asking someone to attend an event.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We received a lovely ___ to their garden party.",
+      "clozeDistractors": [
+        "colleague",
+        "reunion"
+      ],
+      "wordFormation": {
+        "root": "INVITE",
+        "sentence": "Did you ___ your cousins to dinner?",
+        "answer": "invite"
+      }
+    },
+    {
+      "word": "gathering",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "An informal get-together of friends or family.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They hosted a cozy weekend ___ on the rooftop.",
+      "clozeDistractors": [
+        "guest",
+        "classmate"
+      ]
+    },
+    {
+      "word": "chat",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To talk in a relaxed, friendly, informal way.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We sat by the fountain to ___ for an hour.",
+      "clozeDistractors": [
+        "gossip",
+        "hang out"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'chat'",
+        "correct": [
+          "have a",
+          "friendly"
+        ],
+        "wrong": [
+          "do a",
+          "heavy"
+        ]
+      }
+    },
+    {
+      "word": "gossip",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Casual talk or rumors about other people's private lives.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She prefers meaningful conversations over office ___.",
+      "clozeDistractors": [
+        "hang out",
+        "bond"
+      ]
+    },
+    {
+      "word": "trust",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Firm belief that someone is honest and reliable.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Strong friendships grow slowly on mutual ___.",
+      "clozeDistractors": [
+        "favor",
+        "acquaintance"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'trust'",
+        "correct": [
+          "build",
+          "earn"
+        ],
+        "wrong": [
+          "cook",
+          "borrow"
+        ]
+      }
+    },
+    {
+      "word": "support",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Encouragement and practical help during difficult times.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Thank you for your constant ___ this semester.",
+      "clozeDistractors": [
+        "reunion",
+        "host"
+      ],
+      "wordFormation": {
+        "root": "SUPPORT",
+        "sentence": "He has a wonderfully ___ circle of friends.",
+        "answer": "supportive"
+      }
+    },
+    {
+      "word": "hang out",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To spend relaxed free time together with friends.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Let's ___ at the park after class on Friday.",
+      "clozeDistractors": [
+        "neighbor",
+        "gossip"
+      ]
+    },
+    {
+      "word": "get along",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To have a warm, harmonious relationship with someone.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Surprisingly, the two cats ___ very well.",
+      "clozeDistractors": [
+        "host",
+        "favor"
+      ]
+    },
+    {
+      "word": "bond",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A deep emotional connection tying two people together.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Shared adventures create a lasting ___.",
+      "clozeDistractors": [
+        "gathering",
+        "companion"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'bond'",
+        "correct": [
+          "strong",
+          "close"
+        ],
+        "wrong": [
+          "sour",
+          "tall"
+        ]
+      }
+    },
+    {
+      "word": "favor",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A kind helpful act done willingly for someone else.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Could you do me a quick ___ and feed my fish?",
+      "clozeDistractors": [
+        "trust",
+        "guest"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'favor'",
+        "correct": [
+          "do a",
+          "ask a"
+        ],
+        "wrong": [
+          "make a",
+          "cook a"
+        ]
+      }
+    },
+    {
+      "word": "compliment",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A polite remark praising someone's look or effort.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She beamed after receiving a genuine ___ on her speech.",
+      "clozeDistractors": [
+        "get along",
+        "trust"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'compliment'",
+        "correct": [
+          "pay a",
+          "give a"
+        ],
+        "wrong": [
+          "do a",
+          "spend a"
+        ]
+      }
+    },
+    {
+      "word": "apology",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Words expressing sincere regret for a mistake.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "A prompt, honest ___ heals most misunderstandings.",
+      "clozeDistractors": [
+        "compliment",
+        "favor"
+      ],
+      "wordFormation": {
+        "root": "APOLOGY",
+        "sentence": "He called right away to ___.",
+        "answer": "apologize"
+      }
+    },
+    {
+      "word": "reunion",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A joyful meeting of old friends or relatives after time apart.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Our ten-year high school ___ felt like no time had passed.",
+      "clozeDistractors": [
+        "companion",
+        "neighbor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "id": "clothes_shopping_stores",
+  "title": "Shopping, Prices & Stores",
+  "subtitle": "Everyday retail, deals, returns, and store vocabulary",
+  "level": "A1–B1",
+  "illustration": "clothes_shopping",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "receipt",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Printed or digital proof of purchase showing what you paid.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Always keep the ___ in case you need to exchange it.",
+      "clozeDistractors": [
+        "bargain",
+        "refund"
+      ]
+    },
+    {
+      "word": "discount",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A reduction off the usual selling price.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Students get a fifteen percent ___ with their ID.",
+      "clozeDistractors": [
+        "fitting room",
+        "price tag"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'discount'",
+        "correct": [
+          "get a",
+          "offer a"
+        ],
+        "wrong": [
+          "eat a",
+          "sleep"
+        ]
+      }
+    },
+    {
+      "word": "bargain",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Something bought for much less than its true value.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Finding a wool coat for thirty dollars was a real ___.",
+      "clozeDistractors": [
+        "price tag",
+        "trolley"
+      ]
+    },
+    {
+      "word": "refund",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Money returned to a buyer who brings an item back.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "They issued a full ___ for the damaged package.",
+      "clozeDistractors": [
+        "mall",
+        "brand"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'refund'",
+        "correct": [
+          "full",
+          "ask for a"
+        ],
+        "wrong": [
+          "tall",
+          "cook"
+        ]
+      }
+    },
+    {
+      "word": "exchange",
+      "partOfSpeech": "verb",
+      "simpleDefinition": "To swap a purchased item for a different size or color.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Can I ___ this medium sweater for a large?",
+      "clozeDistractors": [
+        "affordable",
+        "refund"
+      ]
+    },
+    {
+      "word": "fitting room",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Private booth inside a store where you try clothes on.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She took three pairs of jeans into the ___.",
+      "clozeDistractors": [
+        "sold out",
+        "warranty"
+      ]
+    },
+    {
+      "word": "cashier",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The store staff member who scans items and takes payment.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The friendly ___ folded the shirt neatly into a bag.",
+      "clozeDistractors": [
+        "receipt",
+        "affordable"
+      ]
+    },
+    {
+      "word": "checkout",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "The counter or online page where you pay for your items.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The express ___ lane moves much faster.",
+      "clozeDistractors": [
+        "refund",
+        "customer"
+      ]
+    },
+    {
+      "word": "price tag",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Small label attached to an item showing its cost.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Check the ___ before placing it in your basket.",
+      "clozeDistractors": [
+        "cashier",
+        "exchange"
+      ]
+    },
+    {
+      "word": "warranty",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Written promise to repair or replace a faulty product.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The headphones include a two-year manufacturer ___.",
+      "clozeDistractors": [
+        "boutique",
+        "trolley"
+      ]
+    },
+    {
+      "word": "boutique",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A small stylish independent shop selling curated goods.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "We discovered a charming shoe ___ down a quiet lane.",
+      "clozeDistractors": [
+        "trolley",
+        "overpriced"
+      ]
+    },
+    {
+      "word": "mall",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A large indoor complex housing dozens of retail stores.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The shopping ___ stays open late on weekends.",
+      "clozeDistractors": [
+        "in stock",
+        "receipt"
+      ]
+    },
+    {
+      "word": "aisle",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A long walkway between shelves inside a store.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "You'll find winter gloves down the third ___.",
+      "clozeDistractors": [
+        "customer",
+        "fitting room"
+      ]
+    },
+    {
+      "word": "trolley",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A wheeled metal cart pushed around a supermarket.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Grab a ___ at the entrance if we're buying groceries.",
+      "clozeDistractors": [
+        "bargain",
+        "boutique"
+      ]
+    },
+    {
+      "word": "affordable",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Reasonably priced and easy for most budgets to manage.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Good design should be both durable and ___.",
+      "clozeDistractors": [
+        "fitting room",
+        "in stock"
+      ],
+      "oddOneOut": {
+        "words": [
+          "affordable",
+          "reasonable",
+          "budget-friendly",
+          "overpriced"
+        ],
+        "odd": "overpriced",
+        "reason": "'Overpriced' means far too expensive."
+      }
+    },
+    {
+      "word": "overpriced",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Costing far more than an item is genuinely worth.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Airport bottled water is notoriously ___.",
+      "clozeDistractors": [
+        "price tag",
+        "discount"
+      ]
+    },
+    {
+      "word": "in stock",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "Currently available in the store to buy right away.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Luckily, the navy sneakers are back ___.",
+      "clozeDistractors": [
+        "mall",
+        "cashier"
+      ]
+    },
+    {
+      "word": "sold out",
+      "partOfSpeech": "phrase",
+      "simpleDefinition": "Completely bought up with zero items left.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "All concert hoodies were ___ within an hour.",
+      "clozeDistractors": [
+        "affordable",
+        "mall"
+      ]
+    },
+    {
+      "word": "brand",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A recognizable company name and identity behind a product.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She prefers a local sustainable sneaker ___.",
+      "clozeDistractors": [
+        "sold out",
+        "in stock"
+      ]
+    },
+    {
+      "word": "customer",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person who buys goods or services from a shop.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Warm ___ service turns first-time buyers into regulars.",
+      "clozeDistractors": [
+        "discount",
+        "bargain"
+      ]
+    }
+  ]
+}

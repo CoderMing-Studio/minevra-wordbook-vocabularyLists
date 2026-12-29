@@ -1,0 +1,226 @@
+{
+  "id": "people_appearance_1",
+  "title": "Physical Appearance 1",
+  "subtitle": "Visual features, hair styles, and basic descriptions",
+  "level": "A1–A2",
+  "illustration": "people_relationships",
+  "visualMode": true,
+  "words": [
+    {
+      "word": "glasses",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Lenses worn in a frame over the eyes to see clearly.",
+      "visualKey": "glasses",
+      "visualOnly": true,
+      "clozeSentence": "He puts on his reading ___ every evening.",
+      "clozeDistractors": [
+        "mustache",
+        "curly"
+      ]
+    },
+    {
+      "word": "beard",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Hair growing on the chin and lower cheeks.",
+      "visualKey": "beard",
+      "visualOnly": true,
+      "clozeSentence": "He trimmed his dark ___ before the wedding.",
+      "clozeDistractors": [
+        "bald",
+        "brunette"
+      ]
+    },
+    {
+      "word": "mustache",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Hair growing on the upper lip.",
+      "visualKey": "mustache",
+      "visualOnly": true,
+      "clozeSentence": "The vintage actor was famous for his neat ___.",
+      "clozeDistractors": [
+        "brunette",
+        "young"
+      ]
+    },
+    {
+      "word": "curly",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Hair shaped in bouncy rings and spirals.",
+      "visualKey": "curly",
+      "visualOnly": true,
+      "clozeSentence": "She has thick ___ dark hair.",
+      "clozeDistractors": [
+        "tall",
+        "glasses"
+      ]
+    },
+    {
+      "word": "straight",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Hair that hangs smoothly without waves or curls.",
+      "visualKey": "straight",
+      "visualOnly": true,
+      "clozeSentence": "Her long ___ hair shone in the sunlight.",
+      "clozeDistractors": [
+        "elderly",
+        "freckles"
+      ]
+    },
+    {
+      "word": "bald",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having no hair on the top of the head.",
+      "visualKey": "bald",
+      "visualOnly": true,
+      "clozeSentence": "My grandfather has been ___ since his thirties.",
+      "clozeDistractors": [
+        "wrinkles",
+        "tall"
+      ]
+    },
+    {
+      "word": "freckles",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Small light-brown spots on skin, especially across the nose.",
+      "visualKey": "freckles",
+      "visualOnly": true,
+      "clozeSentence": "Summer sun always brings out her ___.",
+      "clozeDistractors": [
+        "mustache",
+        "muscular"
+      ]
+    },
+    {
+      "word": "blonde",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having pale yellow or golden-colored hair.",
+      "visualKey": "blonde",
+      "visualOnly": true,
+      "clozeSentence": "The ___ boy waved from the front row.",
+      "clozeDistractors": [
+        "bald",
+        "curly"
+      ]
+    },
+    {
+      "word": "brunette",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A person with rich dark-brown hair.",
+      "visualKey": "brunette",
+      "visualOnly": true,
+      "clozeSentence": "The smiling ___ waved from across the cafe.",
+      "clozeDistractors": [
+        "smile",
+        "short"
+      ]
+    },
+    {
+      "word": "smile",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "A warm curved expression of the mouth showing happiness.",
+      "visualKey": "smile",
+      "visualOnly": true,
+      "clozeSentence": "Her bright ___ immediately put everyone at ease.",
+      "clozeDistractors": [
+        "short",
+        "elderly"
+      ]
+    },
+    {
+      "word": "ponytail",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Long hair tied neatly back behind the head.",
+      "visualKey": "ponytail",
+      "visualOnly": true,
+      "clozeSentence": "She pulled her hair into a high ___ before jogging.",
+      "clozeDistractors": [
+        "slim",
+        "beard"
+      ]
+    },
+    {
+      "word": "tall",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having greater than average height.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Being ___ makes reaching the top shelf effortless.",
+      "clozeDistractors": [
+        "glasses",
+        "freckles"
+      ]
+    },
+    {
+      "word": "short",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having smaller than average height.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ stool helped him reach the kitchen counter.",
+      "clozeDistractors": [
+        "curly",
+        "tall"
+      ]
+    },
+    {
+      "word": "young",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having lived for only a short time; not old.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She was remarkably ___ when she wrote her first book.",
+      "clozeDistractors": [
+        "freckles",
+        "wrinkles"
+      ]
+    },
+    {
+      "word": "elderly",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Polite way to describe an older person.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He offered his seat on the bus to an ___ woman.",
+      "clozeDistractors": [
+        "smile",
+        "straight"
+      ]
+    },
+    {
+      "word": "slim",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Gracefully thin and trim in build.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Regular swimming kept him fit and ___.",
+      "clozeDistractors": [
+        "short",
+        "smile"
+      ]
+    },
+    {
+      "word": "muscular",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Having strong, well-developed muscles.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Years of rowing gave her ___ shoulders.",
+      "clozeDistractors": [
+        "slim",
+        "elderly"
+      ]
+    },
+    {
+      "word": "wrinkles",
+      "partOfSpeech": "noun",
+      "simpleDefinition": "Fine lines on the skin that develop with age and smiling.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Laugh ___ crinkled softly around his eyes.",
+      "clozeDistractors": [
+        "beard",
+        "mustache"
+      ]
+    }
+  ]
+}

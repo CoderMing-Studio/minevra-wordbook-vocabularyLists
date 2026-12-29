@@ -1,0 +1,382 @@
+{
+  "id": "emotions_complex_3",
+  "title": "Complex & Nuanced Emotions 3",
+  "subtitle": "Subtle emotional shades for fluent expression",
+  "level": "B2–C1",
+  "illustration": "emotions_moods",
+  "visualMode": false,
+  "words": [
+    {
+      "word": "furious",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Intensely angry; far stronger than irritated.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She was ___ when she discovered her bike had been stolen.",
+      "clozeDistractors": [
+        "ecstatic",
+        "miserable"
+      ],
+      "wordFormation": {
+        "root": "FURIOUS",
+        "sentence": "He typed ___ to finish before midnight.",
+        "answer": "furiously"
+      },
+      "oddOneOut": {
+        "words": [
+          "furious",
+          "livid",
+          "enraged",
+          "delighted"
+        ],
+        "odd": "delighted",
+        "reason": "'Delighted' means very happy."
+      },
+      "shades": [
+        "irritated",
+        "angry",
+        "furious"
+      ]
+    },
+    {
+      "word": "gloomy",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Dark, bleak, and making you feel hopeless.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The ___ November sky made everyone stay indoors.",
+      "clozeDistractors": [
+        "nostalgic",
+        "content"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'gloomy'",
+        "correct": [
+          "mood",
+          "forecast"
+        ],
+        "wrong": [
+          "laughter",
+          "sunbeam"
+        ]
+      }
+    },
+    {
+      "word": "ecstatic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Overwhelmed with intense happiness and joy.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The fans went ___ when the winning goal hit the net.",
+      "clozeDistractors": [
+        "content",
+        "skeptical"
+      ],
+      "oddOneOut": {
+        "words": [
+          "ecstatic",
+          "elated",
+          "overjoyed",
+          "miserable"
+        ],
+        "odd": "miserable",
+        "reason": "'Miserable' means deeply unhappy."
+      }
+    },
+    {
+      "word": "miserable",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Extremely unhappy, uncomfortable, or wretched.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Walking home in freezing rain left us feeling ___.",
+      "clozeDistractors": [
+        "exhilarated",
+        "serene"
+      ],
+      "wordFormation": {
+        "root": "MISERABLE",
+        "sentence": "The delay caused unnecessary ___.",
+        "answer": "misery"
+      }
+    },
+    {
+      "word": "overwhelmed",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling buried under too much emotion or work to cope.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "With four exams in two days, she felt completely ___.",
+      "clozeDistractors": [
+        "sentimental",
+        "miserable"
+      ],
+      "wordFormation": {
+        "root": "OVERWHELM",
+        "sentence": "The response to the fundraiser was ___.",
+        "answer": "overwhelming"
+      }
+    },
+    {
+      "word": "nostalgic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling a bittersweet longing for happy past memories.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Old childhood songs always make me feel ___.",
+      "clozeDistractors": [
+        "empathetic",
+        "indifferent"
+      ],
+      "wordFormation": {
+        "root": "NOSTALGIC",
+        "sentence": "Looking at old photos sparked warm ___.",
+        "answer": "nostalgia"
+      }
+    },
+    {
+      "word": "resentful",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Feeling quiet bitterness about perceived unfairness.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He grew ___ after doing extra work without credit.",
+      "clozeDistractors": [
+        "furious",
+        "sentimental"
+      ],
+      "wordFormation": {
+        "root": "RESENT",
+        "sentence": "Silent ___ slowly poisoned the partnership.",
+        "answer": "resentment"
+      }
+    },
+    {
+      "word": "apprehensive",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Anxious and cautious about something about to happen.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She felt ___ before her very first solo flight.",
+      "clozeDistractors": [
+        "miserable",
+        "restless"
+      ],
+      "wordFormation": {
+        "root": "APPREHENSIVE",
+        "sentence": "He entered the room with slight ___.",
+        "answer": "apprehension"
+      }
+    },
+    {
+      "word": "content",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Peacefully satisfied with what you have right now.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Sitting by the fireplace with tea, he felt wholly ___.",
+      "clozeDistractors": [
+        "resentful",
+        "overwhelmed"
+      ],
+      "wordFormation": {
+        "root": "CONTENT",
+        "sentence": "True ___ rarely comes from chasing more possessions.",
+        "answer": "contentment"
+      }
+    },
+    {
+      "word": "indifferent",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Showing zero interest, care, or emotional reaction.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "He seemed oddly ___ to whether they won or lost.",
+      "clozeDistractors": [
+        "devastated",
+        "skeptical"
+      ],
+      "wordFormation": {
+        "root": "INDIFFERENT",
+        "sentence": "Public ___ slowed down the reform.",
+        "answer": "indifference"
+      }
+    },
+    {
+      "word": "devastated",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Deeply shocked and heartbroken by a painful loss.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "The town was ___ when the historic theater burned down.",
+      "clozeDistractors": [
+        "skeptical",
+        "bewildered"
+      ],
+      "shades": [
+        "disappointed",
+        "heartbroken",
+        "devastated"
+      ]
+    },
+    {
+      "word": "exhilarated",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Thrilled, energized, and lifted by excitement.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "After parachuting safely, she felt wildly ___.",
+      "clozeDistractors": [
+        "irritated",
+        "furious"
+      ],
+      "wordFormation": {
+        "root": "EXHILARATE",
+        "sentence": "The downhill ski run was truly ___.",
+        "answer": "exhilarating"
+      }
+    },
+    {
+      "word": "remorseful",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Filled with deep regret for hurting someone.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "His ___ apology showed he genuinely meant to change.",
+      "clozeDistractors": [
+        "restless",
+        "nostalgic"
+      ],
+      "wordFormation": {
+        "root": "REMORSEFUL",
+        "sentence": "He spoke with sincere ___.",
+        "answer": "remorse"
+      }
+    },
+    {
+      "word": "skeptical",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Doubtful and unwilling to accept claims without proof.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Scientists remained ___ until the results were repeated.",
+      "clozeDistractors": [
+        "ecstatic",
+        "devastated"
+      ],
+      "wordFormation": {
+        "root": "SKEPTICAL",
+        "sentence": "The bold claim met widespread ___.",
+        "answer": "skepticism"
+      }
+    },
+    {
+      "word": "sentimental",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Strongly attached to tender memories and keepsakes.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "That tiny wooden box holds immense ___ value for her.",
+      "clozeDistractors": [
+        "nostalgic",
+        "irritated"
+      ],
+      "collocations": {
+        "prompt": "Natural partners for 'sentimental'",
+        "correct": [
+          "value",
+          "attachment"
+        ],
+        "wrong": [
+          "weight",
+          "temperature"
+        ]
+      }
+    },
+    {
+      "word": "bewildered",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Completely puzzled and unsure what is happening.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Tourists looked ___ when all the signs changed languages.",
+      "clozeDistractors": [
+        "content",
+        "gloomy"
+      ],
+      "wordFormation": {
+        "root": "BEWILDER",
+        "sentence": "He stared in utter ___.",
+        "answer": "bewilderment"
+      }
+    },
+    {
+      "word": "irritated",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Mildly angry or impatient over a small annoyance.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "She sounded ___ after being interrupted three times.",
+      "clozeDistractors": [
+        "exhilarated",
+        "resentful"
+      ],
+      "wordFormation": {
+        "root": "IRRITATE",
+        "sentence": "He sighed in visible ___.",
+        "answer": "irritation"
+      }
+    },
+    {
+      "word": "empathetic",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Able to deeply feel and understand another person's emotions.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "An ___ listener makes people feel truly heard.",
+      "clozeDistractors": [
+        "sentimental",
+        "exhilarated"
+      ],
+      "wordFormation": {
+        "root": "EMPATHETIC",
+        "sentence": "Great leaders show genuine ___.",
+        "answer": "empathy"
+      }
+    },
+    {
+      "word": "serene",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Utterly calm, untroubled, and peaceful.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "At dawn the mountain lake looked completely ___.",
+      "clozeDistractors": [
+        "empathetic",
+        "irritated"
+      ],
+      "wordFormation": {
+        "root": "SERENE",
+        "sentence": "The garden offered rare ___ in a busy city.",
+        "answer": "serenity"
+      }
+    },
+    {
+      "word": "restless",
+      "partOfSpeech": "adjective",
+      "simpleDefinition": "Unable to relax or stay still from nervous energy.",
+      "visualKey": "",
+      "visualOnly": false,
+      "clozeSentence": "Too much coffee left him ___ all evening.",
+      "clozeDistractors": [
+        "gloomy",
+        "ecstatic"
+      ],
+      "wordFormation": {
+        "root": "RESTLESS",
+        "sentence": "Her ___ grew as the clock ticked past midnight.",
+        "answer": "restlessness"
+      }
+    }
+  ]
+}
